@@ -71,6 +71,7 @@ test('type roles, variable weights, and tabular figures match the tokens', async
   await expect(page.locator('.desktop-nav a').first()).toHaveCSS('font-weight', '400')
   await expect(page.locator('.hero-actions a').first()).toHaveCSS('font-weight', '510')
   await expect(page.locator('.wordmark').first()).toHaveCSS('font-weight', '680')
+  await expect(page.locator('.readout-value').first()).toHaveCSS('font-variant-numeric', 'tabular-nums')
 
   const metrics = await page.evaluate(() => {
     const probe = document.createElement('span')
@@ -82,17 +83,23 @@ test('type roles, variable weights, and tabular figures match the tokens', async
       probe.style.fontWeight = `var(--font-weight-${role})`
       return { weight: getComputedStyle(probe).fontWeight, width: probe.getBoundingClientRect().width }
     })
-    probe.style.fontVariantNumeric = getComputedStyle(document.querySelector('.readout-value')!).fontVariantNumeric
-    const digitWidths = [...'0123456789'].map((digit) => {
-      probe.textContent = digit
-      return probe.getBoundingClientRect().width
+    probe.style.fontKerning = 'none'
+    probe.style.letterSpacing = 'normal'
+    const digitAdvances = () => [...'0123456789'].map((digit) => {
+      probe.textContent = digit.repeat(8)
+      return probe.getBoundingClientRect().width / 8
     })
+    const proportional = digitAdvances()
+    probe.style.fontVariantNumeric = getComputedStyle(document.querySelector('.readout-value')!).fontVariantNumeric
+    const tabular = digitAdvances()
     probe.remove()
-    return { styles, digitWidths }
+    return { styles, proportional, tabular }
   })
   expect(metrics.styles.map(({ weight }) => weight)).toEqual(['300', '400', '510', '590', '680'])
   expect(new Set(metrics.styles.map(({ width }) => width)).size).toBe(5)
-  expect(new Set(metrics.digitWidths).size).toBe(1)
+  expect(Math.max(...metrics.proportional) - Math.min(...metrics.proportional)).toBeGreaterThan(2)
+  // Allow platform rasterizers to round advances to CSS pixels.
+  expect(Math.max(...metrics.tabular) - Math.min(...metrics.tabular), `tabular advances: ${metrics.tabular}`).toBeLessThanOrEqual(1)
   await page.setViewportSize({ width: 375, height: 812 })
   await expect(hero).toHaveCSS('font-size', '36px')
   await expect(page.locator('.world-section h2').first()).toHaveCSS('font-size', '28px')

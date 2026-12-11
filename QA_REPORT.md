@@ -37,6 +37,8 @@ The paired full-page views cover all six routes at 375 × 812, 768 × 1024, and 
 
 The `/Nuclear-Atlas/` project-path build passed the same 71 Playwright tests against the local static server. The test coverage includes offline navigation, webfont glyph rendering, the CSV and JSON downloads, and every route at the eight viewport sizes. The two workflows use the verified static build commands and share a Node.js 22 baseline. [CI workflow](.github/workflows/nextjs.yml) · [Pages workflow](.github/workflows/pages.yml)
 
+The live Pages deployment returned HTTP 200 for all six routes, loaded Inter, and served a CSV and metadata JSON that matched the committed files byte for byte. Linux Chromium reported two distinct rounded widths in the initial test’s exact DOM equality check. HarfBuzz confirmed that the ten digits have identical advances of 1,320 font units with `tnum`, `cv01`, and `ss03`. The browser test checks the actual computed numeral feature and compares repeated tabular figures with a one-CSS-pixel tolerance and a proportional control. [Live export](https://basugm.github.io/Nuclear-Atlas/) · [First CI run](https://github.com/BasuGM/Nuclear-Atlas/actions/runs/48779636231)
+
 ## Original release verification
 
 Verified on December 11, 2026 on an Apple M1 Mac with 8 GiB of memory, macOS arm64, and Node.js 22.21.0. The implementation session used Sol Extra High. Scope froze after the six P0 routes were implemented. Subsequent work addressed layout, accessibility, test coverage, and export verification.
