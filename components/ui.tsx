@@ -3,19 +3,20 @@ import type { ReactNode } from 'react'
 export function PageIntro({ label, title, children }: { label: string; title: string; children: ReactNode }) {
   return (
     <header className="page-intro">
-      <p className="eyebrow"><span />{label}</p>
+      <p className="eyebrow">{label}</p>
       <h1>{title}</h1>
       <p className="intro-description">{children}</p>
     </header>
   )
 }
 
-export function PanelHeading({ id, title, description, action }: {
-  id?: string; title: string; description?: ReactNode; action?: ReactNode
+export function PanelHeading({ id, title, description, action, level = 2 }: {
+  id?: string; title: string; description?: ReactNode; action?: ReactNode; level?: 2 | 3
 }) {
+  const Heading = level === 3 ? 'h3' : 'h2'
   return (
     <div className="panel-heading">
-      <div><h2 id={id}>{title}</h2>{description && <p>{description}</p>}</div>
+      <div><Heading id={id}>{title}</Heading>{description && <p>{description}</p>}</div>
       {action}
     </div>
   )

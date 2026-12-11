@@ -32,7 +32,7 @@ function tooltipContent(
   const panel = document.createElement('div')
   panel.className = 'chart-tooltip-content'
   panel.dataset.compact = String(width < 440)
-  panel.style.maxWidth = `${Math.max(100, width - 24)}px`
+  panel.style.maxWidth = `${Math.max(100, width - 32)}px`
   const year = document.createElement('strong')
   year.textContent = points[0]?.axisValueLabel ?? ''
   panel.append(year)
@@ -61,6 +61,10 @@ function labelInterval(length: number, width: number) {
   return Math.max(0, Math.ceil((length - 1) / (slots - 1)) - 1)
 }
 
+function gridSplitCount(width: number) {
+  return width < 480 ? 3 : 4
+}
+
 function chartTypography(style: CSSStyleDeclaration) {
   return {
     fontFamily: style.fontFamily,
@@ -73,7 +77,7 @@ function makeTooltip(props: TrendChartProps, width: number, style: CSSStyleDecla
   const color = (key: string) => style.getPropertyValue(key).trim()
   return {
     trigger: 'axis', confine: true, renderMode: 'html', backgroundColor: color('--elevated'),
-    borderColor: color('--control-border'), padding: [7, 9],
+    borderColor: color('--line'), padding: [8, 12], extraCssText: 'box-shadow: none;',
     textStyle: { ...chartTypography(style), color: color('--text') },
     formatter: (params: unknown) => tooltipContent(params, props, width, color),
     axisPointer: { lineStyle: { color: color('--neutral'), type: 'dotted' } },
@@ -99,7 +103,7 @@ function makeOption(props: TrendChartProps, host: HTMLElement): EChartsCoreOptio
       symbolSize: index === 0 ? 4 : 5,
       lineStyle: { width: 2, type: lineTypes[index % lineTypes.length], color: tone },
       itemStyle: { color: tone },
-      areaStyle: series.length === 1 ? { color: tone, opacity: .1 } : undefined,
+      areaStyle: series.length === 1 ? { color: tone, opacity: .06 } : undefined,
       markLine: index === 0 && marker !== undefined ? {
         silent: true, symbol: 'none', label: { show: false },
         lineStyle: { color: color('--neutral'), opacity: .6, type: 'dashed' },
@@ -118,7 +122,7 @@ function makeOption(props: TrendChartProps, host: HTMLElement): EChartsCoreOptio
       axisTick: { show: false }, axisLabel: { ...axisLabel, interval: labelInterval(categories.length, width), showMinLabel: true, showMaxLabel: true },
     },
     yAxis: {
-      type: 'value', min: 0, splitNumber: 4,
+      type: 'value', min: 0, splitNumber: gridSplitCount(width),
       splitLine: { lineStyle: { color: color('--border'), type: 'dashed' } },
       axisLabel: { ...axisLabel, formatter: (value: number) => formatMeasure(value, 1) },
     },
@@ -147,13 +151,14 @@ export default function TrendRenderer(props: TrendChartProps) {
         chart.current.setOption(makeOption(latest.current, element))
       } else {
         const style = getComputedStyle(element)
+        const width = element.clientWidth
         const typography = chartTypography(style)
         chart.current.dispatchAction({ type: 'hideTip' })
         chart.current.resize()
         chart.current.setOption({
-          xAxis: { axisLabel: { ...typography, interval: labelInterval(latest.current.categories.length, element.clientWidth) } },
-          yAxis: { axisLabel: typography },
-          tooltip: makeTooltip(latest.current, element.clientWidth, style),
+          xAxis: { axisLabel: { ...typography, interval: labelInterval(latest.current.categories.length, width) } },
+          yAxis: { splitNumber: gridSplitCount(width), axisLabel: typography },
+          tooltip: makeTooltip(latest.current, width, style),
         })
       }
     }

@@ -18,7 +18,7 @@ export default function DataPage() {
 
       <section className="data-release panel" aria-labelledby="release-title">
         <div className="release-cover">
-          <p className="eyebrow"><span />Annual electricity dataset</p>
+          <p className="eyebrow">Annual electricity dataset</p>
           <h2 id="release-title">Nuclear electricity</h2>
           <p className="release-years">{firstYear}–{lastYear}</p>
           <p>{countries} countries and economies plus Ember’s published World series.</p>

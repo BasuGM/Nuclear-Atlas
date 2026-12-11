@@ -46,57 +46,28 @@ export function CostCalculator() {
 
   return (
     <div className="split-workbench cost-layout">
-      <div className="workbench-main">
-        <section className="panel cost-result" aria-labelledby="lcoe-title">
-          <PanelHeading id="lcoe-title" title="Levelized cost of electricity" description="Modeled cost per megawatt-hour over the operating life" />
-          <div className="cost-kpi" aria-live="polite" aria-atomic="true">
-            <div><strong id="cost-lcoe">{result?.lcoe != null ? formatNumber(result.lcoe, 2) : '—'}</strong><span>USD/MWh</span></div>
-            <p>{!result ? 'Enter valid assumptions to calculate LCOE.' : result.lcoe === null ? 'LCOE is unavailable at zero generation.' : 'Illustrative inputs · constant 2025 USD'}</p>
-          </div>
-          {result?.components && (
-            <>
-              <div className="cost-stack" role="img" aria-label={costParts.map(({ key, name }) => `${name}: ${formatNumber(result.components![key], 2)} USD per MWh`).join('. ')}>
-                {costParts.map(({ key, tone }) => (
-                  <div key={key} data-pattern={tone} className="series-fill"
-                    style={{ '--fraction': ((result.components![key] / (result.lcoe || 1)) * 100) + '%' } as CSSProperties} />
-                ))}
-              </div>
-              <dl className="cost-legend">
-                {costParts.map(({ key, name, tone }) => <div key={key}>
-                  <dt><span className="series-fill" data-pattern={tone} />{name}</dt><dd>{formatNumber(result.components![key], 2)}</dd>
-                </div>)}
-              </dl>
-            </>
-          )}
-        </section>
-
-        <section className="panel cost-sensitivity" aria-labelledby="sensitivity-title">
-          <PanelHeading id="sensitivity-title" title="Construction duration sensitivity"
-            description="Modeled USD/MWh by construction years, with other inputs fixed" />
-          {sensitivity && input.success ? (
-            <>
-              <TrendChart label="Levelized cost of electricity by construction duration from 0 to 20 years, in USD per MWh"
-                unit="USD/MWh" categories={years} marker={input.data.constructionYears} series={[{ name: 'LCOE', values: sensitivity }]} />
-              <details className="history-data">
-                <summary>View sensitivity values</summary>
-                <table className="data-table">
-                  <thead><tr><th scope="col">Construction (years)</th><th scope="col" className="numeric">USD/MWh</th></tr></thead>
-                  <tbody>{years.map((year) => <tr key={year}><th scope="row">{year}</th><td className="numeric">{formatMeasure(sensitivity[year], 2)}</td></tr>)}</tbody>
-                </table>
-              </details>
-            </>
-          ) : <EmptyState title="Sensitivity unavailable">Use valid assumptions and a positive capacity factor.</EmptyState>}
-        </section>
-
-        {result && (
-          <dl className="measurements cost-totals">
-            <Readout label="Annual generation" value={formatNumber(result.annualMWh / 1e6, 2)} unit="TWh" id="cost-annual" />
-            <Readout label="Overnight capital" {...conciseMoney(result.overnightUSD)} />
-            <Readout label="Financed capital" {...conciseMoney(result.financedUSD)} />
-            <Readout label="Annualized total cost" {...conciseMoney(result.annualUSD)} />
-          </dl>
+      <section className="panel cost-result" aria-labelledby="lcoe-title">
+        <PanelHeading id="lcoe-title" title="Levelized cost of electricity" description="Modeled cost per megawatt-hour over the operating life" />
+        <div className="cost-kpi" aria-live="polite" aria-atomic="true">
+          <div><strong id="cost-lcoe">{result?.lcoe != null ? formatNumber(result.lcoe, 2) : '—'}</strong><span>USD/MWh</span></div>
+          <p>{!result ? 'Enter valid assumptions to calculate LCOE.' : result.lcoe === null ? 'LCOE is unavailable at zero generation.' : 'Illustrative inputs · constant 2025 USD'}</p>
+        </div>
+        {result?.components && (
+          <>
+            <div className="cost-stack" role="img" aria-label={costParts.map(({ key, name }) => `${name}: ${formatNumber(result.components![key], 2)} USD per MWh`).join('. ')}>
+              {costParts.map(({ key, tone }) => (
+                <div key={key} data-pattern={tone} className="series-fill"
+                  style={{ '--fraction': ((result.components![key] / (result.lcoe || 1)) * 100) + '%' } as CSSProperties} />
+              ))}
+            </div>
+            <dl className="cost-legend">
+              {costParts.map(({ key, name, tone }) => <div key={key}>
+                <dt><span className="series-fill" data-pattern={tone} />{name}</dt><dd>{formatNumber(result.components![key], 2)}</dd>
+              </div>)}
+            </dl>
+          </>
         )}
-      </div>
+      </section>
 
       <section className="panel cost-controls" aria-labelledby="cost-controls-title">
         <PanelHeading id="cost-controls-title" title="Cost assumptions"
@@ -122,6 +93,33 @@ export function CostCalculator() {
           </div>
         </div>
       </section>
+
+      <section className="panel cost-sensitivity" aria-labelledby="sensitivity-title">
+        <PanelHeading id="sensitivity-title" title="Construction duration sensitivity"
+          description="Modeled USD/MWh by construction years, with other inputs fixed" />
+        {sensitivity && input.success ? (
+          <>
+            <TrendChart label="Levelized cost of electricity by construction duration from 0 to 20 years, in USD per MWh"
+              unit="USD/MWh" categories={years} marker={input.data.constructionYears} series={[{ name: 'LCOE', values: sensitivity }]} />
+            <details className="history-data">
+              <summary>View sensitivity values</summary>
+              <table className="data-table">
+                <thead><tr><th scope="col">Construction (years)</th><th scope="col" className="numeric">USD/MWh</th></tr></thead>
+                <tbody>{years.map((year) => <tr key={year}><th scope="row">{year}</th><td className="numeric">{formatMeasure(sensitivity[year], 2)}</td></tr>)}</tbody>
+              </table>
+            </details>
+          </>
+        ) : <EmptyState title="Sensitivity unavailable">Use valid assumptions and a positive capacity factor.</EmptyState>}
+      </section>
+
+      {result && (
+        <dl className="measurements cost-totals">
+          <Readout label="Annual generation" value={formatNumber(result.annualMWh / 1e6, 2)} unit="TWh" id="cost-annual" />
+          <Readout label="Overnight capital" {...conciseMoney(result.overnightUSD)} />
+          <Readout label="Financed capital" {...conciseMoney(result.financedUSD)} />
+          <Readout label="Annualized total cost" {...conciseMoney(result.annualUSD)} />
+        </dl>
+      )}
     </div>
   )
 }

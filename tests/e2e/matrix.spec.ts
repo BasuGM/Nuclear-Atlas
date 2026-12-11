@@ -3,7 +3,7 @@ import { expect, test, webkit, type Page } from '@playwright/test'
 import { sitePath } from '../../lib/paths'
 
 const routes = [
-  { name: 'Home', path: '/', h1: 'Small atoms. Extraordinary energy.', aboveFold: ['.home-preview', '#home-annual'] },
+  { name: 'Home', path: '/', h1: 'Small atoms. Extraordinary energy.', aboveFold: ['.hero-actions', '.home-preview', '.preview-visual', '#home-net', '#home-rejected', '#home-annual', '.preview-controls'] },
   { name: 'Growth', path: '/growth/', h1: 'The geography of nuclear power', aboveFold: ['.map-stage', '.map-legend', '#growth-year', '#chip-USA', '#country-search'] },
   { name: 'Cost', path: '/cost/', h1: 'What shapes nuclear costs?', aboveFold: ['.cost-stack', '#cost-lcoe', '.cost-fields input', '.cost-sensitivity .chart-slot'] },
   { name: 'Power Studio', path: '/studio/', h1: 'Power Studio', aboveFold: ['.plant-stage', '#studio-annual', '.studio-controls .range-input'] },
@@ -129,6 +129,10 @@ test('mobile menu supports keyboard, real touch, Escape, and route changes', asy
     await expect(nav.getByRole('link', { name: 'Growth' })).toHaveAttribute('aria-current', 'page')
     const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze()
     expect(results.violations.map(({ id }) => id)).toEqual([])
+    await nav.getByRole('link', { name: 'Data' }).focus()
+    await page.keyboard.press('Tab')
+    await expect(nav).not.toBeVisible()
+    await expect(page.getByRole('button', { name: 'Play years' })).toBeFocused()
   } finally {
     await context.close()
   }
@@ -201,13 +205,22 @@ test('production journey runs without third-party network access', async ({ page
 
 test('increased text size and reduced motion preserve the layouts', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
-  for (const width of [375, 768, 1280]) {
+  for (const width of [320, 375, 768, 1280]) {
     await page.setViewportSize({ width, height: 900 })
     for (const { path } of routes) {
       await page.goto(sitePath(path))
       await ready(page)
       await page.addStyleTag({ content: ':root { font-size: 150% !important; }' })
       await expectNoOverflow(page)
+      if (width === 320 && path === '/data/') {
+        const coverage = page.getByRole('region', { name: 'Historical data coverage' })
+        await expect(coverage.getByRole('columnheader', { name: 'Areas' })).toBeVisible()
+        expect(await coverage.locator('tbody td:last-child').evaluateAll((cells) => cells.every((cell) => {
+          const text = document.createRange()
+          text.selectNodeContents(cell)
+          return text.getClientRects().length === 1 && cell.scrollWidth <= cell.clientWidth
+        }))).toBe(true)
+      }
       expect(await page.evaluate(() => matchMedia('(prefers-reduced-motion: reduce)').matches)).toBe(true)
     }
   }

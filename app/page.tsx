@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { BarChart3, CircleDollarSign, Globe2, Workflow } from 'lucide-react'
+import { ArrowRight, BarChart3, CircleDollarSign, Globe2, Workflow } from 'lucide-react'
 import { HomePreview } from '@/components/home-preview'
 import { TrendChart } from '@/components/trend-chart'
 import { PanelHeading, Readout, SourceNote } from '@/components/ui'
@@ -24,36 +24,33 @@ export default function HomePage() {
 
   return (
     <>
-      <section className="home-hero">
-        <div className="shell hero-grid">
-          <div className="hero-copy">
-            <p className="eyebrow"><span />Civilian nuclear electricity</p>
-            <h1>Small atoms.<br />Extraordinary energy.</h1>
-            <p className="intro-description">Explore the science, economics and engineering behind nuclear electricity.</p>
-            <div className="action-row hero-actions">
-              <Link className="button button-primary" href="/growth/">Explore global growth</Link>
-              <Link className="button button-secondary" href="/studio/">Power Studio</Link>
-            </div>
+      <section className="shell home-hero" aria-labelledby="home-title">
+        <div className="hero-copy">
+          <h1 id="home-title">Small atoms.<br />Extraordinary energy.</h1>
+          <p className="intro-description">Explore civilian nuclear electricity, from plant physics to costs.</p>
+          <div className="action-row hero-actions">
+            <Link className="button button-primary" href="/growth/">Explore global growth</Link>
+            <Link className="button button-secondary" href="/studio/">Power Studio</Link>
           </div>
-          <HomePreview />
         </div>
+        <HomePreview />
       </section>
 
       <div className="shell route-shell">
         <section aria-labelledby="world-title" className="world-section">
           <div className="section-heading"><div>
-            <p className="eyebrow"><span />World · {year}</p>
+            <p className="eyebrow">World · {year}</p>
             <h2 id="world-title">Nuclear electricity in numbers</h2>
-          </div><Link className="button button-secondary" href="/data/">Sources and methods</Link></div>
+          </div><Link className="button button-ghost section-link" href="/data/">Sources and methods <ArrowRight size={15} aria-hidden="true" /></Link></div>
           <dl className="world-readouts">
             <Readout label="Nuclear generation" value={formatMeasure(generation, 0)} unit="TWh" detail="Ember world estimate" tone="violet" />
             <Readout label="Share of world generation" value={formatMeasure(share, 1)} unit="%" detail="Ember world estimate" />
             <Readout label="Installed electrical capacity" value={formatMeasure(capacity, 1)} unit="GW" detail="Ember published capacity" />
           </dl>
-          <div className="home-trends">
+          <div className="panel home-trends">
             {trends.map(({ title, description, unit, index, color }) => (
-              <section className="panel history-panel" key={title}>
-                <PanelHeading title={title} description={description} action={<span className="panel-meta">{unit}</span>} />
+              <section className="history-panel" key={index} aria-labelledby={`world-trend-${index}`}>
+                <PanelHeading level={3} id={`world-trend-${index}`} title={title} description={description} action={<span className="panel-meta">{unit}</span>} />
                 <TrendChart label={`World nuclear ${title.toLowerCase()}, ${years[0]} to ${year}, in ${unit}`}
                   unit={unit} categories={years} series={[{ name: 'World', values: world.values.map((row) => row[index]), color }]} />
                 <details className="history-data"><summary>View annual figures</summary>
@@ -67,6 +64,24 @@ export default function HomePage() {
           <SourceNote>Source <a href="https://ember-energy.org/data/yearly-electricity-data/">Ember Yearly Electricity Data</a>. GW measures the rate at which plants can produce electricity. TWh measures how much electricity they generate over time.</SourceNote>
         </section>
 
+        <section className="section-space feature-section" aria-labelledby="workbenches-title">
+          <div className="note-block">
+            <h2 id="workbenches-title">Explore the workbenches</h2>
+            <p>Use published data to study the past, then change a model assumption to see what moves.</p>
+          </div>
+          <ul className="feature-list" role="list">
+            {features.map(({ title, href, copy, icon: Icon }) => (
+              <li key={href}>
+                <Link href={href} className="feature-row">
+                  <Icon size={20} strokeWidth={1.6} aria-hidden="true" />
+                  <div><h3>{title}</h3><p>{copy}</p></div>
+                  <ArrowRight className="feature-arrow" size={17} aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+
         <section className="section-space story-section" aria-labelledby="story-title">
           <div className="note-block"><h2 id="story-title">From first light to different paths</h2><p>The first grid connections were milestones. The fleets that followed took different paths as countries built new plants, kept older ones running, or retired them.</p></div>
           <ol className="timeline">
@@ -75,18 +90,6 @@ export default function HomePage() {
             <li><time>{years[0]}–{year}</time><div><h3>Country trajectories diverge</h3><p>Explore how annual nuclear generation rose in China, fell to zero in Germany, and changed over time in Japan.</p></div></li>
           </ol>
           <SourceNote>Sources <a href="https://www.iaea.org/sites/default/files/gc/gc48inf-4-att3_en.pdf">IAEA historical review</a> and <Link href="/growth/">Ember annual series in Growth</Link>.</SourceNote>
-        </section>
-
-        <section className="section-space feature-section" aria-labelledby="workbenches-title">
-          <div className="section-heading"><div><h2 id="workbenches-title">Explore the workbenches</h2><p>Use published data to study the past, then change a model assumption to see what moves.</p></div></div>
-          <div className="feature-list">
-            {features.map(({ title, href, copy, icon: Icon }) => (
-              <Link href={href} key={href} className="feature-row">
-                <Icon size={23} strokeWidth={1.55} aria-hidden="true" />
-                <h3>{title}</h3><p>{copy}</p>
-              </Link>
-            ))}
-          </div>
         </section>
 
         <section className="section-space note-block" aria-labelledby="tradeoffs-title">

@@ -65,12 +65,14 @@ export function SiteHeader() {
   ))
 
   return (
-    <header className="site-header" ref={header}>
+    <header className="site-header" ref={header} onBlur={(event) => {
+      if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setOpenFor(null)
+    }}>
       <div className="shell header-inner">
         <Wordmark />
         <nav className="desktop-nav" aria-label="Primary">{links}</nav>
         <div className="header-actions">
-          <Link className="button button-primary desktop-cta" href="/studio/" prefetch={false}>Open Studio</Link>
+          <Link className="button button-secondary desktop-cta" href="/studio/" prefetch={false}>Open Studio</Link>
           <button type="button" ref={button} className="button button-secondary menu-toggle" aria-expanded={open}
             aria-controls="mobile-navigation" aria-label={open ? 'Close menu' : 'Open menu'}
             onClick={() => setOpenFor(open ? null : path)}>

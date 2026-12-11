@@ -1,5 +1,41 @@
 # NuclearAtlas QA report
 
+## Visual redesign
+
+Verified on December 11, 2026 on an Apple M1 Mac with Node.js 22.21.0. The redesign covers Home, Growth, Cost, Power Studio, Compare, and Data.
+
+### Rendered comparison
+
+Captured all six routes before and after at 375 × 812, 768 × 1024, 1280 × 720, and 1440 × 900. Inspected the first viewport and full-page captures for heading wrap, gutters, chart and legend alignment, section rhythm, panel boundaries, and footer spacing.
+
+| Viewport | Previous export | Redesigned export |
+|---|---|---|
+| 375 × 812 | [Before](qa/screenshots/redesign/before-375.jpg) | [After](qa/screenshots/redesign/after-375.jpg) |
+| 768 × 1024 | [Before](qa/screenshots/redesign/before-768.jpg) | [After](qa/screenshots/redesign/after-768.jpg) |
+| 1280 × 720 | [Before](qa/screenshots/redesign/before-1280.jpg) | [After](qa/screenshots/redesign/after-1280.jpg) |
+| 1440 × 900 | [Before](qa/screenshots/redesign/before-1440.jpg) | [After](qa/screenshots/redesign/after-1440.jpg) |
+
+- At 1280 × 720, the Home headline moved from y=300 to y=115 and the complete live model occupied y=352–674. At 1440 × 900, the model occupied y=365–687. The flow diagram, readouts, and both sliders were visible at both sizes. The five other routes passed their existing laptop fold assertions. [Home screenshot](docs/images/hero.jpg)
+- The two Home charts share one frame. The annual figures still open independently. Growth keeps the year, map and search visible together on laptops. Cost aligns the LCOE and sensitivity chart beside the assumptions. Studio aligns the measurements with the schematic, Compare retains patterned series and aligned inputs, and Data keeps both downloads prominent.
+- Visual review caught a two-line mobile model header caused by competition with the status label. It also caught mid-word titles and split three-digit Data counts at 320px with 150% text. The model now gives its status a separate line at narrow widths. The headings reflow by available width, and the coverage table reserves room for labels and whole counts. [Data at 320px and 150% text](qa/screenshots/redesign/data-coverage-large-text.png)
+
+### Accessibility and interaction
+
+- Automated axe checks passed on all six routes and the expanded mobile menu. Computed contrast was 4.70:1 for CTA text, 5.24:1 on hover, and 3.17:1 for the search field outline. Keyboard checks covered the skip link, visible focus outlines, Escape, and closing the menu when focus tabs into the next page control.
+- At 320 × 380 with 150% text, the open menu scrolled within its panel and kept the last link reachable. At 320px the Growth tooltip showed four labeled, patterned series including Saint Vincent and the Grenadines. Missing data, no search matches, and an empty selection were also exercised. [Short menu](qa/screenshots/redesign/short-viewport-menu.png) · [Four-country tooltip](qa/screenshots/redesign/growth-four-country-tooltip.png)
+- Inspected Cost’s extreme inputs and validation, Studio’s maximum settings at 150% text, and the scrolled Compare table with a zero nuclear target. The table kept its first column pinned. The test suite checked reduced motion, chart refitting after resize and navigation, and local Inter rendering in the interface, SVG, chart tooltips, and canvas measurement. [Cost stress chart](qa/screenshots/redesign/cost-extreme.png) · [Studio at 150%](qa/screenshots/redesign/studio-large-text-maximum.png) · [Scrolled Compare table](qa/screenshots/redesign/compare-scrolled-zero-target.png)
+
+### Regression and static exports
+
+| Check | Result |
+|---|---|
+| `npm run lint` and `npm run typecheck` | Passed |
+| `npm test` | 16 unit tests passed |
+| Default production build and Playwright | All six routes exported. 71 browser tests passed in 35.6s. |
+| `/Nuclear-Atlas/` production build and Playwright | All six routes exported. 71 browser tests passed in 36.1s. |
+
+Both builds carry the same CSV, metadata JSON, and Inter files byte for byte as the source assets. The root export in `out/` is approximately 3.7 MiB. The Playwright runs cover Chromium, a six-route WebKit smoke test, and a browser journey with third-party requests blocked. Mobile and tablet verification used browser emulation. This verification covers local static builds.
+
 ## Typography correction
 
 Verified on December 11, 2026 on the local Apple M1 export. The correction applies the supplied `linear-fonts-design-tokens.md` to all six routes. It centralizes the Inter family, responsive type scale, tracking, line heights, exact variable weights, and tabular numerals in the site stylesheet. Tailwind and form controls use the same tokens.

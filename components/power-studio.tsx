@@ -28,42 +28,27 @@ export function PowerStudio() {
   return (
     <>
       <div className="split-workbench studio-layout">
-        <div className="workbench-main">
-          <section className="panel plant-panel" aria-labelledby="plant-title">
-            <PanelHeading id="plant-title" title="Inside a nuclear power plant" description="Simplified pressurized-water plant"
-              action={<span className="panel-meta">Conceptual · not to scale</span>} />
-            <div className="plant-stage">
-              <PlantSchematic selected={stage} onSelect={setStage} />
-              <PlantSchematic selected={stage} onSelect={setStage} small />
-            </div>
-            <ul className="pipe-legend" aria-label="Energy circuit legend">
-              <li><span className="primary-pipe" />Primary water</li>
-              <li><span className="secondary-pipe" />Steam and return water</li>
-              <li><span className="cooling-pipe" />Cooling water</li>
-              <li><span className="electric-pipe" />Electricity</li>
-            </ul>
-            <dl className="studio-readouts" aria-live="polite" aria-atomic="true">
-              <Readout label="Rated thermal input" value={formatNumber(energy.thermalMW)} unit="MWth" tone="orange" />
-              <Readout label="Rated net electricity" value={formatNumber(energy.netMW)} unit="MWe" tone="violet" id="studio-net" />
-              <Readout label="Rated rejected heat" value={formatNumber(energy.heatRejectedMW)} unit="MWth" id="studio-rejected" />
-              <Readout label="Full-load hours" value={formatNumber(energy.fullLoadHours)} unit="h/year" />
-              <Readout label="Annual net generation" value={formatNumber(energy.annualTWh, 2)} unit="TWh" tone="violet" id="studio-annual" />
-            </dl>
-          </section>
-          <section className="panel plant-inspector" aria-labelledby="component-title">
-            <PanelHeading id="component-title" title="Plant components" />
-            <div className="component-buttons" role="group" aria-label="Select a plant component">
-              {stageNames.map((key) => (
-                <button type="button" key={key} className="button button-secondary" aria-pressed={stage === key} onClick={() => setStage(key)}>
-                  {stages[key].title}
-                </button>
-              ))}
-            </div>
-            <div className="plant-description" aria-live="polite">
-              <h3>{stages[stage].title}</h3><p>{stages[stage].explanation}</p>
-            </div>
-          </section>
-        </div>
+        <section className="panel plant-panel" aria-labelledby="plant-title">
+          <PanelHeading id="plant-title" title="Inside a nuclear power plant" description="Simplified pressurized-water plant"
+            action={<span className="panel-meta">Conceptual · not to scale</span>} />
+          <div className="plant-stage">
+            <PlantSchematic selected={stage} onSelect={setStage} />
+            <PlantSchematic selected={stage} onSelect={setStage} small />
+          </div>
+          <ul className="pipe-legend" aria-label="Energy circuit legend">
+            <li><span className="primary-pipe" />Primary water</li>
+            <li><span className="secondary-pipe" />Steam and return water</li>
+            <li><span className="cooling-pipe" />Cooling water</li>
+            <li><span className="electric-pipe" />Electricity</li>
+          </ul>
+          <dl className="studio-readouts" aria-live="polite" aria-atomic="true">
+            <Readout label="Rated thermal input" value={formatNumber(energy.thermalMW)} unit="MWth" tone="orange" />
+            <Readout label="Rated net electricity" value={formatNumber(energy.netMW)} unit="MWe" tone="violet" id="studio-net" />
+            <Readout label="Rated rejected heat" value={formatNumber(energy.heatRejectedMW)} unit="MWth" id="studio-rejected" />
+            <Readout label="Full-load hours" value={formatNumber(energy.fullLoadHours)} unit="h/year" />
+            <Readout label="Annual net generation" value={formatNumber(energy.annualTWh, 2)} unit="TWh" tone="violet" id="studio-annual" />
+          </dl>
+        </section>
 
         <section className="panel studio-controls" aria-labelledby="studio-controls-title">
           <PanelHeading id="studio-controls-title" title="Plant parameters"
@@ -87,6 +72,20 @@ export function PowerStudio() {
                   onClick={() => setInput(values)}>{name}</button>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="panel plant-inspector" aria-labelledby="component-title">
+          <PanelHeading id="component-title" title="Plant components" />
+          <div className="component-buttons" role="group" aria-label="Select a plant component">
+            {stageNames.map((key) => (
+              <button type="button" key={key} className="button button-secondary" aria-pressed={stage === key} onClick={() => setStage(key)}>
+                {stages[key].title}
+              </button>
+            ))}
+          </div>
+          <div className="plant-description" aria-live="polite">
+            <h3>{stages[stage].title}</h3><p>{stages[stage].explanation}</p>
           </div>
         </section>
       </div>
