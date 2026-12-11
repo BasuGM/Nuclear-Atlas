@@ -1,0 +1,86 @@
+{
+  "sources": [
+    {
+      "id": "ember",
+      "name": "Yearly Electricity Data · Global",
+      "publisher": "Ember",
+      "page": "https://ember-energy.org/data/yearly-electricity-data/",
+      "download": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+      "methodology": "https://files.ember-energy.org/public-downloads/ember_electricity_data_methodology.pdf",
+      "file": "ember-generation.csv",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "upstream": "Multi-country and national statistical agencies, including EIA, Eurostat, the Energy Institute and Ember’s country-specific sources.",
+      "transform": "Filter Nuclear rows and retain generation, electricity share and installed capacity. Keep the published World aggregate and exclude other regional rows. Use 2000–2024 as the common window. World generation and share are publisher estimates for 2024. The snapshot does not identify 2025 estimated annual rows individually, so 2025 is excluded.",
+      "version": "December 2026 yearly electricity release",
+      "sha256": "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "id": "population",
+      "name": "Population, total (SP.POP.TOTL)",
+      "publisher": "World Bank · World Development Indicators",
+      "page": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "download": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv",
+      "file": "world-bank-population.zip",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "upstream": "United Nations Population Division, Eurostat and national statistical offices.",
+      "transform": "Join midyear population to Ember by code and calendar year. Multiply TWh by one billion and divide by positive population. Round to 0.001 kWh per person. Missing population leaves a gap.",
+      "version": "WDI · November 2026 snapshot",
+      "sha256": "3a11f7a63f61937ea2488dfe08f163bb597fb63b71bb1156a3bccb4b11dbb9d3",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "id": "geography",
+      "name": "1:110m Admin 0 Countries",
+      "publisher": "Natural Earth",
+      "page": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/",
+      "download": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+      "file": "natural-earth.geojson",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "upstream": "Natural Earth 1:110m Admin 0 Countries.",
+      "transform": "Project boundaries to Equal Earth and omit Antarctica. Preserve source outlines. Resolve France, Norway, and Kosovo through documented source codes. Locations too small for these outlines remain available in search when present in the data.",
+      "version": "v5.1.2",
+      "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+      "retrieved": "2026-12-11"
+    }
+  ],
+  "coverage": {
+    "firstYear": 2000,
+    "lastYear": 2024,
+    "countries": 195,
+    "mapFeatures": 176,
+    "joined": 162,
+    "metrics": {
+      "generation": {
+        "first": 2000,
+        "last": 2024,
+        "count": 183
+      },
+      "share": {
+        "first": 2000,
+        "last": 2024,
+        "count": 183
+      },
+      "capacity": {
+        "first": 2000,
+        "last": 2024,
+        "count": 179
+      },
+      "perCapita": {
+        "first": 2000,
+        "last": 2024,
+        "count": 180
+      }
+    }
+  },
+  "basis": {
+    "generation": "TWh, Ember published generation (generally gross)",
+    "share": "Percent of generation, excluding net imports",
+    "capacity": "GW, Ember published installed nameplate capacity",
+    "perCapita": "kWh/person, derived from Ember and World Bank"
+  },
+  "missing": "Blank input fields and absent observations become null. Source zeros are preserved. The World aggregate is never a sum of mapped areas."
+}

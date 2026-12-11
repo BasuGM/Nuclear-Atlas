@@ -1,0 +1,4800 @@
+code,geography,year,scope,generation_twh,share_pct,installed_capacity_gw,generation_kwh_per_person
+WLD,World,2000,world,2540.466,16.577,358.46,412.311
+WLD,World,2001,world,2613.169,16.808,360.32,418.459
+WLD,World,2002,world,2654.776,16.491,366.68,419.583
+WLD,World,2003,world,2601.054,15.597,366.53,405.822
+WLD,World,2004,world,2719.404,15.571,373.8,418.863
+WLD,World,2005,world,2726.973,14.997,377.97,414.723
+WLD,World,2006,world,2761.595,14.62,378.6,414.683
+WLD,World,2007,world,2703.491,13.677,379.78,400.871
+WLD,World,2008,world,2694.737,13.369,378.6,394.54
+WLD,World,2009,world,2656.768,13.285,379.95,384.139
+WLD,World,2010,world,2726.213,12.783,381.69,389.411
+WLD,World,2011,world,2610.148,11.844,386.42,368.316
+WLD,World,2012,world,2431.887,10.768,378.88,338.869
+WLD,World,2013,world,2448.413,10.537,376.88,336.996
+WLD,World,2014,world,2499.12,10.499,384.79,339.853
+WLD,World,2015,world,2533.425,10.528,390.28,340.464
+WLD,World,2016,world,2571.467,10.394,399.11,341.577
+WLD,World,2017,world,2594.22,10.179,398.76,340.727
+WLD,World,2018,world,2658.699,10.03,405.24,345.458
+WLD,World,2019,world,2754.083,10.231,403.69,354.124
+WLD,World,2020,world,2648.782,9.876,397.53,337.258
+WLD,World,2021,world,2760.491,9.732,400.86,348.566
+WLD,World,2022,world,2640.44,9.098,399.51,330.528
+WLD,World,2023,world,2696.648,9.041,399.15,334.45
+WLD,World,2024,world,2774.962,8.917,407.34,340.867
+AFG,Afghanistan,2000,country,0,0,0,0
+AFG,Afghanistan,2001,country,0,0,0,0
+AFG,Afghanistan,2002,country,0,0,0,0
+AFG,Afghanistan,2003,country,0,0,0,0
+AFG,Afghanistan,2004,country,0,0,0,0
+AFG,Afghanistan,2005,country,0,0,0,0
+AFG,Afghanistan,2006,country,0,0,0,0
+AFG,Afghanistan,2007,country,0,0,0,0
+AFG,Afghanistan,2008,country,0,0,0,0
+AFG,Afghanistan,2009,country,0,0,0,0
+AFG,Afghanistan,2010,country,0,0,0,0
+AFG,Afghanistan,2011,country,0,0,0,0
+AFG,Afghanistan,2012,country,0,0,0,0
+AFG,Afghanistan,2013,country,0,0,0,0
+AFG,Afghanistan,2014,country,0,0,0,0
+AFG,Afghanistan,2015,country,0,0,0,0
+AFG,Afghanistan,2016,country,0,0,0,0
+AFG,Afghanistan,2017,country,0,0,0,0
+AFG,Afghanistan,2018,country,0,0,0,0
+AFG,Afghanistan,2019,country,0,0,0,0
+AFG,Afghanistan,2020,country,0,0,0,0
+AFG,Afghanistan,2021,country,0,0,0,0
+AFG,Afghanistan,2022,country,0,0,0,0
+AFG,Afghanistan,2023,country,0,0,0,0
+AFG,Afghanistan,2024,country,0,0,0,0
+ALB,Albania,2000,country,0,0,0,0
+ALB,Albania,2001,country,0,0,0,0
+ALB,Albania,2002,country,0,0,0,0
+ALB,Albania,2003,country,0,0,0,0
+ALB,Albania,2004,country,0,0,0,0
+ALB,Albania,2005,country,0,0,0,0
+ALB,Albania,2006,country,0,0,0,0
+ALB,Albania,2007,country,0,0,0,0
+ALB,Albania,2008,country,0,0,0,0
+ALB,Albania,2009,country,0,0,0,0
+ALB,Albania,2010,country,0,0,0,0
+ALB,Albania,2011,country,0,0,0,0
+ALB,Albania,2012,country,0,0,0,0
+ALB,Albania,2013,country,0,0,0,0
+ALB,Albania,2014,country,0,0,0,0
+ALB,Albania,2015,country,0,0,0,0
+ALB,Albania,2016,country,0,0,0,0
+ALB,Albania,2017,country,0,0,0,0
+ALB,Albania,2018,country,0,0,0,0
+ALB,Albania,2019,country,0,0,0,0
+ALB,Albania,2020,country,0,0,0,0
+ALB,Albania,2021,country,0,0,0,0
+ALB,Albania,2022,country,0,0,0,0
+ALB,Albania,2023,country,0,0,0,0
+ALB,Albania,2024,country,0,0,0,0
+DZA,Algeria,2000,country,0,0,0,0
+DZA,Algeria,2001,country,0,0,0,0
+DZA,Algeria,2002,country,0,0,0,0
+DZA,Algeria,2003,country,0,0,0,0
+DZA,Algeria,2004,country,0,0,0,0
+DZA,Algeria,2005,country,0,0,0,0
+DZA,Algeria,2006,country,0,0,0,0
+DZA,Algeria,2007,country,0,0,0,0
+DZA,Algeria,2008,country,0,0,0,0
+DZA,Algeria,2009,country,0,0,0,0
+DZA,Algeria,2010,country,0,0,0,0
+DZA,Algeria,2011,country,0,0,0,0
+DZA,Algeria,2012,country,0,0,0,0
+DZA,Algeria,2013,country,0,0,0,0
+DZA,Algeria,2014,country,0,0,0,0
+DZA,Algeria,2015,country,0,0,0,0
+DZA,Algeria,2016,country,0,0,0,0
+DZA,Algeria,2017,country,0,0,0,0
+DZA,Algeria,2018,country,0,0,0,0
+DZA,Algeria,2019,country,0,0,0,0
+DZA,Algeria,2020,country,0,0,0,0
+DZA,Algeria,2021,country,0,0,0,0
+DZA,Algeria,2022,country,0,0,0,0
+DZA,Algeria,2023,country,0,0,0,0
+DZA,Algeria,2024,country,0,0,0,0
+ASM,American Samoa,2000,country,0,0,0,0
+ASM,American Samoa,2001,country,0,0,0,0
+ASM,American Samoa,2002,country,0,0,0,0
+ASM,American Samoa,2003,country,0,0,0,0
+ASM,American Samoa,2004,country,0,0,0,0
+ASM,American Samoa,2005,country,0,0,0,0
+ASM,American Samoa,2006,country,0,0,0,0
+ASM,American Samoa,2007,country,0,0,0,0
+ASM,American Samoa,2008,country,0,0,0,0
+ASM,American Samoa,2009,country,0,0,0,0
+ASM,American Samoa,2010,country,0,0,0,0
+ASM,American Samoa,2011,country,0,0,0,0
+ASM,American Samoa,2012,country,0,0,0,0
+ASM,American Samoa,2013,country,0,0,0,0
+ASM,American Samoa,2014,country,0,0,0,0
+ASM,American Samoa,2015,country,0,0,0,0
+ASM,American Samoa,2016,country,0,0,0,0
+ASM,American Samoa,2017,country,0,0,0,0
+ASM,American Samoa,2018,country,0,0,0,0
+ASM,American Samoa,2019,country,0,0,0,0
+ASM,American Samoa,2020,country,0,0,0,0
+ASM,American Samoa,2021,country,0,0,0,0
+ASM,American Samoa,2022,country,0,0,0,0
+ASM,American Samoa,2023,country,0,0,0,0
+ASM,American Samoa,2024,country,0,0,0,0
+AGO,Angola,2000,country,0,0,0,0
+AGO,Angola,2001,country,0,0,0,0
+AGO,Angola,2002,country,0,0,0,0
+AGO,Angola,2003,country,0,0,0,0
+AGO,Angola,2004,country,0,0,0,0
+AGO,Angola,2005,country,0,0,0,0
+AGO,Angola,2006,country,0,0,0,0
+AGO,Angola,2007,country,0,0,0,0
+AGO,Angola,2008,country,0,0,0,0
+AGO,Angola,2009,country,0,0,0,0
+AGO,Angola,2010,country,0,0,0,0
+AGO,Angola,2011,country,0,0,0,0
+AGO,Angola,2012,country,0,0,0,0
+AGO,Angola,2013,country,0,0,0,0
+AGO,Angola,2014,country,0,0,0,0
+AGO,Angola,2015,country,0,0,0,0
+AGO,Angola,2016,country,0,0,0,0
+AGO,Angola,2017,country,0,0,0,0
+AGO,Angola,2018,country,0,0,0,0
+AGO,Angola,2019,country,0,0,0,0
+AGO,Angola,2020,country,0,0,0,0
+AGO,Angola,2021,country,0,0,0,0
+AGO,Angola,2022,country,0,0,0,0
+AGO,Angola,2023,country,0,0,0,0
+AGO,Angola,2024,country,0,0,0,0
+ATG,Antigua and Barbuda,2000,country,0,0,0,0
+ATG,Antigua and Barbuda,2001,country,0,0,0,0
+ATG,Antigua and Barbuda,2002,country,0,0,0,0
+ATG,Antigua and Barbuda,2003,country,0,0,0,0
+ATG,Antigua and Barbuda,2004,country,0,0,0,0
+ATG,Antigua and Barbuda,2005,country,0,0,0,0
+ATG,Antigua and Barbuda,2006,country,0,0,0,0
+ATG,Antigua and Barbuda,2007,country,0,0,0,0
+ATG,Antigua and Barbuda,2008,country,0,0,0,0
+ATG,Antigua and Barbuda,2009,country,0,0,0,0
+ATG,Antigua and Barbuda,2010,country,0,0,0,0
+ATG,Antigua and Barbuda,2011,country,0,0,0,0
+ATG,Antigua and Barbuda,2012,country,0,0,0,0
+ATG,Antigua and Barbuda,2013,country,0,0,0,0
+ATG,Antigua and Barbuda,2014,country,0,0,0,0
+ATG,Antigua and Barbuda,2015,country,0,0,0,0
+ATG,Antigua and Barbuda,2016,country,0,0,0,0
+ATG,Antigua and Barbuda,2017,country,0,0,0,0
+ATG,Antigua and Barbuda,2018,country,0,0,0,0
+ATG,Antigua and Barbuda,2019,country,0,0,0,0
+ATG,Antigua and Barbuda,2020,country,0,0,0,0
+ATG,Antigua and Barbuda,2021,country,0,0,0,0
+ATG,Antigua and Barbuda,2022,country,0,0,0,0
+ATG,Antigua and Barbuda,2023,country,0,0,0,0
+ATG,Antigua and Barbuda,2024,country,0,0,0,0
+ARG,Argentina,2000,country,6.177,6.942,1,165.986
+ARG,Argentina,2001,country,7.059,7.831,1,187.615
+ARG,Argentina,2002,country,5.821,6.881,1,153.066
+ARG,Argentina,2003,country,7.566,8.219,1,196.907
+ARG,Argentina,2004,country,7.869,7.849,1,202.726
+ARG,Argentina,2005,country,6.873,6.499,1,175.257
+ARG,Argentina,2006,country,7.721,6.807,1,194.866
+ARG,Argentina,2007,country,7.254,6.39,1,181.274
+ARG,Argentina,2008,country,7.394,6.065,1,182.91
+ARG,Argentina,2009,country,8.183,6.69,1,200.295
+ARG,Argentina,2010,country,7.21,5.723,1,174.624
+ARG,Argentina,2011,country,6.4,4.943,1,153.364
+ARG,Argentina,2012,country,6.402,4.706,1,151.844
+ARG,Argentina,2013,country,6.207,4.451,1.01,145.764
+ARG,Argentina,2014,country,5.514,3.98,1.52,128.161
+ARG,Argentina,2015,country,7.039,4.84,1.73,161.902
+ARG,Argentina,2016,country,8.285,5.629,1.75,188.723
+ARG,Argentina,2017,country,6.088,4.181,1.75,137.461
+ARG,Argentina,2018,country,6.872,4.682,1.75,153.891
+ARG,Argentina,2019,country,8.442,6.041,1.75,187.711
+ARG,Argentina,2020,country,10.011,6.901,1.75,221.522
+ARG,Argentina,2021,country,10.17,6.622,1.75,224.442
+ARG,Argentina,2022,country,7.469,5.114,1.75,164.487
+ARG,Argentina,2023,country,8.963,6.016,1.75,196.823
+ARG,Argentina,2024,country,10.449,6.802,1.75,228.663
+ARM,Armenia,2000,country,1.84,31.834,0.41,571.233
+ARM,Armenia,2001,country,1.99,34.669,0.41,619.59
+ARM,Armenia,2002,country,2.09,39.36,0.41,653.166
+ARM,Armenia,2003,country,1.82,34.34,0.41,571.877
+ARM,Armenia,2004,country,2.2,37.997,0.41,695.125
+ARM,Armenia,2005,country,2.5,41.118,0.41,794.559
+ARM,Armenia,2006,country,2.42,42.382,0.41,773.88
+ARM,Armenia,2007,country,2.35,41.446,0.41,756.259
+ARM,Armenia,2008,country,2.27,38.475,0.41,735.318
+ARM,Armenia,2009,country,2.29,42.096,0.41,746.902
+ARM,Armenia,2010,country,2.29,36.523,0.41,752.102
+ARM,Armenia,2011,country,2.36,32.732,0.41,779.418
+ARM,Armenia,2012,country,2.12,27.11,0.41,701.035
+ARM,Armenia,2013,country,2.17,28.972,0.41,718.068
+ARM,Armenia,2014,country,2.27,30.146,0.41,753.202
+ARM,Armenia,2015,country,2.57,34.04,0.41,855.355
+ARM,Armenia,2016,country,2.19,30.845,0.41,731.878
+ARM,Armenia,2017,country,2.41,32.005,0.41,808.888
+ARM,Armenia,2018,country,1.9,25.033,0.41,639.946
+ARM,Armenia,2019,country,2.03,27.103,0.41,685.232
+ARM,Armenia,2020,country,2.55,33.377,0.41,861.05
+ARM,Armenia,2021,country,1.85,23.964,0.45,624.515
+ARM,Armenia,2022,country,2.63,26.619,0.45,885.76
+ARM,Armenia,2023,country,2.51,29.017,0.45,846.743
+ARM,Armenia,2024,country,2.63,30.057,0.45,866.985
+ABW,Aruba,2000,country,0,0,0,0
+ABW,Aruba,2001,country,0,0,0,0
+ABW,Aruba,2002,country,0,0,0,0
+ABW,Aruba,2003,country,0,0,0,0
+ABW,Aruba,2004,country,0,0,0,0
+ABW,Aruba,2005,country,0,0,0,0
+ABW,Aruba,2006,country,0,0,0,0
+ABW,Aruba,2007,country,0,0,0,0
+ABW,Aruba,2008,country,0,0,0,0
+ABW,Aruba,2009,country,0,0,0,0
+ABW,Aruba,2010,country,0,0,0,0
+ABW,Aruba,2011,country,0,0,0,0
+ABW,Aruba,2012,country,0,0,0,0
+ABW,Aruba,2013,country,0,0,0,0
+ABW,Aruba,2014,country,0,0,0,0
+ABW,Aruba,2015,country,0,0,0,0
+ABW,Aruba,2016,country,0,0,0,0
+ABW,Aruba,2017,country,0,0,0,0
+ABW,Aruba,2018,country,0,0,0,0
+ABW,Aruba,2019,country,0,0,0,0
+ABW,Aruba,2020,country,0,0,0,0
+ABW,Aruba,2021,country,0,0,0,0
+ABW,Aruba,2022,country,0,0,0,0
+ABW,Aruba,2023,country,0,0,0,0
+ABW,Aruba,2024,country,0,0,0,0
+AUS,Australia,2006,country,0,0,0,0
+AUT,Austria,2000,country,0,0,0,0
+AUT,Austria,2001,country,0,0,0,0
+AUT,Austria,2002,country,0,0,0,0
+AUT,Austria,2003,country,0,0,0,0
+AUT,Austria,2004,country,0,0,0,0
+AUT,Austria,2005,country,0,0,0,0
+AUT,Austria,2006,country,0,0,0,0
+AUT,Austria,2007,country,0,0,0,0
+AUT,Austria,2008,country,0,0,0,0
+AUT,Austria,2009,country,0,0,0,0
+AUT,Austria,2010,country,0,0,0,0
+AUT,Austria,2011,country,0,0,0,0
+AUT,Austria,2012,country,0,0,0,0
+AUT,Austria,2013,country,0,0,0,0
+AUT,Austria,2014,country,0,0,0,0
+AUT,Austria,2015,country,0,0,0,0
+AUT,Austria,2016,country,0,0,0,0
+AUT,Austria,2017,country,0,0,0,0
+AUT,Austria,2018,country,0,0,0,0
+AUT,Austria,2019,country,0,0,0,0
+AUT,Austria,2020,country,0,0,0,0
+AUT,Austria,2021,country,0,0,0,0
+AUT,Austria,2022,country,0,0,0,0
+AUT,Austria,2023,country,0,0,0,0
+AUT,Austria,2024,country,0,0,0,0
+AZE,Azerbaijan,2000,country,0,0,0,0
+AZE,Azerbaijan,2001,country,0,0,0,0
+AZE,Azerbaijan,2002,country,0,0,0,0
+AZE,Azerbaijan,2003,country,0,0,0,0
+AZE,Azerbaijan,2004,country,0,0,0,0
+AZE,Azerbaijan,2005,country,0,0,0,0
+AZE,Azerbaijan,2006,country,0,0,0,0
+AZE,Azerbaijan,2007,country,0,0,0,0
+AZE,Azerbaijan,2008,country,0,0,0,0
+AZE,Azerbaijan,2009,country,0,0,0,0
+AZE,Azerbaijan,2010,country,0,0,0,0
+AZE,Azerbaijan,2011,country,0,0,0,0
+AZE,Azerbaijan,2012,country,0,0,0,0
+AZE,Azerbaijan,2013,country,0,0,0,0
+AZE,Azerbaijan,2014,country,0,0,0,0
+AZE,Azerbaijan,2015,country,0,0,0,0
+AZE,Azerbaijan,2016,country,0,0,0,0
+AZE,Azerbaijan,2017,country,0,0,0,0
+AZE,Azerbaijan,2018,country,0,0,0,0
+AZE,Azerbaijan,2019,country,0,0,0,0
+AZE,Azerbaijan,2020,country,0,0,0,0
+AZE,Azerbaijan,2021,country,0,0,0,0
+AZE,Azerbaijan,2022,country,0,0,0,0
+AZE,Azerbaijan,2023,country,0,0,0,0
+AZE,Azerbaijan,2024,country,0,0,0,0
+BHS,Bahamas,2000,country,0,0,0,0
+BHS,Bahamas,2001,country,0,0,0,0
+BHS,Bahamas,2002,country,0,0,0,0
+BHS,Bahamas,2003,country,0,0,0,0
+BHS,Bahamas,2004,country,0,0,0,0
+BHS,Bahamas,2005,country,0,0,0,0
+BHS,Bahamas,2006,country,0,0,0,0
+BHS,Bahamas,2007,country,0,0,0,0
+BHS,Bahamas,2008,country,0,0,0,0
+BHS,Bahamas,2009,country,0,0,0,0
+BHS,Bahamas,2010,country,0,0,0,0
+BHS,Bahamas,2011,country,0,0,0,0
+BHS,Bahamas,2012,country,0,0,0,0
+BHS,Bahamas,2013,country,0,0,0,0
+BHS,Bahamas,2014,country,0,0,0,0
+BHS,Bahamas,2015,country,0,0,0,0
+BHS,Bahamas,2016,country,0,0,0,0
+BHS,Bahamas,2017,country,0,0,0,0
+BHS,Bahamas,2018,country,0,0,0,0
+BHS,Bahamas,2019,country,0,0,0,0
+BHS,Bahamas,2020,country,0,0,0,0
+BHS,Bahamas,2021,country,0,0,0,0
+BHS,Bahamas,2022,country,0,0,0,0
+BHS,Bahamas,2023,country,0,0,0,0
+BHS,Bahamas,2024,country,0,0,0,0
+BHR,Bahrain,2000,country,0,0,0,0
+BHR,Bahrain,2001,country,0,0,0,0
+BHR,Bahrain,2002,country,0,0,0,0
+BHR,Bahrain,2003,country,0,0,0,0
+BHR,Bahrain,2004,country,0,0,0,0
+BHR,Bahrain,2005,country,0,0,0,0
+BHR,Bahrain,2006,country,0,0,0,0
+BHR,Bahrain,2007,country,0,0,0,0
+BHR,Bahrain,2008,country,0,0,0,0
+BHR,Bahrain,2009,country,0,0,0,0
+BHR,Bahrain,2010,country,0,0,0,0
+BHR,Bahrain,2011,country,0,0,0,0
+BHR,Bahrain,2012,country,0,0,0,0
+BHR,Bahrain,2013,country,0,0,0,0
+BHR,Bahrain,2014,country,0,0,0,0
+BHR,Bahrain,2015,country,0,0,0,0
+BHR,Bahrain,2016,country,0,0,0,0
+BHR,Bahrain,2017,country,0,0,0,0
+BHR,Bahrain,2018,country,0,0,0,0
+BHR,Bahrain,2019,country,0,0,0,0
+BHR,Bahrain,2020,country,0,0,0,0
+BHR,Bahrain,2021,country,0,0,0,0
+BHR,Bahrain,2022,country,0,0,0,0
+BHR,Bahrain,2023,country,0,0,0,0
+BHR,Bahrain,2024,country,0,0,0,0
+BGD,Bangladesh,2000,country,0,0,0,0
+BGD,Bangladesh,2001,country,0,0,0,0
+BGD,Bangladesh,2002,country,0,0,0,0
+BGD,Bangladesh,2003,country,0,0,0,0
+BGD,Bangladesh,2004,country,0,0,0,0
+BGD,Bangladesh,2005,country,0,0,0,0
+BGD,Bangladesh,2006,country,0,0,0,0
+BGD,Bangladesh,2007,country,0,0,0,0
+BGD,Bangladesh,2008,country,0,0,0,0
+BGD,Bangladesh,2009,country,0,0,0,0
+BGD,Bangladesh,2010,country,0,0,0,0
+BGD,Bangladesh,2011,country,0,0,0,0
+BGD,Bangladesh,2012,country,0,0,0,0
+BGD,Bangladesh,2013,country,0,0,0,0
+BGD,Bangladesh,2014,country,0,0,0,0
+BGD,Bangladesh,2015,country,0,0,0,0
+BGD,Bangladesh,2016,country,0,0,0,0
+BGD,Bangladesh,2017,country,0,0,0,0
+BGD,Bangladesh,2018,country,0,0,0,0
+BGD,Bangladesh,2019,country,0,0,0,0
+BGD,Bangladesh,2020,country,0,0,0,0
+BGD,Bangladesh,2021,country,0,0,0,0
+BGD,Bangladesh,2022,country,0,0,0,0
+BGD,Bangladesh,2023,country,0,0,0,0
+BGD,Bangladesh,2024,country,0,0,0,0
+BRB,Barbados,2000,country,0,0,0,0
+BRB,Barbados,2001,country,0,0,0,0
+BRB,Barbados,2002,country,0,0,0,0
+BRB,Barbados,2003,country,0,0,0,0
+BRB,Barbados,2004,country,0,0,0,0
+BRB,Barbados,2005,country,0,0,0,0
+BRB,Barbados,2006,country,0,0,0,0
+BRB,Barbados,2007,country,0,0,0,0
+BRB,Barbados,2008,country,0,0,0,0
+BRB,Barbados,2009,country,0,0,0,0
+BRB,Barbados,2010,country,0,0,0,0
+BRB,Barbados,2011,country,0,0,0,0
+BRB,Barbados,2012,country,0,0,0,0
+BRB,Barbados,2013,country,0,0,0,0
+BRB,Barbados,2014,country,0,0,0,0
+BRB,Barbados,2015,country,0,0,0,0
+BRB,Barbados,2016,country,0,0,0,0
+BRB,Barbados,2017,country,0,0,0,0
+BRB,Barbados,2018,country,0,0,0,0
+BRB,Barbados,2019,country,0,0,0,0
+BRB,Barbados,2020,country,0,0,0,0
+BRB,Barbados,2021,country,0,0,0,0
+BRB,Barbados,2022,country,0,0,0,0
+BRB,Barbados,2023,country,0,0,0,0
+BRB,Barbados,2024,country,0,0,0,0
+BLR,Belarus,2000,country,0,0,0,0
+BLR,Belarus,2001,country,0,0,0,0
+BLR,Belarus,2002,country,0,0,0,0
+BLR,Belarus,2003,country,0,0,0,0
+BLR,Belarus,2004,country,0,0,0,0
+BLR,Belarus,2005,country,0,0,0,0
+BLR,Belarus,2006,country,0,0,0,0
+BLR,Belarus,2007,country,0,0,0,0
+BLR,Belarus,2008,country,0,0,0,0
+BLR,Belarus,2009,country,0,0,0,0
+BLR,Belarus,2010,country,0,0,0,0
+BLR,Belarus,2011,country,0,0,0,0
+BLR,Belarus,2012,country,0,0,0,0
+BLR,Belarus,2013,country,0,0,0,0
+BLR,Belarus,2014,country,0,0,0,0
+BLR,Belarus,2015,country,0,0,0,0
+BLR,Belarus,2016,country,0,0,0,0
+BLR,Belarus,2017,country,0,0,0,0
+BLR,Belarus,2018,country,0,0,0,0
+BLR,Belarus,2019,country,0,0,0,0
+BLR,Belarus,2020,country,0.34,0.882,0,36.248
+BLR,Belarus,2021,country,5.78,13.999,1.17,621.333
+BLR,Belarus,2022,country,4.68,12.565,1.17,507.148
+BLR,Belarus,2023,country,11.73,28.05,1.17,1278.015
+BLR,Belarus,2024,country,15.69,34.207,2.34,1718.016
+BEL,Belgium,2000,country,48.16,58.171,5.71,4697.964
+BEL,Belgium,2001,country,46.35,58.947,5.74,4505.875
+BEL,Belgium,2002,country,47.36,58.512,5.76,4583.469
+BEL,Belgium,2003,country,47.38,56.695,5.76,4566.248
+BEL,Belgium,2004,country,47.31,57.062,5.76,4539.812
+BEL,Belgium,2005,country,47.6,56.411,5.8,4542.584
+BEL,Belgium,2006,country,46.65,55.976,5.82,4422.657
+BEL,Belgium,2007,country,48.23,55.558,5.82,4538.995
+BEL,Belgium,2008,country,45.57,54.864,5.82,4254.913
+BEL,Belgium,2009,country,47.22,52.607,5.9,4373.642
+BEL,Belgium,2010,country,47.94,51.526,5.93,4399.947
+BEL,Belgium,2011,country,48.23,54.021,5.93,4369.346
+BEL,Belgium,2012,country,40.29,49.43,5.93,3627.464
+BEL,Belgium,2013,country,42.64,52.032,5.93,3820.992
+BEL,Belgium,2014,country,33.7,47.331,5.93,3006.497
+BEL,Belgium,2015,country,26.1,38.141,5.91,2315.021
+BEL,Belgium,2016,country,43.52,51.619,5.91,3840.648
+BEL,Belgium,2017,country,42.23,49.484,5.92,3712.476
+BEL,Belgium,2018,country,28.6,38.717,5.92,2502.832
+BEL,Belgium,2019,country,43.52,46.952,5.93,3787.978
+BEL,Belgium,2020,country,34.43,38.996,5.94,2983.896
+BEL,Belgium,2021,country,50.33,50.634,5.94,4343.963
+BEL,Belgium,2022,country,43.88,46.518,4.94,3756.782
+BEL,Belgium,2023,country,32.93,40.095,3.93,2795.429
+BEL,Belgium,2024,country,31.25,41.131,3.93,2635.216
+BLZ,Belize,2000,country,0,0,0,0
+BLZ,Belize,2001,country,0,0,0,0
+BLZ,Belize,2002,country,0,0,0,0
+BLZ,Belize,2003,country,0,0,0,0
+BLZ,Belize,2004,country,0,0,0,0
+BLZ,Belize,2005,country,0,0,0,0
+BLZ,Belize,2006,country,0,0,0,0
+BLZ,Belize,2007,country,0,0,0,0
+BLZ,Belize,2008,country,0,0,0,0
+BLZ,Belize,2009,country,0,0,0,0
+BLZ,Belize,2010,country,0,0,0,0
+BLZ,Belize,2011,country,0,0,0,0
+BLZ,Belize,2012,country,0,0,0,0
+BLZ,Belize,2013,country,0,0,0,0
+BLZ,Belize,2014,country,0,0,0,0
+BLZ,Belize,2015,country,0,0,0,0
+BLZ,Belize,2016,country,0,0,0,0
+BLZ,Belize,2017,country,0,0,0,0
+BLZ,Belize,2018,country,0,0,0,0
+BLZ,Belize,2019,country,0,0,0,0
+BLZ,Belize,2020,country,0,0,0,0
+BLZ,Belize,2021,country,0,0,0,0
+BLZ,Belize,2022,country,0,0,0,0
+BLZ,Belize,2023,country,0,0,0,0
+BLZ,Belize,2024,country,0,0,0,0
+BEN,Benin,2000,country,0,0,0,0
+BEN,Benin,2001,country,0,0,0,0
+BEN,Benin,2002,country,0,0,0,0
+BEN,Benin,2003,country,0,0,0,0
+BEN,Benin,2004,country,0,0,0,0
+BEN,Benin,2005,country,0,0,0,0
+BEN,Benin,2006,country,0,0,0,0
+BEN,Benin,2007,country,0,0,0,0
+BEN,Benin,2008,country,0,0,0,0
+BEN,Benin,2009,country,0,0,0,0
+BEN,Benin,2010,country,0,0,0,0
+BEN,Benin,2011,country,0,0,0,0
+BEN,Benin,2012,country,0,0,0,0
+BEN,Benin,2013,country,0,0,0,0
+BEN,Benin,2014,country,0,0,0,0
+BEN,Benin,2015,country,0,0,0,0
+BEN,Benin,2016,country,0,0,0,0
+BEN,Benin,2017,country,0,0,0,0
+BEN,Benin,2018,country,0,0,0,0
+BEN,Benin,2019,country,0,0,0,0
+BEN,Benin,2020,country,0,0,0,0
+BEN,Benin,2021,country,0,0,0,0
+BEN,Benin,2022,country,0,0,0,0
+BEN,Benin,2023,country,0,0,0,0
+BEN,Benin,2024,country,0,0,0,0
+BTN,Bhutan,2000,country,0,0,0,0
+BTN,Bhutan,2001,country,0,0,0,0
+BTN,Bhutan,2002,country,0,0,0,0
+BTN,Bhutan,2003,country,0,0,0,0
+BTN,Bhutan,2004,country,0,0,0,0
+BTN,Bhutan,2005,country,0,0,0,0
+BTN,Bhutan,2006,country,0,0,0,0
+BTN,Bhutan,2007,country,0,0,0,0
+BTN,Bhutan,2008,country,0,0,0,0
+BTN,Bhutan,2009,country,0,0,0,0
+BTN,Bhutan,2010,country,0,0,0,0
+BTN,Bhutan,2011,country,0,0,0,0
+BTN,Bhutan,2012,country,0,0,0,0
+BTN,Bhutan,2013,country,0,0,0,0
+BTN,Bhutan,2014,country,0,0,0,0
+BTN,Bhutan,2015,country,0,0,0,0
+BTN,Bhutan,2016,country,0,0,0,0
+BTN,Bhutan,2017,country,0,0,0,0
+BTN,Bhutan,2018,country,0,0,0,0
+BTN,Bhutan,2019,country,0,0,0,0
+BTN,Bhutan,2020,country,0,0,0,0
+BTN,Bhutan,2021,country,0,0,0,0
+BTN,Bhutan,2022,country,0,0,0,0
+BTN,Bhutan,2023,country,0,0,0,0
+BTN,Bhutan,2024,country,0,0,0,0
+BOL,Bolivia,2000,country,0,0,0,0
+BOL,Bolivia,2001,country,0,0,0,0
+BOL,Bolivia,2002,country,0,0,0,0
+BOL,Bolivia,2003,country,0,0,0,0
+BOL,Bolivia,2004,country,0,0,0,0
+BOL,Bolivia,2005,country,0,0,0,0
+BOL,Bolivia,2006,country,0,0,0,0
+BOL,Bolivia,2007,country,0,0,0,0
+BOL,Bolivia,2008,country,0,0,0,0
+BOL,Bolivia,2009,country,0,0,0,0
+BOL,Bolivia,2010,country,0,0,0,0
+BOL,Bolivia,2011,country,0,0,0,0
+BOL,Bolivia,2012,country,0,0,0,0
+BOL,Bolivia,2013,country,0,0,0,0
+BOL,Bolivia,2014,country,0,0,0,0
+BOL,Bolivia,2015,country,0,0,0,0
+BOL,Bolivia,2016,country,0,0,0,0
+BOL,Bolivia,2017,country,0,0,0,0
+BOL,Bolivia,2018,country,0,0,0,0
+BOL,Bolivia,2019,country,0,0,0,0
+BOL,Bolivia,2020,country,0,0,0,0
+BOL,Bolivia,2021,country,0,0,0,0
+BOL,Bolivia,2022,country,0,0,0,0
+BOL,Bolivia,2023,country,0,0,0,0
+BOL,Bolivia,2024,country,0,0,0,0
+BIH,Bosnia Herzegovina,2014,country,0,0,0,0
+BIH,Bosnia Herzegovina,2015,country,0,0,0,0
+BIH,Bosnia Herzegovina,2016,country,0,0,0,0
+BIH,Bosnia Herzegovina,2017,country,0,0,0,0
+BIH,Bosnia Herzegovina,2018,country,0,0,0,0
+BIH,Bosnia Herzegovina,2019,country,0,0,0,0
+BIH,Bosnia Herzegovina,2020,country,0,0,0,0
+BIH,Bosnia Herzegovina,2021,country,0,0,0,0
+BIH,Bosnia Herzegovina,2022,country,0,0,0,0
+BIH,Bosnia Herzegovina,2023,country,0,0,0,0
+BIH,Bosnia Herzegovina,2024,country,0,0,0,0
+BWA,Botswana,2000,country,0,0,0,0
+BWA,Botswana,2001,country,0,0,0,0
+BWA,Botswana,2002,country,0,0,0,0
+BWA,Botswana,2003,country,0,0,0,0
+BWA,Botswana,2004,country,0,0,0,0
+BWA,Botswana,2005,country,0,0,0,0
+BWA,Botswana,2006,country,0,0,0,0
+BWA,Botswana,2007,country,0,0,0,0
+BWA,Botswana,2008,country,0,0,0,0
+BWA,Botswana,2009,country,0,0,0,0
+BWA,Botswana,2010,country,0,0,0,0
+BWA,Botswana,2011,country,0,0,0,0
+BWA,Botswana,2012,country,0,0,0,0
+BWA,Botswana,2013,country,0,0,0,0
+BWA,Botswana,2014,country,0,0,0,0
+BWA,Botswana,2015,country,0,0,0,0
+BWA,Botswana,2016,country,0,0,0,0
+BWA,Botswana,2017,country,0,0,0,0
+BWA,Botswana,2018,country,0,0,0,0
+BWA,Botswana,2019,country,0,0,0,0
+BWA,Botswana,2020,country,0,0,0,0
+BWA,Botswana,2021,country,0,0,0,0
+BWA,Botswana,2022,country,0,0,0,0
+BWA,Botswana,2023,country,0,0,0,0
+BWA,Botswana,2024,country,0,0,0,0
+BRA,Brazil,2000,country,6.046,1.733,1.97,34.743
+BRA,Brazil,2001,country,14.279,4.346,1.97,80.992
+BRA,Brazil,2002,country,13.836,4.002,2.01,77.511
+BRA,Brazil,2003,country,13.358,3.666,2.01,73.955
+BRA,Brazil,2004,country,11.611,2.996,2.01,63.561
+BRA,Brazil,2005,country,9.855,2.445,2.01,53.36
+BRA,Brazil,2006,country,13.754,3.279,2.01,73.687
+BRA,Brazil,2007,country,12.35,2.774,2.01,65.499
+BRA,Brazil,2008,country,13.969,3.016,2.01,73.379
+BRA,Brazil,2009,country,12.957,2.78,2.01,67.456
+BRA,Brazil,2010,country,14.523,2.816,2.01,74.976
+BRA,Brazil,2011,country,15.659,2.945,2.01,80.185
+BRA,Brazil,2012,country,16.038,2.903,2.01,81.462
+BRA,Brazil,2013,country,15.45,2.707,1.99,77.842
+BRA,Brazil,2014,country,15.378,2.604,1.99,76.857
+BRA,Brazil,2015,country,14.734,2.535,1.99,73.058
+BRA,Brazil,2016,country,15.864,2.74,1.99,78.064
+BRA,Brazil,2017,country,15.739,2.671,1.99,76.887
+BRA,Brazil,2018,country,15.674,2.606,1.99,76.048
+BRA,Brazil,2019,country,16.129,2.547,1.99,77.747
+BRA,Brazil,2020,country,14.053,2.235,1.99,67.349
+BRA,Brazil,2021,country,14.705,2.24,1.99,70.174
+BRA,Brazil,2022,country,14.559,2.15,1.99,69.228
+BRA,Brazil,2023,country,14.504,2.048,1.99,68.694
+BRA,Brazil,2024,country,15.767,2.099,1.99,74.373
+BRN,Brunei Darussalam,2000,country,0,0,0,0
+BRN,Brunei Darussalam,2001,country,0,0,0,0
+BRN,Brunei Darussalam,2002,country,0,0,0,0
+BRN,Brunei Darussalam,2003,country,0,0,0,0
+BRN,Brunei Darussalam,2004,country,0,0,0,0
+BRN,Brunei Darussalam,2005,country,0,0,0,0
+BRN,Brunei Darussalam,2006,country,0,0,0,0
+BRN,Brunei Darussalam,2007,country,0,0,0,0
+BRN,Brunei Darussalam,2008,country,0,0,0,0
+BRN,Brunei Darussalam,2009,country,0,0,0,0
+BRN,Brunei Darussalam,2010,country,0,0,0,0
+BRN,Brunei Darussalam,2011,country,0,0,0,0
+BRN,Brunei Darussalam,2012,country,0,0,0,0
+BRN,Brunei Darussalam,2013,country,0,0,0,0
+BRN,Brunei Darussalam,2014,country,0,0,0,0
+BRN,Brunei Darussalam,2015,country,0,0,0,0
+BRN,Brunei Darussalam,2016,country,0,0,0,0
+BRN,Brunei Darussalam,2017,country,0,0,0,0
+BRN,Brunei Darussalam,2018,country,0,0,0,0
+BRN,Brunei Darussalam,2019,country,0,0,0,0
+BRN,Brunei Darussalam,2020,country,0,0,0,0
+BRN,Brunei Darussalam,2021,country,0,0,0,0
+BRN,Brunei Darussalam,2022,country,0,0,0,0
+BRN,Brunei Darussalam,2023,country,0,0,0,0
+BRN,Brunei Darussalam,2024,country,0,0,0,0
+BGR,Bulgaria,2000,country,18.18,44.789,3.53,2225.167
+BGR,Bulgaria,2001,country,19.55,45.005,3.53,2440.961
+BGR,Bulgaria,2002,country,20.22,48.051,2.72,2580.016
+BGR,Bulgaria,2003,country,17.28,40.87,2.72,2222.415
+BGR,Bulgaria,2004,country,16.82,40.667,2.72,2179.643
+BGR,Bulgaria,2005,country,18.65,42.493,2.72,2435.053
+BGR,Bulgaria,2006,country,19.49,42.892,2.72,2564.129
+BGR,Bulgaria,2007,country,14.64,34.19,1.89,1940.271
+BGR,Bulgaria,2008,country,15.77,35.446,1.89,2104.754
+BGR,Bulgaria,2009,country,15.26,36.067,1.89,2049.851
+BGR,Bulgaria,2010,country,15.25,33.203,1.89,2062.037
+BGR,Bulgaria,2011,country,16.31,32.646,1.89,2219.553
+BGR,Bulgaria,2012,country,15.78,33.965,1.91,2159.902
+BGR,Bulgaria,2013,country,14.17,32.938,1.98,1979.049
+BGR,Bulgaria,2014,country,15.87,33.824,1.98,2243.562
+BGR,Bulgaria,2015,country,15.38,31.575,1.98,2202.105
+BGR,Bulgaria,2016,country,15.78,35.437,1.97,2288.901
+BGR,Bulgaria,2017,country,15.55,34.679,1.97,2285.599
+BGR,Bulgaria,2018,country,16.13,34.681,2.01,2403.589
+BGR,Bulgaria,2019,country,16.56,37.877,2.01,2502.748
+BGR,Bulgaria,2020,country,16.63,41.43,2.01,2538.662
+BGR,Bulgaria,2021,country,16.49,34.922,2.01,2534.077
+BGR,Bulgaria,2022,country,16.46,32.737,2.01,2545.979
+BGR,Bulgaria,2023,country,16.16,40.319,2.01,2506.749
+BGR,Bulgaria,2024,country,15.78,41.228,2.01,2449.77
+BFA,Burkina Faso,2000,country,0,0,0,0
+BFA,Burkina Faso,2001,country,0,0,0,0
+BFA,Burkina Faso,2002,country,0,0,0,0
+BFA,Burkina Faso,2003,country,0,0,0,0
+BFA,Burkina Faso,2004,country,0,0,0,0
+BFA,Burkina Faso,2005,country,0,0,0,0
+BFA,Burkina Faso,2006,country,0,0,0,0
+BFA,Burkina Faso,2007,country,0,0,0,0
+BFA,Burkina Faso,2008,country,0,0,0,0
+BFA,Burkina Faso,2009,country,0,0,0,0
+BFA,Burkina Faso,2010,country,0,0,0,0
+BFA,Burkina Faso,2011,country,0,0,0,0
+BFA,Burkina Faso,2012,country,0,0,0,0
+BFA,Burkina Faso,2013,country,0,0,0,0
+BFA,Burkina Faso,2014,country,0,0,0,0
+BFA,Burkina Faso,2015,country,0,0,0,0
+BFA,Burkina Faso,2016,country,0,0,0,0
+BFA,Burkina Faso,2017,country,0,0,0,0
+BFA,Burkina Faso,2018,country,0,0,0,0
+BFA,Burkina Faso,2019,country,0,0,0,0
+BFA,Burkina Faso,2020,country,0,0,0,0
+BFA,Burkina Faso,2021,country,0,0,0,0
+BFA,Burkina Faso,2022,country,0,0,0,0
+BFA,Burkina Faso,2023,country,0,0,0,0
+BFA,Burkina Faso,2024,country,0,0,0,0
+BDI,Burundi,2000,country,0,0,0,0
+BDI,Burundi,2001,country,0,0,0,0
+BDI,Burundi,2002,country,0,0,0,0
+BDI,Burundi,2003,country,0,0,0,0
+BDI,Burundi,2004,country,0,0,0,0
+BDI,Burundi,2005,country,0,0,0,0
+BDI,Burundi,2006,country,0,0,0,0
+BDI,Burundi,2007,country,0,0,0,0
+BDI,Burundi,2008,country,0,0,0,0
+BDI,Burundi,2009,country,0,0,0,0
+BDI,Burundi,2010,country,0,0,0,0
+BDI,Burundi,2011,country,0,0,0,0
+BDI,Burundi,2012,country,0,0,0,0
+BDI,Burundi,2013,country,0,0,0,0
+BDI,Burundi,2014,country,0,0,0,0
+BDI,Burundi,2015,country,0,0,0,0
+BDI,Burundi,2016,country,0,0,0,0
+BDI,Burundi,2017,country,0,0,0,0
+BDI,Burundi,2018,country,0,0,0,0
+BDI,Burundi,2019,country,0,0,0,0
+BDI,Burundi,2020,country,0,0,0,0
+BDI,Burundi,2021,country,0,0,0,0
+BDI,Burundi,2022,country,0,0,0,0
+BDI,Burundi,2023,country,0,0,0,0
+BDI,Burundi,2024,country,0,0,0,0
+CPV,Cabo Verde,2000,country,0,0,0,0
+CPV,Cabo Verde,2001,country,0,0,0,0
+CPV,Cabo Verde,2002,country,0,0,0,0
+CPV,Cabo Verde,2003,country,0,0,0,0
+CPV,Cabo Verde,2004,country,0,0,0,0
+CPV,Cabo Verde,2005,country,0,0,0,0
+CPV,Cabo Verde,2006,country,0,0,0,0
+CPV,Cabo Verde,2007,country,0,0,0,0
+CPV,Cabo Verde,2008,country,0,0,0,0
+CPV,Cabo Verde,2009,country,0,0,0,0
+CPV,Cabo Verde,2010,country,0,0,0,0
+CPV,Cabo Verde,2011,country,0,0,0,0
+CPV,Cabo Verde,2012,country,0,0,0,0
+CPV,Cabo Verde,2013,country,0,0,0,0
+CPV,Cabo Verde,2014,country,0,0,0,0
+CPV,Cabo Verde,2015,country,0,0,0,0
+CPV,Cabo Verde,2016,country,0,0,0,0
+CPV,Cabo Verde,2017,country,0,0,0,0
+CPV,Cabo Verde,2018,country,0,0,0,0
+CPV,Cabo Verde,2019,country,0,0,0,0
+CPV,Cabo Verde,2020,country,0,0,0,0
+CPV,Cabo Verde,2021,country,0,0,0,0
+CPV,Cabo Verde,2022,country,0,0,0,0
+CPV,Cabo Verde,2023,country,0,0,0,0
+CPV,Cabo Verde,2024,country,0,0,0,0
+CMR,Cameroon,2000,country,0,0,0,0
+CMR,Cameroon,2001,country,0,0,0,0
+CMR,Cameroon,2002,country,0,0,0,0
+CMR,Cameroon,2003,country,0,0,0,0
+CMR,Cameroon,2004,country,0,0,0,0
+CMR,Cameroon,2005,country,0,0,0,0
+CMR,Cameroon,2006,country,0,0,0,0
+CMR,Cameroon,2007,country,0,0,0,0
+CMR,Cameroon,2008,country,0,0,0,0
+CMR,Cameroon,2009,country,0,0,0,0
+CMR,Cameroon,2010,country,0,0,0,0
+CMR,Cameroon,2011,country,0,0,0,0
+CMR,Cameroon,2012,country,0,0,0,0
+CMR,Cameroon,2013,country,0,0,0,0
+CMR,Cameroon,2014,country,0,0,0,0
+CMR,Cameroon,2015,country,0,0,0,0
+CMR,Cameroon,2016,country,0,0,0,0
+CMR,Cameroon,2017,country,0,0,0,0
+CMR,Cameroon,2018,country,0,0,0,0
+CMR,Cameroon,2019,country,0,0,0,0
+CMR,Cameroon,2020,country,0,0,0,0
+CMR,Cameroon,2021,country,0,0,0,0
+CMR,Cameroon,2022,country,0,0,0,0
+CMR,Cameroon,2023,country,0,0,0,0
+CMR,Cameroon,2024,country,0,0,0,0
+CAN,Canada,2000,country,72.294,11.973,10.61,2355.949
+CAN,Canada,2001,country,76.162,12.958,10.61,2455.187
+CAN,Canada,2002,country,75,12.504,10.61,2391.643
+CAN,Canada,2003,country,74.372,12.643,10.61,2350.386
+CAN,Canada,2004,country,89.758,14.997,12.81,2810.312
+CAN,Canada,2005,country,91.4,14.731,13.35,2834.747
+CAN,Canada,2006,country,97.283,15.989,13.35,2986.78
+CAN,Canada,2007,country,92.832,14.638,13.35,2822.595
+CAN,Canada,2008,country,95.353,15.014,13.35,2867.992
+CAN,Canada,2009,country,89.465,14.574,12.66,2660.268
+CAN,Canada,2010,country,90.028,14.831,12.66,2647.423
+CAN,Canada,2011,country,92.938,14.561,12.66,2706.468
+CAN,Canada,2012,country,94.203,14.799,13.37,2713.736
+CAN,Canada,2013,country,102.72,15.666,14.03,2928.081
+CAN,Canada,2014,country,106.535,16.316,14.03,3006.57
+CAN,Canada,2015,country,101.101,15.293,14.03,2831.604
+CAN,Canada,2016,country,100.723,15.098,14.03,2789.276
+CAN,Canada,2017,country,100.595,15.029,14.03,2752.628
+CAN,Canada,2018,country,100.031,15.128,13.34,2698.245
+CAN,Canada,2019,country,100.494,15.326,13.34,2671.399
+CAN,Canada,2020,country,97.513,14.867,12.51,2564.199
+CAN,Canada,2021,country,91.985,14.099,13.09,2405.474
+CAN,Canada,2022,country,86.633,13.037,13.09,2224.203
+CAN,Canada,2023,country,88.428,13.743,12.67,2207.99
+CAN,Canada,2024,country,84.995,13.227,12.67,2059.869
+CYM,Cayman Islands,2000,country,0,0,0,0
+CYM,Cayman Islands,2001,country,0,0,0,0
+CYM,Cayman Islands,2002,country,0,0,0,0
+CYM,Cayman Islands,2003,country,0,0,0,0
+CYM,Cayman Islands,2004,country,0,0,0,0
+CYM,Cayman Islands,2005,country,0,0,0,0
+CYM,Cayman Islands,2006,country,0,0,0,0
+CYM,Cayman Islands,2007,country,0,0,0,0
+CYM,Cayman Islands,2008,country,0,0,0,0
+CYM,Cayman Islands,2009,country,0,0,0,0
+CYM,Cayman Islands,2010,country,0,0,0,0
+CYM,Cayman Islands,2011,country,0,0,0,0
+CYM,Cayman Islands,2012,country,0,0,0,0
+CYM,Cayman Islands,2013,country,0,0,0,0
+CYM,Cayman Islands,2014,country,0,0,0,0
+CYM,Cayman Islands,2015,country,0,0,0,0
+CYM,Cayman Islands,2016,country,0,0,0,0
+CYM,Cayman Islands,2017,country,0,0,0,0
+CYM,Cayman Islands,2018,country,0,0,0,0
+CYM,Cayman Islands,2019,country,0,0,0,0
+CYM,Cayman Islands,2020,country,0,0,0,0
+CYM,Cayman Islands,2021,country,0,0,0,0
+CYM,Cayman Islands,2022,country,0,0,0,0
+CYM,Cayman Islands,2023,country,0,0,0,0
+CYM,Cayman Islands,2024,country,0,0,0,0
+CAF,Central African Republic,2000,country,0,0,0,0
+CAF,Central African Republic,2001,country,0,0,0,0
+CAF,Central African Republic,2002,country,0,0,0,0
+CAF,Central African Republic,2003,country,0,0,0,0
+CAF,Central African Republic,2004,country,0,0,0,0
+CAF,Central African Republic,2005,country,0,0,0,0
+CAF,Central African Republic,2006,country,0,0,0,0
+CAF,Central African Republic,2007,country,0,0,0,0
+CAF,Central African Republic,2008,country,0,0,0,0
+CAF,Central African Republic,2009,country,0,0,0,0
+CAF,Central African Republic,2010,country,0,0,0,0
+CAF,Central African Republic,2011,country,0,0,0,0
+CAF,Central African Republic,2012,country,0,0,0,0
+CAF,Central African Republic,2013,country,0,0,0,0
+CAF,Central African Republic,2014,country,0,0,0,0
+CAF,Central African Republic,2015,country,0,0,0,0
+CAF,Central African Republic,2016,country,0,0,0,0
+CAF,Central African Republic,2017,country,0,0,0,0
+CAF,Central African Republic,2018,country,0,0,0,0
+CAF,Central African Republic,2019,country,0,0,0,0
+CAF,Central African Republic,2020,country,0,0,0,0
+CAF,Central African Republic,2021,country,0,0,0,0
+CAF,Central African Republic,2022,country,0,0,0,0
+CAF,Central African Republic,2023,country,0,0,0,0
+TCD,Chad,2000,country,0,0,0,0
+TCD,Chad,2001,country,0,0,0,0
+TCD,Chad,2002,country,0,0,0,0
+TCD,Chad,2003,country,0,0,0,0
+TCD,Chad,2004,country,0,0,0,0
+TCD,Chad,2005,country,0,0,0,0
+TCD,Chad,2006,country,0,0,0,0
+TCD,Chad,2007,country,0,0,0,0
+TCD,Chad,2008,country,0,0,0,0
+TCD,Chad,2009,country,0,0,0,0
+TCD,Chad,2010,country,0,0,0,0
+TCD,Chad,2011,country,0,0,0,0
+TCD,Chad,2012,country,0,0,0,0
+TCD,Chad,2013,country,0,0,0,0
+TCD,Chad,2014,country,0,0,0,0
+TCD,Chad,2015,country,0,0,0,0
+TCD,Chad,2016,country,0,0,0,0
+TCD,Chad,2017,country,0,0,0,0
+TCD,Chad,2018,country,0,0,0,0
+TCD,Chad,2019,country,0,0,0,0
+TCD,Chad,2020,country,0,0,0,0
+TCD,Chad,2021,country,0,0,0,0
+TCD,Chad,2022,country,0,0,0,0
+TCD,Chad,2023,country,0,0,0,0
+TCD,Chad,2024,country,0,0,0,0
+CHL,Chile,2000,country,0,0,0,0
+CHL,Chile,2001,country,0,0,0,0
+CHL,Chile,2002,country,0,0,0,0
+CHL,Chile,2003,country,0,0,0,0
+CHL,Chile,2004,country,0,0,0,0
+CHL,Chile,2005,country,0,0,0,0
+CHL,Chile,2006,country,0,0,0,0
+CHL,Chile,2007,country,0,0,0,0
+CHL,Chile,2008,country,0,0,0,0
+CHL,Chile,2009,country,0,0,0,0
+CHL,Chile,2010,country,0,0,0,0
+CHL,Chile,2011,country,0,0,0,0
+CHL,Chile,2012,country,0,0,0,0
+CHL,Chile,2013,country,0,0,0,0
+CHL,Chile,2014,country,0,0,0,0
+CHL,Chile,2015,country,0,0,0,0
+CHL,Chile,2016,country,0,0,0,0
+CHL,Chile,2017,country,0,0,0,0
+CHL,Chile,2018,country,0,0,0,0
+CHL,Chile,2019,country,0,0,0,0
+CHL,Chile,2020,country,0,0,0,0
+CHL,Chile,2021,country,0,0,0,0
+CHL,Chile,2022,country,0,0,0,0
+CHL,Chile,2023,country,0,0,0,0
+CHL,Chile,2024,country,0,0,0,0
+CHN,China,2000,country,16.737,1.235,2.28,13.256
+CHN,China,2001,country,17.472,1.18,2.28,13.737
+CHN,China,2002,country,25.127,1.519,4.91,19.624
+CHN,China,2003,country,43.342,2.269,5.64,33.64
+CHN,China,2004,country,50.469,2.291,6.29,38.94
+CHN,China,2005,country,53.088,2.123,6.96,40.72
+CHN,China,2006,country,54.843,1.914,6.96,41.832
+CHN,China,2007,country,62.13,1.893,9.08,47.144
+CHN,China,2008,country,68.394,1.956,9.08,51.632
+CHN,China,2009,country,70.05,1.886,9.08,52.619
+CHN,China,2010,country,74.742,1.781,10.82,55.873
+CHN,China,2011,country,87.2,1.854,12.57,64.831
+CHN,China,2012,country,98.318,1.975,12.57,72.603
+CHN,China,2013,country,111.501,2.057,14.66,81.791
+CHN,China,2014,country,133.218,2.304,20.08,97.108
+CHN,China,2015,country,171.378,2.955,27.17,124.2
+CHN,China,2016,country,213.178,3.493,33.64,153.61
+CHN,China,2017,country,248.1,3.775,35.82,177.695
+CHN,China,2018,country,295,4.136,44.66,210.3
+CHN,China,2019,country,348.7,4.667,48.74,247.701
+CHN,China,2020,country,366.2,4.728,49.89,259.514
+CHN,China,2021,country,407.5,4.796,53.26,288.524
+CHN,China,2022,country,417.78,4.747,55.53,295.842
+CHN,China,2023,country,434.72,4.623,56.91,308.157
+CHN,China,2024,country,450.85,4.497,60.83,319.984
+COL,Colombia,2000,country,0,0,0,0
+COL,Colombia,2001,country,0,0,0,0
+COL,Colombia,2002,country,0,0,0,0
+COL,Colombia,2003,country,0,0,0,0
+COL,Colombia,2004,country,0,0,0,0
+COL,Colombia,2005,country,0,0,0,0
+COL,Colombia,2006,country,0,0,0,0
+COL,Colombia,2007,country,0,0,0,0
+COL,Colombia,2008,country,0,0,0,0
+COL,Colombia,2009,country,0,0,0,0
+COL,Colombia,2010,country,0,0,0,0
+COL,Colombia,2011,country,0,0,0,0
+COL,Colombia,2012,country,0,0,0,0
+COL,Colombia,2013,country,0,0,0,0
+COL,Colombia,2014,country,0,0,0,0
+COL,Colombia,2015,country,0,0,0,0
+COL,Colombia,2016,country,0,0,0,0
+COL,Colombia,2017,country,0,0,0,0
+COL,Colombia,2018,country,0,0,0,0
+COL,Colombia,2019,country,0,0,0,0
+COL,Colombia,2020,country,0,0,0,0
+COL,Colombia,2021,country,0,0,0,0
+COL,Colombia,2022,country,0,0,0,0
+COL,Colombia,2023,country,0,0,0,0
+COL,Colombia,2024,country,0,0,0,0
+COM,Comoros,2000,country,0,0,0,0
+COM,Comoros,2001,country,0,0,0,0
+COM,Comoros,2002,country,0,0,0,0
+COM,Comoros,2003,country,0,0,0,0
+COM,Comoros,2004,country,0,0,0,0
+COM,Comoros,2005,country,0,0,0,0
+COM,Comoros,2006,country,0,0,0,0
+COM,Comoros,2007,country,0,0,0,0
+COM,Comoros,2008,country,0,0,0,0
+COM,Comoros,2009,country,0,0,0,0
+COM,Comoros,2010,country,0,0,0,0
+COM,Comoros,2011,country,0,0,0,0
+COM,Comoros,2012,country,0,0,0,0
+COM,Comoros,2013,country,0,0,0,0
+COM,Comoros,2014,country,0,0,0,0
+COM,Comoros,2015,country,0,0,0,0
+COM,Comoros,2016,country,0,0,0,0
+COM,Comoros,2017,country,0,0,0,0
+COM,Comoros,2018,country,0,0,0,0
+COM,Comoros,2019,country,0,0,0,0
+COM,Comoros,2020,country,0,0,0,0
+COM,Comoros,2021,country,0,0,0,0
+COM,Comoros,2022,country,0,0,0,0
+COM,Comoros,2023,country,0,0,0,0
+COG,Congo,2000,country,0,0,0,0
+COG,Congo,2001,country,0,0,0,0
+COG,Congo,2002,country,0,0,0,0
+COG,Congo,2003,country,0,0,0,0
+COG,Congo,2004,country,0,0,0,0
+COG,Congo,2005,country,0,0,0,0
+COG,Congo,2006,country,0,0,0,0
+COG,Congo,2007,country,0,0,0,0
+COG,Congo,2008,country,0,0,0,0
+COG,Congo,2009,country,0,0,0,0
+COG,Congo,2010,country,0,0,0,0
+COG,Congo,2011,country,0,0,0,0
+COG,Congo,2012,country,0,0,0,0
+COG,Congo,2013,country,0,0,0,0
+COG,Congo,2014,country,0,0,0,0
+COG,Congo,2015,country,0,0,0,0
+COG,Congo,2016,country,0,0,0,0
+COG,Congo,2017,country,0,0,0,0
+COG,Congo,2018,country,0,0,0,0
+COG,Congo,2019,country,0,0,0,0
+COG,Congo,2020,country,0,0,0,0
+COG,Congo,2021,country,0,0,0,0
+COG,Congo,2022,country,0,0,0,0
+COG,Congo,2023,country,0,0,0,0
+COG,Congo,2024,country,0,0,0,0
+COD,Congo (DRC),2000,country,0,0,0,0
+COD,Congo (DRC),2001,country,0,0,0,0
+COD,Congo (DRC),2002,country,0,0,0,0
+COD,Congo (DRC),2003,country,0,0,0,0
+COD,Congo (DRC),2004,country,0,0,0,0
+COD,Congo (DRC),2005,country,0,0,0,0
+COD,Congo (DRC),2006,country,0,0,0,0
+COD,Congo (DRC),2007,country,0,0,0,0
+COD,Congo (DRC),2008,country,0,0,0,0
+COD,Congo (DRC),2009,country,0,0,0,0
+COD,Congo (DRC),2010,country,0,0,0,0
+COD,Congo (DRC),2011,country,0,0,0,0
+COD,Congo (DRC),2012,country,0,0,0,0
+COD,Congo (DRC),2013,country,0,0,0,0
+COD,Congo (DRC),2014,country,0,0,0,0
+COD,Congo (DRC),2015,country,0,0,0,0
+COD,Congo (DRC),2016,country,0,0,0,0
+COD,Congo (DRC),2017,country,0,0,0,0
+COD,Congo (DRC),2018,country,0,0,0,0
+COD,Congo (DRC),2019,country,0,0,0,0
+COD,Congo (DRC),2020,country,0,0,0,0
+COD,Congo (DRC),2021,country,0,0,0,0
+COD,Congo (DRC),2022,country,0,0,0,0
+COD,Congo (DRC),2023,country,0,0,0,0
+COD,Congo (DRC),2024,country,0,0,0,0
+COK,Cook Islands (the),2000,country,0,0,0,
+COK,Cook Islands (the),2001,country,0,0,0,
+COK,Cook Islands (the),2002,country,0,0,0,
+COK,Cook Islands (the),2003,country,0,0,0,
+COK,Cook Islands (the),2004,country,0,0,0,
+COK,Cook Islands (the),2005,country,0,0,0,
+COK,Cook Islands (the),2006,country,0,0,0,
+COK,Cook Islands (the),2007,country,0,0,0,
+COK,Cook Islands (the),2008,country,0,0,0,
+COK,Cook Islands (the),2009,country,0,0,0,
+COK,Cook Islands (the),2010,country,0,0,0,
+COK,Cook Islands (the),2011,country,0,0,0,
+COK,Cook Islands (the),2012,country,0,0,0,
+COK,Cook Islands (the),2013,country,0,0,0,
+COK,Cook Islands (the),2014,country,0,0,0,
+COK,Cook Islands (the),2015,country,0,0,0,
+COK,Cook Islands (the),2016,country,0,0,0,
+COK,Cook Islands (the),2017,country,0,0,0,
+COK,Cook Islands (the),2018,country,0,0,0,
+COK,Cook Islands (the),2019,country,0,0,0,
+COK,Cook Islands (the),2020,country,0,0,0,
+COK,Cook Islands (the),2021,country,0,0,0,
+COK,Cook Islands (the),2022,country,0,0,0,
+COK,Cook Islands (the),2023,country,0,0,0,
+COK,Cook Islands (the),2024,country,0,0,0,
+CRI,Costa Rica,2000,country,0,0,0,0
+CRI,Costa Rica,2001,country,0,0,0,0
+CRI,Costa Rica,2002,country,0,0,0,0
+CRI,Costa Rica,2003,country,0,0,0,0
+CRI,Costa Rica,2004,country,0,0,0,0
+CRI,Costa Rica,2005,country,0,0,0,0
+CRI,Costa Rica,2006,country,0,0,0,0
+CRI,Costa Rica,2007,country,0,0,0,0
+CRI,Costa Rica,2008,country,0,0,0,0
+CRI,Costa Rica,2009,country,0,0,0,0
+CRI,Costa Rica,2010,country,0,0,0,0
+CRI,Costa Rica,2011,country,0,0,0,0
+CRI,Costa Rica,2012,country,0,0,0,0
+CRI,Costa Rica,2013,country,0,0,0,0
+CRI,Costa Rica,2014,country,0,0,0,0
+CRI,Costa Rica,2015,country,0,0,0,0
+CRI,Costa Rica,2016,country,0,0,0,0
+CRI,Costa Rica,2017,country,0,0,0,0
+CRI,Costa Rica,2018,country,0,0,0,0
+CRI,Costa Rica,2019,country,0,0,0,0
+CRI,Costa Rica,2020,country,0,0,0,0
+CRI,Costa Rica,2021,country,0,0,0,0
+CRI,Costa Rica,2022,country,0,0,0,0
+CRI,Costa Rica,2023,country,0,0,0,0
+CRI,Costa Rica,2024,country,0,0,0,0
+CIV,Cote d'Ivoire,2000,country,0,0,0,0
+CIV,Cote d'Ivoire,2001,country,0,0,0,0
+CIV,Cote d'Ivoire,2002,country,0,0,0,0
+CIV,Cote d'Ivoire,2003,country,0,0,0,0
+CIV,Cote d'Ivoire,2004,country,0,0,0,0
+CIV,Cote d'Ivoire,2005,country,0,0,0,0
+CIV,Cote d'Ivoire,2006,country,0,0,0,0
+CIV,Cote d'Ivoire,2007,country,0,0,0,0
+CIV,Cote d'Ivoire,2008,country,0,0,0,0
+CIV,Cote d'Ivoire,2009,country,0,0,0,0
+CIV,Cote d'Ivoire,2010,country,0,0,0,0
+CIV,Cote d'Ivoire,2011,country,0,0,0,0
+CIV,Cote d'Ivoire,2012,country,0,0,0,0
+CIV,Cote d'Ivoire,2013,country,0,0,0,0
+CIV,Cote d'Ivoire,2014,country,0,0,0,0
+CIV,Cote d'Ivoire,2015,country,0,0,0,0
+CIV,Cote d'Ivoire,2016,country,0,0,0,0
+CIV,Cote d'Ivoire,2017,country,0,0,0,0
+CIV,Cote d'Ivoire,2018,country,0,0,0,0
+CIV,Cote d'Ivoire,2019,country,0,0,0,0
+CIV,Cote d'Ivoire,2020,country,0,0,0,0
+CIV,Cote d'Ivoire,2021,country,0,0,0,0
+CIV,Cote d'Ivoire,2022,country,0,0,0,0
+CIV,Cote d'Ivoire,2023,country,0,0,0,0
+CIV,Cote d'Ivoire,2024,country,0,0,0,0
+HRV,Croatia,2000,country,0,0,0,0
+HRV,Croatia,2001,country,0,0,0,0
+HRV,Croatia,2002,country,0,0,0,0
+HRV,Croatia,2003,country,0,0,0,0
+HRV,Croatia,2004,country,0,0,0,0
+HRV,Croatia,2005,country,0,0,0,0
+HRV,Croatia,2006,country,0,0,0,0
+HRV,Croatia,2007,country,0,0,0,0
+HRV,Croatia,2008,country,0,0,0,0
+HRV,Croatia,2009,country,0,0,0,0
+HRV,Croatia,2010,country,0,0,0,0
+HRV,Croatia,2011,country,0,0,0,0
+HRV,Croatia,2012,country,0,0,0,0
+HRV,Croatia,2013,country,0,0,0,0
+HRV,Croatia,2014,country,0,0,0,0
+HRV,Croatia,2015,country,0,0,0,0
+HRV,Croatia,2016,country,0,0,0,0
+HRV,Croatia,2017,country,0,0,0,0
+HRV,Croatia,2018,country,0,0,0,0
+HRV,Croatia,2019,country,0,0,0,0
+HRV,Croatia,2020,country,0,0,0,0
+HRV,Croatia,2021,country,0,0,0,0
+HRV,Croatia,2022,country,0,0,0,0
+HRV,Croatia,2023,country,0,0,0,0
+HRV,Croatia,2024,country,0,0,0,0
+CUB,Cuba,2000,country,0,0,0,0
+CUB,Cuba,2001,country,0,0,0,0
+CUB,Cuba,2002,country,0,0,0,0
+CUB,Cuba,2003,country,0,0,0,0
+CUB,Cuba,2004,country,0,0,0,0
+CUB,Cuba,2005,country,0,0,0,0
+CUB,Cuba,2006,country,0,0,0,0
+CUB,Cuba,2007,country,0,0,0,0
+CUB,Cuba,2008,country,0,0,0,0
+CUB,Cuba,2009,country,0,0,0,0
+CUB,Cuba,2010,country,0,0,0,0
+CUB,Cuba,2011,country,0,0,0,0
+CUB,Cuba,2012,country,0,0,0,0
+CUB,Cuba,2013,country,0,0,0,0
+CUB,Cuba,2014,country,0,0,0,0
+CUB,Cuba,2015,country,0,0,0,0
+CUB,Cuba,2016,country,0,0,0,0
+CUB,Cuba,2017,country,0,0,0,0
+CUB,Cuba,2018,country,0,0,0,0
+CUB,Cuba,2019,country,0,0,0,0
+CUB,Cuba,2020,country,0,0,0,0
+CUB,Cuba,2021,country,0,0,0,0
+CUB,Cuba,2022,country,0,0,0,0
+CUB,Cuba,2023,country,0,0,0,0
+CUB,Cuba,2024,country,0,0,0,0
+CYP,Cyprus,2000,country,0,0,0,0
+CYP,Cyprus,2001,country,0,0,0,0
+CYP,Cyprus,2002,country,0,0,0,0
+CYP,Cyprus,2003,country,0,0,0,0
+CYP,Cyprus,2004,country,0,0,0,0
+CYP,Cyprus,2005,country,0,0,0,0
+CYP,Cyprus,2006,country,0,0,0,0
+CYP,Cyprus,2007,country,0,0,0,0
+CYP,Cyprus,2008,country,0,0,0,0
+CYP,Cyprus,2009,country,0,0,0,0
+CYP,Cyprus,2010,country,0,0,0,0
+CYP,Cyprus,2011,country,0,0,0,0
+CYP,Cyprus,2012,country,0,0,0,0
+CYP,Cyprus,2013,country,0,0,0,0
+CYP,Cyprus,2014,country,0,0,0,0
+CYP,Cyprus,2015,country,0,0,0,0
+CYP,Cyprus,2016,country,0,0,0,0
+CYP,Cyprus,2017,country,0,0,0,0
+CYP,Cyprus,2018,country,0,0,0,0
+CYP,Cyprus,2019,country,0,0,0,0
+CYP,Cyprus,2020,country,0,0,0,0
+CYP,Cyprus,2021,country,0,0,0,0
+CYP,Cyprus,2022,country,0,0,0,0
+CYP,Cyprus,2023,country,0,0,0,0
+CYP,Cyprus,2024,country,0,0,0,0
+CZE,Czechia,2000,country,13.59,18.642,1.76,1325.199
+CZE,Czechia,2001,country,14.75,19.873,1.76,1443.728
+CZE,Czechia,2002,country,18.74,24.658,2.76,1837.811
+CZE,Czechia,2003,country,25.87,31.248,3.76,2537.768
+CZE,Czechia,2004,country,26.33,31.424,3.76,2582.106
+CZE,Czechia,2005,country,24.73,30.184,3.76,2421.847
+CZE,Czechia,2006,country,26.05,31.138,3.76,2544.217
+CZE,Czechia,2007,country,26.17,29.817,3.76,2541.066
+CZE,Czechia,2008,country,26.55,31.88,3.76,2556.67
+CZE,Czechia,2009,country,27.21,33.329,3.83,2605.34
+CZE,Czechia,2010,country,28,32.856,3.9,2673.182
+CZE,Czechia,2011,country,28.28,32.641,3.97,2694.337
+CZE,Czechia,2012,country,30.32,35.02,4.04,2884.656
+CZE,Czechia,2013,country,30.75,35.793,4.29,2924.596
+CZE,Czechia,2014,country,30.33,35.691,4.29,2881.615
+CZE,Czechia,2015,country,26.84,32.537,4.29,2545.027
+CZE,Czechia,2016,country,24.1,29.39,4.29,2280.829
+CZE,Czechia,2017,country,28.34,33.046,4.29,2674.989
+CZE,Czechia,2018,country,29.92,34.454,4.29,2814.695
+CZE,Czechia,2019,country,30.25,35.289,4.29,2834.555
+CZE,Czechia,2020,country,30.04,37.503,4.29,2808.039
+CZE,Czechia,2021,country,30.73,36.732,4.29,2925.059
+CZE,Czechia,2022,country,31.02,37.048,4.29,2906.64
+CZE,Czechia,2023,country,30.41,40.119,4.29,2799.142
+CZE,Czechia,2024,country,29.7,40.781,4.29,2723.514
+DNK,Denmark,2000,country,0,0,0,0
+DNK,Denmark,2001,country,0,0,0,0
+DNK,Denmark,2002,country,0,0,0,0
+DNK,Denmark,2003,country,0,0,0,0
+DNK,Denmark,2004,country,0,0,0,0
+DNK,Denmark,2005,country,0,0,0,0
+DNK,Denmark,2006,country,0,0,0,0
+DNK,Denmark,2007,country,0,0,0,0
+DNK,Denmark,2008,country,0,0,0,0
+DNK,Denmark,2009,country,0,0,0,0
+DNK,Denmark,2010,country,0,0,0,0
+DNK,Denmark,2011,country,0,0,0,0
+DNK,Denmark,2012,country,0,0,0,0
+DNK,Denmark,2013,country,0,0,0,0
+DNK,Denmark,2014,country,0,0,0,0
+DNK,Denmark,2015,country,0,0,0,0
+DNK,Denmark,2016,country,0,0,0,0
+DNK,Denmark,2017,country,0,0,0,0
+DNK,Denmark,2018,country,0,0,0,0
+DNK,Denmark,2019,country,0,0,0,0
+DNK,Denmark,2020,country,0,0,0,0
+DNK,Denmark,2021,country,0,0,0,0
+DNK,Denmark,2022,country,0,0,0,0
+DNK,Denmark,2023,country,0,0,0,0
+DNK,Denmark,2024,country,0,0,0,0
+DJI,Djibouti,2000,country,0,0,0,0
+DJI,Djibouti,2001,country,0,0,0,0
+DJI,Djibouti,2002,country,0,0,0,0
+DJI,Djibouti,2003,country,0,0,0,0
+DJI,Djibouti,2004,country,0,0,0,0
+DJI,Djibouti,2005,country,0,0,0,0
+DJI,Djibouti,2006,country,0,0,0,0
+DJI,Djibouti,2007,country,0,0,0,0
+DJI,Djibouti,2008,country,0,0,0,0
+DJI,Djibouti,2009,country,0,0,0,0
+DJI,Djibouti,2010,country,0,0,0,0
+DJI,Djibouti,2011,country,0,0,0,0
+DJI,Djibouti,2012,country,0,0,0,0
+DJI,Djibouti,2013,country,0,0,0,0
+DJI,Djibouti,2014,country,0,0,0,0
+DJI,Djibouti,2015,country,0,0,0,0
+DJI,Djibouti,2016,country,0,0,0,0
+DJI,Djibouti,2017,country,0,0,0,0
+DJI,Djibouti,2018,country,0,0,0,0
+DJI,Djibouti,2019,country,0,0,0,0
+DJI,Djibouti,2020,country,0,0,0,0
+DJI,Djibouti,2021,country,0,0,0,0
+DJI,Djibouti,2022,country,0,0,0,0
+DJI,Djibouti,2023,country,0,0,0,0
+DJI,Djibouti,2024,country,0,0,0,0
+DMA,Dominica,2000,country,0,0,0,0
+DMA,Dominica,2001,country,0,0,0,0
+DMA,Dominica,2002,country,0,0,0,0
+DMA,Dominica,2003,country,0,0,0,0
+DMA,Dominica,2004,country,0,0,0,0
+DMA,Dominica,2005,country,0,0,0,0
+DMA,Dominica,2006,country,0,0,0,0
+DMA,Dominica,2007,country,0,0,0,0
+DMA,Dominica,2008,country,0,0,0,0
+DMA,Dominica,2009,country,0,0,0,0
+DMA,Dominica,2010,country,0,0,0,0
+DMA,Dominica,2011,country,0,0,0,0
+DMA,Dominica,2012,country,0,0,0,0
+DMA,Dominica,2013,country,0,0,0,0
+DMA,Dominica,2014,country,0,0,0,0
+DMA,Dominica,2015,country,0,0,0,0
+DMA,Dominica,2016,country,0,0,0,0
+DMA,Dominica,2017,country,0,0,0,0
+DMA,Dominica,2018,country,0,0,0,0
+DMA,Dominica,2019,country,0,0,0,0
+DMA,Dominica,2020,country,0,0,0,0
+DMA,Dominica,2021,country,0,0,0,0
+DMA,Dominica,2022,country,0,0,0,0
+DMA,Dominica,2023,country,0,0,0,0
+DOM,Dominican Republic,2000,country,0,0,0,0
+DOM,Dominican Republic,2001,country,0,0,0,0
+DOM,Dominican Republic,2002,country,0,0,0,0
+DOM,Dominican Republic,2003,country,0,0,0,0
+DOM,Dominican Republic,2004,country,0,0,0,0
+DOM,Dominican Republic,2005,country,0,0,0,0
+DOM,Dominican Republic,2006,country,0,0,0,0
+DOM,Dominican Republic,2007,country,0,0,0,0
+DOM,Dominican Republic,2008,country,0,0,0,0
+DOM,Dominican Republic,2009,country,0,0,0,0
+DOM,Dominican Republic,2010,country,0,0,0,0
+DOM,Dominican Republic,2011,country,0,0,0,0
+DOM,Dominican Republic,2012,country,0,0,0,0
+DOM,Dominican Republic,2013,country,0,0,0,0
+DOM,Dominican Republic,2014,country,0,0,0,0
+DOM,Dominican Republic,2015,country,0,0,0,0
+DOM,Dominican Republic,2016,country,0,0,0,0
+DOM,Dominican Republic,2017,country,0,0,0,0
+DOM,Dominican Republic,2018,country,0,0,0,0
+DOM,Dominican Republic,2019,country,0,0,0,0
+DOM,Dominican Republic,2020,country,0,0,0,0
+DOM,Dominican Republic,2021,country,0,0,0,0
+DOM,Dominican Republic,2022,country,0,0,0,0
+DOM,Dominican Republic,2023,country,0,0,0,0
+DOM,Dominican Republic,2024,country,0,0,0,0
+ECU,Ecuador,2000,country,0,0,0,0
+ECU,Ecuador,2001,country,0,0,0,0
+ECU,Ecuador,2002,country,0,0,0,0
+ECU,Ecuador,2003,country,0,0,0,0
+ECU,Ecuador,2004,country,0,0,0,0
+ECU,Ecuador,2005,country,0,0,0,0
+ECU,Ecuador,2006,country,0,0,0,0
+ECU,Ecuador,2007,country,0,0,0,0
+ECU,Ecuador,2008,country,0,0,0,0
+ECU,Ecuador,2009,country,0,0,0,0
+ECU,Ecuador,2010,country,0,0,0,0
+ECU,Ecuador,2011,country,0,0,0,0
+ECU,Ecuador,2012,country,0,0,0,0
+ECU,Ecuador,2013,country,0,0,0,0
+ECU,Ecuador,2014,country,0,0,0,0
+ECU,Ecuador,2015,country,0,0,0,0
+ECU,Ecuador,2016,country,0,0,0,0
+ECU,Ecuador,2017,country,0,0,0,0
+ECU,Ecuador,2018,country,0,0,0,0
+ECU,Ecuador,2019,country,0,0,0,0
+ECU,Ecuador,2020,country,0,0,0,0
+ECU,Ecuador,2021,country,0,0,0,0
+ECU,Ecuador,2022,country,0,0,0,0
+ECU,Ecuador,2023,country,0,0,0,0
+ECU,Ecuador,2024,country,0,0,0,0
+GNQ,Equatorial Guinea,2000,country,0,0,0,0
+GNQ,Equatorial Guinea,2001,country,0,0,0,0
+GNQ,Equatorial Guinea,2002,country,0,0,0,0
+GNQ,Equatorial Guinea,2003,country,0,0,0,0
+GNQ,Equatorial Guinea,2004,country,0,0,0,0
+GNQ,Equatorial Guinea,2005,country,0,0,0,0
+GNQ,Equatorial Guinea,2006,country,0,0,0,0
+GNQ,Equatorial Guinea,2007,country,0,0,0,0
+GNQ,Equatorial Guinea,2008,country,0,0,0,0
+GNQ,Equatorial Guinea,2009,country,0,0,0,0
+GNQ,Equatorial Guinea,2010,country,0,0,0,0
+GNQ,Equatorial Guinea,2011,country,0,0,0,0
+GNQ,Equatorial Guinea,2012,country,0,0,0,0
+GNQ,Equatorial Guinea,2013,country,0,0,0,0
+GNQ,Equatorial Guinea,2014,country,0,0,0,0
+GNQ,Equatorial Guinea,2015,country,0,0,0,0
+GNQ,Equatorial Guinea,2016,country,0,0,0,0
+GNQ,Equatorial Guinea,2017,country,0,0,0,0
+GNQ,Equatorial Guinea,2018,country,0,0,0,0
+GNQ,Equatorial Guinea,2019,country,0,0,0,0
+GNQ,Equatorial Guinea,2020,country,0,0,0,0
+GNQ,Equatorial Guinea,2021,country,0,0,0,0
+GNQ,Equatorial Guinea,2022,country,0,0,0,0
+GNQ,Equatorial Guinea,2023,country,0,0,0,0
+GNQ,Equatorial Guinea,2024,country,0,0,0,0
+ERI,Eritrea,2000,country,0,0,0,0
+ERI,Eritrea,2001,country,0,0,0,0
+ERI,Eritrea,2002,country,0,0,0,0
+ERI,Eritrea,2003,country,0,0,0,0
+ERI,Eritrea,2004,country,0,0,0,0
+ERI,Eritrea,2005,country,0,0,0,0
+ERI,Eritrea,2006,country,0,0,0,0
+ERI,Eritrea,2007,country,0,0,0,0
+ERI,Eritrea,2008,country,0,0,0,0
+ERI,Eritrea,2009,country,0,0,0,0
+ERI,Eritrea,2010,country,0,0,0,0
+ERI,Eritrea,2011,country,0,0,0,0
+ERI,Eritrea,2012,country,0,0,0,0
+ERI,Eritrea,2013,country,0,0,0,0
+ERI,Eritrea,2014,country,0,0,0,0
+ERI,Eritrea,2015,country,0,0,0,0
+ERI,Eritrea,2016,country,0,0,0,0
+ERI,Eritrea,2017,country,0,0,0,0
+ERI,Eritrea,2018,country,0,0,0,0
+ERI,Eritrea,2019,country,0,0,0,0
+ERI,Eritrea,2020,country,0,0,0,0
+ERI,Eritrea,2021,country,0,0,0,0
+ERI,Eritrea,2022,country,0,0,0,0
+ERI,Eritrea,2023,country,0,0,0,0
+ERI,Eritrea,2024,country,0,0,0,0
+EST,Estonia,2000,country,0,0,0,0
+EST,Estonia,2001,country,0,0,0,0
+EST,Estonia,2002,country,0,0,0,0
+EST,Estonia,2003,country,0,0,0,0
+EST,Estonia,2004,country,0,0,0,0
+EST,Estonia,2005,country,0,0,0,0
+EST,Estonia,2006,country,0,0,0,0
+EST,Estonia,2007,country,0,0,0,0
+EST,Estonia,2008,country,0,0,0,0
+EST,Estonia,2009,country,0,0,0,0
+EST,Estonia,2010,country,0,0,0,0
+EST,Estonia,2011,country,0,0,0,0
+EST,Estonia,2012,country,0,0,0,0
+EST,Estonia,2013,country,0,0,0,0
+EST,Estonia,2014,country,0,0,0,0
+EST,Estonia,2015,country,0,0,0,0
+EST,Estonia,2016,country,0,0,0,0
+EST,Estonia,2017,country,0,0,0,0
+EST,Estonia,2018,country,0,0,0,0
+EST,Estonia,2019,country,0,0,0,0
+EST,Estonia,2020,country,0,0,0,0
+EST,Estonia,2021,country,0,0,0,0
+EST,Estonia,2022,country,0,0,0,0
+EST,Estonia,2023,country,0,0,0,0
+EST,Estonia,2024,country,0,0,0,0
+SWZ,Eswatini,2000,country,0,0,0,0
+SWZ,Eswatini,2001,country,0,0,0,0
+SWZ,Eswatini,2002,country,0,0,0,0
+SWZ,Eswatini,2003,country,0,0,0,0
+SWZ,Eswatini,2004,country,0,0,0,0
+SWZ,Eswatini,2005,country,0,0,0,0
+SWZ,Eswatini,2006,country,0,0,0,0
+SWZ,Eswatini,2007,country,0,0,0,0
+SWZ,Eswatini,2008,country,0,0,0,0
+SWZ,Eswatini,2009,country,0,0,0,0
+SWZ,Eswatini,2010,country,0,0,0,0
+SWZ,Eswatini,2011,country,0,0,0,0
+SWZ,Eswatini,2012,country,0,0,0,0
+SWZ,Eswatini,2013,country,0,0,0,0
+SWZ,Eswatini,2014,country,0,0,0,0
+SWZ,Eswatini,2015,country,0,0,0,0
+SWZ,Eswatini,2016,country,0,0,0,0
+SWZ,Eswatini,2017,country,0,0,0,0
+SWZ,Eswatini,2018,country,0,0,0,0
+SWZ,Eswatini,2019,country,0,0,0,0
+SWZ,Eswatini,2020,country,0,0,0,0
+SWZ,Eswatini,2021,country,0,0,0,0
+SWZ,Eswatini,2022,country,0,0,0,0
+SWZ,Eswatini,2023,country,0,0,0,0
+SWZ,Eswatini,2024,country,0,0,0,0
+ETH,Ethiopia,2000,country,0,0,0,0
+ETH,Ethiopia,2001,country,0,0,0,0
+ETH,Ethiopia,2002,country,0,0,0,0
+ETH,Ethiopia,2003,country,0,0,0,0
+ETH,Ethiopia,2004,country,0,0,0,0
+ETH,Ethiopia,2005,country,0,0,0,0
+ETH,Ethiopia,2006,country,0,0,0,0
+ETH,Ethiopia,2007,country,0,0,0,0
+ETH,Ethiopia,2008,country,0,0,0,0
+ETH,Ethiopia,2009,country,0,0,0,0
+ETH,Ethiopia,2010,country,0,0,0,0
+ETH,Ethiopia,2011,country,0,0,0,0
+ETH,Ethiopia,2012,country,0,0,0,0
+ETH,Ethiopia,2013,country,0,0,0,0
+ETH,Ethiopia,2014,country,0,0,0,0
+ETH,Ethiopia,2015,country,0,0,0,0
+ETH,Ethiopia,2016,country,0,0,0,0
+ETH,Ethiopia,2017,country,0,0,0,0
+ETH,Ethiopia,2018,country,0,0,0,0
+ETH,Ethiopia,2019,country,0,0,0,0
+ETH,Ethiopia,2020,country,0,0,0,0
+ETH,Ethiopia,2021,country,0,0,0,0
+ETH,Ethiopia,2022,country,0,0,0,0
+ETH,Ethiopia,2023,country,0,0,0,0
+ETH,Ethiopia,2024,country,0,0,0,0
+FLK,Falkland Islands (Malvinas),2000,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2001,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2002,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2003,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2004,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2005,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2006,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2007,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2008,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2009,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2010,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2011,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2012,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2013,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2014,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2015,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2016,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2017,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2018,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2019,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2020,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2021,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2022,country,0,0,0,
+FLK,Falkland Islands (Malvinas),2023,country,0,0,0,
+FRO,Faroe Islands,2000,country,0,0,0,0
+FRO,Faroe Islands,2001,country,0,0,0,0
+FRO,Faroe Islands,2002,country,0,0,0,0
+FRO,Faroe Islands,2003,country,0,0,0,0
+FRO,Faroe Islands,2004,country,0,0,0,0
+FRO,Faroe Islands,2005,country,0,0,0,0
+FRO,Faroe Islands,2006,country,0,0,0,0
+FRO,Faroe Islands,2007,country,0,0,0,0
+FRO,Faroe Islands,2008,country,0,0,0,0
+FRO,Faroe Islands,2009,country,0,0,0,0
+FRO,Faroe Islands,2010,country,0,0,0,0
+FRO,Faroe Islands,2011,country,0,0,0,0
+FRO,Faroe Islands,2012,country,0,0,0,0
+FRO,Faroe Islands,2013,country,0,0,0,0
+FRO,Faroe Islands,2014,country,0,0,0,0
+FRO,Faroe Islands,2015,country,0,0,0,0
+FRO,Faroe Islands,2016,country,0,0,0,0
+FRO,Faroe Islands,2017,country,0,0,0,0
+FRO,Faroe Islands,2018,country,0,0,0,0
+FRO,Faroe Islands,2019,country,0,0,0,0
+FRO,Faroe Islands,2020,country,0,0,0,0
+FRO,Faroe Islands,2021,country,0,0,0,0
+FRO,Faroe Islands,2022,country,0,0,0,0
+FRO,Faroe Islands,2023,country,0,0,0,0
+FJI,Fiji,2000,country,0,0,0,0
+FJI,Fiji,2001,country,0,0,0,0
+FJI,Fiji,2002,country,0,0,0,0
+FJI,Fiji,2003,country,0,0,0,0
+FJI,Fiji,2004,country,0,0,0,0
+FJI,Fiji,2005,country,0,0,0,0
+FJI,Fiji,2006,country,0,0,0,0
+FJI,Fiji,2007,country,0,0,0,0
+FJI,Fiji,2008,country,0,0,0,0
+FJI,Fiji,2009,country,0,0,0,0
+FJI,Fiji,2010,country,0,0,0,0
+FJI,Fiji,2011,country,0,0,0,0
+FJI,Fiji,2012,country,0,0,0,0
+FJI,Fiji,2013,country,0,0,0,0
+FJI,Fiji,2014,country,0,0,0,0
+FJI,Fiji,2015,country,0,0,0,0
+FJI,Fiji,2016,country,0,0,0,0
+FJI,Fiji,2017,country,0,0,0,0
+FJI,Fiji,2018,country,0,0,0,0
+FJI,Fiji,2019,country,0,0,0,0
+FJI,Fiji,2020,country,0,0,0,0
+FJI,Fiji,2021,country,0,0,0,0
+FJI,Fiji,2022,country,0,0,0,0
+FJI,Fiji,2023,country,0,0,0,0
+FJI,Fiji,2024,country,0,0,0,0
+FIN,Finland,2000,country,22.48,32.128,2.64,4342.947
+FIN,Finland,2001,country,22.77,30.584,2.64,4388.968
+FIN,Finland,2002,country,22.3,29.765,2.67,4287.968
+FIN,Finland,2003,country,22.73,26.97,2.67,4360.242
+FIN,Finland,2004,country,22.72,26.468,2.67,4345.687
+FIN,Finland,2005,country,23.27,32.979,2.67,4435.679
+FIN,Finland,2006,country,22.91,27.841,2.67,4350.329
+FIN,Finland,2007,country,23.42,28.853,2.67,4428.293
+FIN,Finland,2008,country,22.96,29.683,2.72,4321.151
+FIN,Finland,2009,country,23.53,32.653,2.72,4407.299
+FIN,Finland,2010,country,22.8,28.274,2.72,4251.073
+FIN,Finland,2011,country,23.19,31.551,2.72,4303.792
+FIN,Finland,2012,country,22.99,32.652,2.73,4246.421
+FIN,Finland,2013,country,23.61,33.132,2.75,4340.894
+FIN,Finland,2014,country,23.58,34.626,2.75,4317.486
+FIN,Finland,2015,country,23.25,33.887,2.75,4243.064
+FIN,Finland,2016,country,23.2,33.745,2.76,4221.787
+FIN,Finland,2017,country,22.48,33.294,2.78,4081.178
+FIN,Finland,2018,country,22.79,32.451,2.78,4131.973
+FIN,Finland,2019,country,23.87,34.791,2.79,4323.018
+FIN,Finland,2020,country,23.29,33.637,2.79,4211.921
+FIN,Finland,2021,country,23.6,32.728,2.79,4259.146
+FIN,Finland,2022,country,25.34,35.112,2.79,4560.748
+FIN,Finland,2023,country,34.31,42.088,4.39,6144.439
+FIN,Finland,2024,country,32.6,39.522,4.37,5800.804
+FRA,France,2000,country,415.16,77.956,63.18,6814.989
+FRA,France,2001,country,421.08,77.604,63.18,6861.962
+FRA,France,2002,country,436.76,79.232,63.27,7065.926
+FRA,France,2003,country,441.07,78.885,63.36,7085.478
+FRA,France,2004,country,448.24,79.152,63.36,7148.098
+FRA,France,2005,country,451.53,79.335,63.26,7146.627
+FRA,France,2006,country,450.19,79.357,63.26,7075.973
+FRA,France,2007,country,439.73,78.266,63.26,6868.968
+FRA,France,2008,country,439.45,77.507,63.26,6826.395
+FRA,France,2009,country,409.74,77.475,63.13,6332.291
+FRA,France,2010,country,428.52,76.2,63.13,6589.958
+FRA,France,2011,country,442.39,77.932,63.13,6770.499
+FRA,France,2012,country,425.41,74.95,63.13,6479.214
+FRA,France,2013,country,423.68,73.46,63.13,6419.595
+FRA,France,2014,country,436.48,77.074,63.13,6582.211
+FRA,France,2015,country,437.43,76.187,63.13,6573.123
+FRA,France,2016,country,403.2,72.149,63.13,6042.794
+FRA,France,2017,country,398.36,71.681,63.13,5952.956
+FRA,France,2018,country,412.94,71.661,63.13,6148.752
+FRA,France,2019,country,399.01,70.556,63.13,5921.606
+FRA,France,2020,country,353.83,67.109,61.4,5234.086
+FRA,France,2021,country,379.36,68.936,61.4,5591.749
+FRA,France,2022,country,294.73,62.927,61.4,4322.539
+FRA,France,2023,country,338.2,65.195,61.4,4946.449
+FRA,France,2024,country,380.45,67.397,61.4,5549.83
+PYF,French Polynesia,2000,country,0,0,0,0
+PYF,French Polynesia,2001,country,0,0,0,0
+PYF,French Polynesia,2002,country,0,0,0,0
+PYF,French Polynesia,2003,country,0,0,0,0
+PYF,French Polynesia,2004,country,0,0,0,0
+PYF,French Polynesia,2005,country,0,0,0,0
+PYF,French Polynesia,2006,country,0,0,0,0
+PYF,French Polynesia,2007,country,0,0,0,0
+PYF,French Polynesia,2008,country,0,0,0,0
+PYF,French Polynesia,2009,country,0,0,0,0
+PYF,French Polynesia,2010,country,0,0,0,0
+PYF,French Polynesia,2011,country,0,0,0,0
+PYF,French Polynesia,2012,country,0,0,0,0
+PYF,French Polynesia,2013,country,0,0,0,0
+PYF,French Polynesia,2014,country,0,0,0,0
+PYF,French Polynesia,2015,country,0,0,0,0
+PYF,French Polynesia,2016,country,0,0,0,0
+PYF,French Polynesia,2017,country,0,0,0,0
+PYF,French Polynesia,2018,country,0,0,0,0
+PYF,French Polynesia,2019,country,0,0,0,0
+PYF,French Polynesia,2020,country,0,0,0,0
+PYF,French Polynesia,2021,country,0,0,0,0
+PYF,French Polynesia,2022,country,0,0,0,0
+PYF,French Polynesia,2023,country,0,0,0,0
+PYF,French Polynesia,2024,country,0,0,0,0
+GAB,Gabon,2000,country,0,0,0,0
+GAB,Gabon,2001,country,0,0,0,0
+GAB,Gabon,2002,country,0,0,0,0
+GAB,Gabon,2003,country,0,0,0,0
+GAB,Gabon,2004,country,0,0,0,0
+GAB,Gabon,2005,country,0,0,0,0
+GAB,Gabon,2006,country,0,0,0,0
+GAB,Gabon,2007,country,0,0,0,0
+GAB,Gabon,2008,country,0,0,0,0
+GAB,Gabon,2009,country,0,0,0,0
+GAB,Gabon,2010,country,0,0,0,0
+GAB,Gabon,2011,country,0,0,0,0
+GAB,Gabon,2012,country,0,0,0,0
+GAB,Gabon,2013,country,0,0,0,0
+GAB,Gabon,2014,country,0,0,0,0
+GAB,Gabon,2015,country,0,0,0,0
+GAB,Gabon,2016,country,0,0,0,0
+GAB,Gabon,2017,country,0,0,0,0
+GAB,Gabon,2018,country,0,0,0,0
+GAB,Gabon,2019,country,0,0,0,0
+GAB,Gabon,2020,country,0,0,0,0
+GAB,Gabon,2021,country,0,0,0,0
+GAB,Gabon,2022,country,0,0,0,0
+GAB,Gabon,2023,country,0,0,0,0
+GAB,Gabon,2024,country,0,0,0,0
+GMB,Gambia,2000,country,0,0,0,0
+GMB,Gambia,2001,country,0,0,0,0
+GMB,Gambia,2002,country,0,0,0,0
+GMB,Gambia,2003,country,0,0,0,0
+GMB,Gambia,2004,country,0,0,0,0
+GMB,Gambia,2005,country,0,0,0,0
+GMB,Gambia,2006,country,0,0,0,0
+GMB,Gambia,2007,country,0,0,0,0
+GMB,Gambia,2008,country,0,0,0,0
+GMB,Gambia,2009,country,0,0,0,0
+GMB,Gambia,2010,country,0,0,0,0
+GMB,Gambia,2011,country,0,0,0,0
+GMB,Gambia,2012,country,0,0,0,0
+GMB,Gambia,2013,country,0,0,0,0
+GMB,Gambia,2014,country,0,0,0,0
+GMB,Gambia,2015,country,0,0,0,0
+GMB,Gambia,2016,country,0,0,0,0
+GMB,Gambia,2017,country,0,0,0,0
+GMB,Gambia,2018,country,0,0,0,0
+GMB,Gambia,2019,country,0,0,0,0
+GMB,Gambia,2020,country,0,0,0,0
+GMB,Gambia,2021,country,0,0,0,0
+GMB,Gambia,2022,country,0,0,0,0
+GMB,Gambia,2023,country,0,0,0,0
+GMB,Gambia,2024,country,0,0,0,0
+GEO,Georgia,2000,country,0,0,0,0
+GEO,Georgia,2001,country,0,0,0,0
+GEO,Georgia,2002,country,0,0,0,0
+GEO,Georgia,2003,country,0,0,0,0
+GEO,Georgia,2004,country,0,0,0,0
+GEO,Georgia,2005,country,0,0,0,0
+GEO,Georgia,2006,country,0,0,0,0
+GEO,Georgia,2007,country,0,0,0,0
+GEO,Georgia,2008,country,0,0,0,0
+GEO,Georgia,2009,country,0,0,0,0
+GEO,Georgia,2010,country,0,0,0,0
+GEO,Georgia,2011,country,0,0,0,0
+GEO,Georgia,2012,country,0,0,0,0
+GEO,Georgia,2013,country,0,0,0,0
+GEO,Georgia,2014,country,0,0,0,0
+GEO,Georgia,2015,country,0,0,0,0
+GEO,Georgia,2016,country,0,0,0,0
+GEO,Georgia,2017,country,0,0,0,0
+GEO,Georgia,2018,country,0,0,0,0
+GEO,Georgia,2019,country,0,0,0,0
+GEO,Georgia,2020,country,0,0,0,0
+GEO,Georgia,2021,country,0,0,0,0
+GEO,Georgia,2022,country,0,0,0,0
+GEO,Georgia,2023,country,0,0,0,0
+GEO,Georgia,2024,country,0,0,0,0
+DEU,Germany,2000,country,169.61,29.811,22.4,2063.093
+DEU,Germany,2001,country,171.3,29.589,22.4,2080.148
+DEU,Germany,2002,country,164.84,28.238,23.4,1998.339
+DEU,Germany,2003,country,165.06,27.417,21.44,1999.899
+DEU,Germany,2004,country,167.07,27.406,20.55,2024.692
+DEU,Germany,2005,country,163.05,26.584,20.38,1977.096
+DEU,Germany,2006,country,167.27,26.542,20.21,2030.556
+DEU,Germany,2007,country,140.53,22.267,20.21,1708.231
+DEU,Germany,2008,country,148.49,23.484,20.49,1808.426
+DEU,Germany,2009,country,134.93,22.949,20.48,1647.451
+DEU,Germany,2010,country,140.56,22.518,20.47,1718.822
+DEU,Germany,2011,country,107.97,17.846,20.47,1345.002
+DEU,Germany,2012,country,99.46,16.047,12.07,1236.667
+DEU,Germany,2013,country,97.29,15.45,12.07,1206.389
+DEU,Germany,2014,country,97.13,15.698,12.07,1199.395
+DEU,Germany,2015,country,91.79,14.361,10.8,1123.685
+DEU,Germany,2016,country,84.63,13.192,10.8,1027.703
+DEU,Germany,2017,country,76.32,11.842,10.8,923.334
+DEU,Germany,2018,country,76,12.02,10.8,916.703
+DEU,Germany,2019,country,75.07,12.51,9.52,903.446
+DEU,Germany,2020,country,64.38,11.36,8.11,774.162
+DEU,Germany,2021,country,69.13,11.943,8.11,830.929
+DEU,Germany,2022,country,34.71,6.123,4.2,417.299
+DEU,Germany,2023,country,7.22,1.425,0,86.688
+DEU,Germany,2024,country,0,0,0,0
+GHA,Ghana,2000,country,0,0,0,0
+GHA,Ghana,2001,country,0,0,0,0
+GHA,Ghana,2002,country,0,0,0,0
+GHA,Ghana,2003,country,0,0,0,0
+GHA,Ghana,2004,country,0,0,0,0
+GHA,Ghana,2005,country,0,0,0,0
+GHA,Ghana,2006,country,0,0,0,0
+GHA,Ghana,2007,country,0,0,0,0
+GHA,Ghana,2008,country,0,0,0,0
+GHA,Ghana,2009,country,0,0,0,0
+GHA,Ghana,2010,country,0,0,0,0
+GHA,Ghana,2011,country,0,0,0,0
+GHA,Ghana,2012,country,0,0,0,0
+GHA,Ghana,2013,country,0,0,0,0
+GHA,Ghana,2014,country,0,0,0,0
+GHA,Ghana,2015,country,0,0,0,0
+GHA,Ghana,2016,country,0,0,0,0
+GHA,Ghana,2017,country,0,0,0,0
+GHA,Ghana,2018,country,0,0,0,0
+GHA,Ghana,2019,country,0,0,0,0
+GHA,Ghana,2020,country,0,0,0,0
+GHA,Ghana,2021,country,0,0,0,0
+GHA,Ghana,2022,country,0,0,0,0
+GHA,Ghana,2023,country,0,0,0,0
+GHA,Ghana,2024,country,0,0,0,0
+GRC,Greece,2000,country,0,0,0,0
+GRC,Greece,2001,country,0,0,0,0
+GRC,Greece,2002,country,0,0,0,0
+GRC,Greece,2003,country,0,0,0,0
+GRC,Greece,2004,country,0,0,0,0
+GRC,Greece,2005,country,0,0,0,0
+GRC,Greece,2006,country,0,0,0,0
+GRC,Greece,2007,country,0,0,0,0
+GRC,Greece,2008,country,0,0,0,0
+GRC,Greece,2009,country,0,0,0,0
+GRC,Greece,2010,country,0,0,0,0
+GRC,Greece,2011,country,0,0,0,0
+GRC,Greece,2012,country,0,0,0,0
+GRC,Greece,2013,country,0,0,0,0
+GRC,Greece,2014,country,0,0,0,0
+GRC,Greece,2015,country,0,0,0,0
+GRC,Greece,2016,country,0,0,0,0
+GRC,Greece,2017,country,0,0,0,0
+GRC,Greece,2018,country,0,0,0,0
+GRC,Greece,2019,country,0,0,0,0
+GRC,Greece,2020,country,0,0,0,0
+GRC,Greece,2021,country,0,0,0,0
+GRC,Greece,2022,country,0,0,0,0
+GRC,Greece,2023,country,0,0,0,0
+GRC,Greece,2024,country,0,0,0,0
+GRL,Greenland,2000,country,0,0,0,0
+GRL,Greenland,2001,country,0,0,0,0
+GRL,Greenland,2002,country,0,0,0,0
+GRL,Greenland,2003,country,0,0,0,0
+GRL,Greenland,2004,country,0,0,0,0
+GRL,Greenland,2005,country,0,0,0,0
+GRL,Greenland,2006,country,0,0,0,0
+GRL,Greenland,2007,country,0,0,0,0
+GRL,Greenland,2008,country,0,0,0,0
+GRL,Greenland,2009,country,0,0,0,0
+GRL,Greenland,2010,country,0,0,0,0
+GRL,Greenland,2011,country,0,0,0,0
+GRL,Greenland,2012,country,0,0,0,0
+GRL,Greenland,2013,country,0,0,0,0
+GRL,Greenland,2014,country,0,0,0,0
+GRL,Greenland,2015,country,0,0,0,0
+GRL,Greenland,2016,country,0,0,0,0
+GRL,Greenland,2017,country,0,0,0,0
+GRL,Greenland,2018,country,0,0,0,0
+GRL,Greenland,2019,country,0,0,0,0
+GRL,Greenland,2020,country,0,0,0,0
+GRL,Greenland,2021,country,0,0,0,0
+GRL,Greenland,2022,country,0,0,0,0
+GRL,Greenland,2023,country,0,0,0,0
+GRL,Greenland,2024,country,0,0,0,0
+GRD,Grenada,2000,country,0,0,0,0
+GRD,Grenada,2001,country,0,0,0,0
+GRD,Grenada,2002,country,0,0,0,0
+GRD,Grenada,2003,country,0,0,0,0
+GRD,Grenada,2004,country,0,0,0,0
+GRD,Grenada,2005,country,0,0,0,0
+GRD,Grenada,2006,country,0,0,0,0
+GRD,Grenada,2007,country,0,0,0,0
+GRD,Grenada,2008,country,0,0,0,0
+GRD,Grenada,2009,country,0,0,0,0
+GRD,Grenada,2010,country,0,0,0,0
+GRD,Grenada,2011,country,0,0,0,0
+GRD,Grenada,2012,country,0,0,0,0
+GRD,Grenada,2013,country,0,0,0,0
+GRD,Grenada,2014,country,0,0,0,0
+GRD,Grenada,2015,country,0,0,0,0
+GRD,Grenada,2016,country,0,0,0,0
+GRD,Grenada,2017,country,0,0,0,0
+GRD,Grenada,2018,country,0,0,0,0
+GRD,Grenada,2019,country,0,0,0,0
+GRD,Grenada,2020,country,0,0,0,0
+GRD,Grenada,2021,country,0,0,0,0
+GRD,Grenada,2022,country,0,0,0,0
+GRD,Grenada,2023,country,0,0,0,0
+GRD,Grenada,2024,country,0,0,0,0
+GUM,Guam,2000,country,0,0,0,0
+GUM,Guam,2001,country,0,0,0,0
+GUM,Guam,2002,country,0,0,0,0
+GUM,Guam,2003,country,0,0,0,0
+GUM,Guam,2004,country,0,0,0,0
+GUM,Guam,2005,country,0,0,0,0
+GUM,Guam,2006,country,0,0,0,0
+GUM,Guam,2007,country,0,0,0,0
+GUM,Guam,2008,country,0,0,0,0
+GUM,Guam,2009,country,0,0,0,0
+GUM,Guam,2010,country,0,0,0,0
+GUM,Guam,2011,country,0,0,0,0
+GUM,Guam,2012,country,0,0,0,0
+GUM,Guam,2013,country,0,0,0,0
+GUM,Guam,2014,country,0,0,0,0
+GUM,Guam,2015,country,0,0,0,0
+GUM,Guam,2016,country,0,0,0,0
+GUM,Guam,2017,country,0,0,0,0
+GUM,Guam,2018,country,0,0,0,0
+GUM,Guam,2019,country,0,0,0,0
+GUM,Guam,2020,country,0,0,0,0
+GUM,Guam,2021,country,0,0,0,0
+GUM,Guam,2022,country,0,0,0,0
+GUM,Guam,2023,country,0,0,0,0
+GUM,Guam,2024,country,0,0,0,0
+GTM,Guatemala,2000,country,0,0,0,0
+GTM,Guatemala,2001,country,0,0,0,0
+GTM,Guatemala,2002,country,0,0,0,0
+GTM,Guatemala,2003,country,0,0,0,0
+GTM,Guatemala,2004,country,0,0,0,0
+GTM,Guatemala,2005,country,0,0,0,0
+GTM,Guatemala,2006,country,0,0,0,0
+GTM,Guatemala,2007,country,0,0,0,0
+GTM,Guatemala,2008,country,0,0,0,0
+GTM,Guatemala,2009,country,0,0,0,0
+GTM,Guatemala,2010,country,0,0,0,0
+GTM,Guatemala,2011,country,0,0,0,0
+GTM,Guatemala,2012,country,0,0,0,0
+GTM,Guatemala,2013,country,0,0,0,0
+GTM,Guatemala,2014,country,0,0,0,0
+GTM,Guatemala,2015,country,0,0,0,0
+GTM,Guatemala,2016,country,0,0,0,0
+GTM,Guatemala,2017,country,0,0,0,0
+GTM,Guatemala,2018,country,0,0,0,0
+GTM,Guatemala,2019,country,0,0,0,0
+GTM,Guatemala,2020,country,0,0,0,0
+GTM,Guatemala,2021,country,0,0,0,0
+GTM,Guatemala,2022,country,0,0,0,0
+GTM,Guatemala,2023,country,0,0,0,0
+GTM,Guatemala,2024,country,0,0,0,0
+GIN,Guinea,2000,country,0,0,0,0
+GIN,Guinea,2001,country,0,0,0,0
+GIN,Guinea,2002,country,0,0,0,0
+GIN,Guinea,2003,country,0,0,0,0
+GIN,Guinea,2004,country,0,0,0,0
+GIN,Guinea,2005,country,0,0,0,0
+GIN,Guinea,2006,country,0,0,0,0
+GIN,Guinea,2007,country,0,0,0,0
+GIN,Guinea,2008,country,0,0,0,0
+GIN,Guinea,2009,country,0,0,0,0
+GIN,Guinea,2010,country,0,0,0,0
+GIN,Guinea,2011,country,0,0,0,0
+GIN,Guinea,2012,country,0,0,0,0
+GIN,Guinea,2013,country,0,0,0,0
+GIN,Guinea,2014,country,0,0,0,0
+GIN,Guinea,2015,country,0,0,0,0
+GIN,Guinea,2016,country,0,0,0,0
+GIN,Guinea,2017,country,0,0,0,0
+GIN,Guinea,2018,country,0,0,0,0
+GIN,Guinea,2019,country,0,0,0,0
+GIN,Guinea,2020,country,0,0,0,0
+GIN,Guinea,2021,country,0,0,0,0
+GIN,Guinea,2022,country,0,0,0,0
+GIN,Guinea,2023,country,0,0,0,0
+GIN,Guinea,2024,country,0,0,0,0
+GNB,Guinea-Bissau,2000,country,0,0,0,0
+GNB,Guinea-Bissau,2001,country,0,0,0,0
+GNB,Guinea-Bissau,2002,country,0,0,0,0
+GNB,Guinea-Bissau,2003,country,0,0,0,0
+GNB,Guinea-Bissau,2004,country,0,0,0,0
+GNB,Guinea-Bissau,2005,country,0,0,0,0
+GNB,Guinea-Bissau,2006,country,0,0,0,0
+GNB,Guinea-Bissau,2007,country,0,0,0,0
+GNB,Guinea-Bissau,2008,country,0,0,0,0
+GNB,Guinea-Bissau,2009,country,0,0,0,0
+GNB,Guinea-Bissau,2010,country,0,0,0,0
+GNB,Guinea-Bissau,2011,country,0,0,0,0
+GNB,Guinea-Bissau,2012,country,0,0,0,0
+GNB,Guinea-Bissau,2013,country,0,0,0,0
+GNB,Guinea-Bissau,2014,country,0,0,0,0
+GNB,Guinea-Bissau,2015,country,0,0,0,0
+GNB,Guinea-Bissau,2016,country,0,0,0,0
+GNB,Guinea-Bissau,2017,country,0,0,0,0
+GNB,Guinea-Bissau,2018,country,0,0,0,0
+GNB,Guinea-Bissau,2019,country,0,0,0,0
+GNB,Guinea-Bissau,2020,country,0,0,0,0
+GNB,Guinea-Bissau,2021,country,0,0,0,0
+GNB,Guinea-Bissau,2022,country,0,0,0,0
+GNB,Guinea-Bissau,2023,country,0,0,0,0
+GNB,Guinea-Bissau,2024,country,0,0,0,0
+GUY,Guyana,2000,country,0,0,0,0
+GUY,Guyana,2001,country,0,0,0,0
+GUY,Guyana,2002,country,0,0,0,0
+GUY,Guyana,2003,country,0,0,0,0
+GUY,Guyana,2004,country,0,0,0,0
+GUY,Guyana,2005,country,0,0,0,0
+GUY,Guyana,2006,country,0,0,0,0
+GUY,Guyana,2007,country,0,0,0,0
+GUY,Guyana,2008,country,0,0,0,0
+GUY,Guyana,2009,country,0,0,0,0
+GUY,Guyana,2010,country,0,0,0,0
+GUY,Guyana,2011,country,0,0,0,0
+GUY,Guyana,2012,country,0,0,0,0
+GUY,Guyana,2013,country,0,0,0,0
+GUY,Guyana,2014,country,0,0,0,0
+GUY,Guyana,2015,country,0,0,0,0
+GUY,Guyana,2016,country,0,0,0,0
+GUY,Guyana,2017,country,0,0,0,0
+GUY,Guyana,2018,country,0,0,0,0
+GUY,Guyana,2019,country,0,0,0,0
+GUY,Guyana,2020,country,0,0,0,0
+GUY,Guyana,2021,country,0,0,0,0
+GUY,Guyana,2022,country,0,0,0,0
+GUY,Guyana,2023,country,0,0,0,0
+GUY,Guyana,2024,country,0,0,0,0
+HTI,Haiti,2000,country,0,0,0,0
+HTI,Haiti,2001,country,0,0,0,0
+HTI,Haiti,2002,country,0,0,0,0
+HTI,Haiti,2003,country,0,0,0,0
+HTI,Haiti,2004,country,0,0,0,0
+HTI,Haiti,2005,country,0,0,0,0
+HTI,Haiti,2006,country,0,0,0,0
+HTI,Haiti,2007,country,0,0,0,0
+HTI,Haiti,2008,country,0,0,0,0
+HTI,Haiti,2009,country,0,0,0,0
+HTI,Haiti,2010,country,0,0,0,0
+HTI,Haiti,2011,country,0,0,0,0
+HTI,Haiti,2012,country,0,0,0,0
+HTI,Haiti,2013,country,0,0,0,0
+HTI,Haiti,2014,country,0,0,0,0
+HTI,Haiti,2015,country,0,0,0,0
+HTI,Haiti,2016,country,0,0,0,0
+HTI,Haiti,2017,country,0,0,0,0
+HTI,Haiti,2018,country,0,0,0,0
+HTI,Haiti,2019,country,0,0,0,0
+HTI,Haiti,2020,country,0,0,0,0
+HTI,Haiti,2021,country,0,0,0,0
+HTI,Haiti,2022,country,0,0,0,0
+HTI,Haiti,2023,country,0,0,0,0
+HTI,Haiti,2024,country,0,0,0,0
+HND,Honduras,2000,country,0,0,0,0
+HND,Honduras,2001,country,0,0,0,0
+HND,Honduras,2002,country,0,0,0,0
+HND,Honduras,2003,country,0,0,0,0
+HND,Honduras,2004,country,0,0,0,0
+HND,Honduras,2005,country,0,0,0,0
+HND,Honduras,2006,country,0,0,0,0
+HND,Honduras,2007,country,0,0,0,0
+HND,Honduras,2008,country,0,0,0,0
+HND,Honduras,2009,country,0,0,0,0
+HND,Honduras,2010,country,0,0,0,0
+HND,Honduras,2011,country,0,0,0,0
+HND,Honduras,2012,country,0,0,0,0
+HND,Honduras,2013,country,0,0,0,0
+HND,Honduras,2014,country,0,0,0,0
+HND,Honduras,2015,country,0,0,0,0
+HND,Honduras,2016,country,0,0,0,0
+HND,Honduras,2017,country,0,0,0,0
+HND,Honduras,2018,country,0,0,0,0
+HND,Honduras,2019,country,0,0,0,0
+HND,Honduras,2020,country,0,0,0,0
+HND,Honduras,2021,country,0,0,0,0
+HND,Honduras,2022,country,0,0,0,0
+HND,Honduras,2023,country,0,0,0,0
+HND,Honduras,2024,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2000,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2001,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2002,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2003,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2004,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2005,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2006,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2007,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2008,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2009,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2010,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2011,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2012,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2013,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2014,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2015,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2016,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2017,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2018,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2019,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2020,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2021,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2022,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2023,country,0,0,0,0
+HKG,Hong Kong (SAR of China),2024,country,0,0,0,0
+HUN,Hungary,2000,country,14.18,40.296,1.85,1388.702
+HUN,Hungary,2001,country,14.13,38.797,1.87,1386.984
+HUN,Hungary,2002,country,13.95,38.589,1.87,1373.22
+HUN,Hungary,2003,country,11.01,32.259,1.87,1086.919
+HUN,Hungary,2004,country,11.91,35.331,1.87,1178.374
+HUN,Hungary,2005,country,13.83,38.685,1.87,1371.063
+HUN,Hungary,2006,country,13.46,37.545,1.87,1336.462
+HUN,Hungary,2007,country,14.68,36.737,1.83,1459.857
+HUN,Hungary,2008,country,14.82,37.031,1.94,1476.362
+HUN,Hungary,2009,country,15.43,42.969,1.94,1539.513
+HUN,Hungary,2010,country,15.76,42.184,2,1575.996
+HUN,Hungary,2011,country,15.69,43.559,2,1573.449
+HUN,Hungary,2012,country,15.79,45.609,2,1591.676
+HUN,Hungary,2013,country,15.37,50.776,2,1556.813
+HUN,Hungary,2014,country,15.65,53.249,2,1591.573
+HUN,Hungary,2015,country,15.83,52.193,2,1615.676
+HUN,Hungary,2016,country,16.05,50.345,2,1644.508
+HUN,Hungary,2017,country,16.1,48.906,2,1655.228
+HUN,Hungary,2018,country,15.73,49.08,2.01,1620.486
+HUN,Hungary,2019,country,16.29,47.52,2.01,1680.278
+HUN,Hungary,2020,country,16.06,45.991,2.01,1660.735
+HUN,Hungary,2021,country,15.99,44.294,2.03,1660.275
+HUN,Hungary,2022,country,15.81,44.187,2.03,1646.005
+HUN,Hungary,2023,country,15.92,44.795,2.03,1659.684
+HUN,Hungary,2024,country,16.02,42.187,2.03,1675.37
+ISL,Iceland,2000,country,0,0,0,0
+ISL,Iceland,2001,country,0,0,0,0
+ISL,Iceland,2002,country,0,0,0,0
+ISL,Iceland,2003,country,0,0,0,0
+ISL,Iceland,2004,country,0,0,0,0
+ISL,Iceland,2005,country,0,0,0,0
+ISL,Iceland,2006,country,0,0,0,0
+ISL,Iceland,2007,country,0,0,0,0
+ISL,Iceland,2008,country,0,0,0,0
+ISL,Iceland,2009,country,0,0,0,0
+ISL,Iceland,2010,country,0,0,0,0
+ISL,Iceland,2011,country,0,0,0,0
+ISL,Iceland,2012,country,0,0,0,0
+ISL,Iceland,2013,country,0,0,0,0
+ISL,Iceland,2014,country,0,0,0,0
+ISL,Iceland,2015,country,0,0,0,0
+ISL,Iceland,2016,country,0,0,0,0
+ISL,Iceland,2017,country,0,0,0,0
+ISL,Iceland,2018,country,0,0,0,0
+ISL,Iceland,2019,country,0,0,0,0
+ISL,Iceland,2020,country,0,0,0,0
+ISL,Iceland,2021,country,0,0,0,0
+ISL,Iceland,2022,country,0,0,0,0
+ISL,Iceland,2023,country,0,0,0,0
+ISL,Iceland,2024,country,0,0,0,0
+IND,India,2000,country,15.768,2.76,2.86,14.905
+IND,India,2001,country,18.889,3.223,2.72,17.524
+IND,India,2002,country,19.353,3.174,2.72,17.632
+IND,India,2003,country,18.142,2.843,2.72,16.245
+IND,India,2004,country,21.256,3.044,2.77,18.711
+IND,India,2005,country,17.727,2.516,3.36,15.352
+IND,India,2006,country,17.632,2.369,3.9,15.033
+IND,India,2007,country,17.832,2.239,4.12,14.976
+IND,India,2008,country,15.231,1.839,4.12,12.609
+IND,India,2009,country,16.816,1.914,4.56,13.721
+IND,India,2010,country,23.082,2.465,4.78,18.562
+IND,India,2011,country,32.224,3.121,4.78,25.55
+IND,India,2012,country,33.14,3.045,4.78,25.917
+IND,India,2013,country,33.308,2.919,4.78,25.704
+IND,India,2014,country,34.686,2.756,5.78,26.432
+IND,India,2015,country,38.308,2.923,5.78,28.846
+IND,India,2016,country,37.898,2.717,5.78,28.199
+IND,India,2017,country,37.414,2.558,6.78,27.517
+IND,India,2018,country,39.051,2.485,6.78,28.408
+IND,India,2019,country,45.163,2.801,6.78,32.514
+IND,India,2020,country,44.613,2.835,6.78,31.807
+IND,India,2021,country,43.918,2.601,6.78,31.055
+IND,India,2022,country,46.195,2.546,6.78,32.408
+IND,India,2023,country,48.204,2.49,7.48,33.52
+IND,India,2024,country,54.704,2.665,8.18,37.703
+IRN,Iran,2011,country,0.107,0.045,1.02,1.365
+IRN,Iran,2012,country,1.452,0.584,1.02,18.294
+IRN,Iran,2013,country,4.255,1.644,1.02,52.913
+IRN,Iran,2014,country,4.07,1.477,1.02,49.937
+IRN,Iran,2015,country,3.495,1.247,1.02,42.302
+IRN,Iran,2016,country,6.474,2.263,1.02,77.244
+IRN,Iran,2017,country,6.958,2.28,1.02,81.833
+IRN,Iran,2018,country,6.885,2.204,1.02,79.948
+IRN,Iran,2019,country,6.411,2.01,1.02,73.646
+IRN,Iran,2020,country,6.33,1.877,1.02,72.159
+IRN,Iran,2021,country,3.537,0.992,1.02,39.986
+IRN,Iran,2022,country,6.566,1.789,1.02,73.343
+IRN,Iran,2023,country,6.635,1.733,1.02,73.227
+IRN,Iran,2024,country,7.037,1.774,1.02,76.85
+IRQ,Iraq,2000,country,0,0,0,0
+IRQ,Iraq,2001,country,0,0,0,0
+IRQ,Iraq,2002,country,0,0,0,0
+IRQ,Iraq,2003,country,0,0,0,0
+IRQ,Iraq,2004,country,0,0,0,0
+IRQ,Iraq,2005,country,0,0,0,0
+IRQ,Iraq,2006,country,0,0,0,0
+IRQ,Iraq,2007,country,0,0,0,0
+IRQ,Iraq,2008,country,0,0,0,0
+IRQ,Iraq,2009,country,0,0,0,0
+IRQ,Iraq,2010,country,0,0,0,0
+IRQ,Iraq,2011,country,0,0,0,0
+IRQ,Iraq,2012,country,0,0,0,0
+IRQ,Iraq,2013,country,0,0,0,0
+IRQ,Iraq,2014,country,0,0,0,0
+IRQ,Iraq,2015,country,0,0,0,0
+IRQ,Iraq,2016,country,0,0,0,0
+IRQ,Iraq,2017,country,0,0,0,0
+IRQ,Iraq,2018,country,0,0,0,0
+IRQ,Iraq,2019,country,0,0,0,0
+IRQ,Iraq,2020,country,0,0,0,0
+IRQ,Iraq,2021,country,0,0,0,0
+IRQ,Iraq,2022,country,0,0,0,0
+IRQ,Iraq,2023,country,0,0,0,0
+IRQ,Iraq,2024,country,0,0,0,0
+IRL,Ireland,2000,country,0,0,0,0
+IRL,Ireland,2001,country,0,0,0,0
+IRL,Ireland,2002,country,0,0,0,0
+IRL,Ireland,2003,country,0,0,0,0
+IRL,Ireland,2004,country,0,0,0,0
+IRL,Ireland,2005,country,0,0,0,0
+IRL,Ireland,2006,country,0,0,0,0
+IRL,Ireland,2007,country,0,0,0,0
+IRL,Ireland,2008,country,0,0,0,0
+IRL,Ireland,2009,country,0,0,0,0
+IRL,Ireland,2010,country,0,0,0,0
+IRL,Ireland,2011,country,0,0,0,0
+IRL,Ireland,2012,country,0,0,0,0
+IRL,Ireland,2013,country,0,0,0,0
+IRL,Ireland,2014,country,0,0,0,0
+IRL,Ireland,2015,country,0,0,0,0
+IRL,Ireland,2016,country,0,0,0,0
+IRL,Ireland,2017,country,0,0,0,0
+IRL,Ireland,2018,country,0,0,0,0
+IRL,Ireland,2019,country,0,0,0,0
+IRL,Ireland,2020,country,0,0,0,0
+IRL,Ireland,2021,country,0,0,0,0
+IRL,Ireland,2022,country,0,0,0,0
+IRL,Ireland,2023,country,0,0,0,0
+IRL,Ireland,2024,country,0,0,0,0
+ISR,Israel,2000,country,0,0,0,0
+ISR,Israel,2001,country,0,0,0,0
+ISR,Israel,2002,country,0,0,0,0
+ISR,Israel,2003,country,0,0,0,0
+ISR,Israel,2004,country,0,0,0,0
+ISR,Israel,2005,country,0,0,0,0
+ISR,Israel,2006,country,0,0,0,0
+ISR,Israel,2007,country,0,0,0,0
+ISR,Israel,2008,country,0,0,0,0
+ISR,Israel,2009,country,0,0,0,0
+ISR,Israel,2010,country,0,0,0,0
+ISR,Israel,2011,country,0,0,0,0
+ISR,Israel,2012,country,0,0,0,0
+ISR,Israel,2013,country,0,0,0,0
+ISR,Israel,2014,country,0,0,0,0
+ISR,Israel,2015,country,0,0,0,0
+ISR,Israel,2016,country,0,0,0,0
+ISR,Israel,2017,country,0,0,0,0
+ISR,Israel,2018,country,0,0,0,0
+ISR,Israel,2019,country,0,0,0,0
+ISR,Israel,2020,country,0,0,0,0
+ISR,Israel,2021,country,0,0,0,0
+ISR,Israel,2022,country,0,0,0,0
+ISR,Israel,2023,country,0,0,0,0
+ISR,Israel,2024,country,0,0,0,0
+ITA,Italy,2000,country,0,0,0,0
+ITA,Italy,2001,country,0,0,0,0
+ITA,Italy,2002,country,0,0,0,0
+ITA,Italy,2003,country,0,0,0,0
+ITA,Italy,2004,country,0,0,0,0
+ITA,Italy,2005,country,0,0,0,0
+ITA,Italy,2006,country,0,0,0,0
+ITA,Italy,2007,country,0,0,0,0
+ITA,Italy,2008,country,0,0,0,0
+ITA,Italy,2009,country,0,0,0,0
+ITA,Italy,2010,country,0,0,0,0
+ITA,Italy,2011,country,0,0,0,0
+ITA,Italy,2012,country,0,0,0,0
+ITA,Italy,2013,country,0,0,0,0
+ITA,Italy,2014,country,0,0,0,0
+ITA,Italy,2015,country,0,0,0,0
+ITA,Italy,2016,country,0,0,0,0
+ITA,Italy,2017,country,0,0,0,0
+ITA,Italy,2018,country,0,0,0,0
+ITA,Italy,2019,country,0,0,0,0
+ITA,Italy,2020,country,0,0,0,0
+ITA,Italy,2021,country,0,0,0,0
+ITA,Italy,2022,country,0,0,0,0
+ITA,Italy,2023,country,0,0,0,0
+ITA,Italy,2024,country,0,0,0,0
+JAM,Jamaica,2000,country,0,0,0,0
+JAM,Jamaica,2001,country,0,0,0,0
+JAM,Jamaica,2002,country,0,0,0,0
+JAM,Jamaica,2003,country,0,0,0,0
+JAM,Jamaica,2004,country,0,0,0,0
+JAM,Jamaica,2005,country,0,0,0,0
+JAM,Jamaica,2006,country,0,0,0,0
+JAM,Jamaica,2007,country,0,0,0,0
+JAM,Jamaica,2008,country,0,0,0,0
+JAM,Jamaica,2009,country,0,0,0,0
+JAM,Jamaica,2010,country,0,0,0,0
+JAM,Jamaica,2011,country,0,0,0,0
+JAM,Jamaica,2012,country,0,0,0,0
+JAM,Jamaica,2013,country,0,0,0,0
+JAM,Jamaica,2014,country,0,0,0,0
+JAM,Jamaica,2015,country,0,0,0,0
+JAM,Jamaica,2016,country,0,0,0,0
+JAM,Jamaica,2017,country,0,0,0,0
+JAM,Jamaica,2018,country,0,0,0,0
+JAM,Jamaica,2019,country,0,0,0,0
+JAM,Jamaica,2020,country,0,0,0,0
+JAM,Jamaica,2021,country,0,0,0,0
+JAM,Jamaica,2022,country,0,0,0,0
+JAM,Jamaica,2023,country,0,0,0,0
+JAM,Jamaica,2024,country,0,0,0,0
+JPN,Japan,2000,country,319.122,29.02,45.25,2515.882
+JPN,Japan,2001,country,320.538,29.593,45.91,2520.964
+JPN,Japan,2002,country,314.258,28.489,45.91,2465.832
+JPN,Japan,2003,country,230.078,21.058,45.74,1801.453
+JPN,Japan,2004,country,285.866,25.497,47.12,2237.506
+JPN,Japan,2005,country,293.038,25.414,49.58,2293.427
+JPN,Japan,2006,country,304.291,26.134,49.47,2379.988
+JPN,Japan,2007,country,279.009,23.643,49.47,2179.741
+JPN,Japan,2008,country,251.744,21.267,47.94,1965.782
+JPN,Japan,2009,country,274.651,24.654,48.85,2144.923
+JPN,Japan,2010,country,292.355,25.29,48.96,2282.775
+JPN,Japan,2011,country,162.927,14.755,48.96,1274.53
+JPN,Japan,2012,country,17.991,1.625,46.15,140.963
+JPN,Japan,2013,country,14.603,1.342,44.26,114.583
+JPN,Japan,2014,country,0,0,44.26,0
+JPN,Japan,2015,country,4.524,0.439,42.05,35.583
+JPN,Japan,2016,country,17.678,1.662,41.48,139.114
+JPN,Japan,2017,country,29.073,2.701,39.13,228.972
+JPN,Japan,2018,country,49.106,4.535,38.04,387.238
+JPN,Japan,2019,country,65.636,6.267,33.08,518.317
+JPN,Japan,2020,country,43,4.254,33.08,340.564
+JPN,Japan,2021,country,61.223,5.917,33.08,487.128
+JPN,Japan,2022,country,51.774,4.976,33.08,413.778
+JPN,Japan,2023,country,77.461,7.694,33.08,622.094
+JPN,Japan,2024,country,84.906,8.365,33.08,684.862
+JOR,Jordan,2000,country,0,0,0,0
+JOR,Jordan,2001,country,0,0,0,0
+JOR,Jordan,2002,country,0,0,0,0
+JOR,Jordan,2003,country,0,0,0,0
+JOR,Jordan,2004,country,0,0,0,0
+JOR,Jordan,2005,country,0,0,0,0
+JOR,Jordan,2006,country,0,0,0,0
+JOR,Jordan,2007,country,0,0,0,0
+JOR,Jordan,2008,country,0,0,0,0
+JOR,Jordan,2009,country,0,0,0,0
+JOR,Jordan,2010,country,0,0,0,0
+JOR,Jordan,2011,country,0,0,0,0
+JOR,Jordan,2012,country,0,0,0,0
+JOR,Jordan,2013,country,0,0,0,0
+JOR,Jordan,2014,country,0,0,0,0
+JOR,Jordan,2015,country,0,0,0,0
+JOR,Jordan,2016,country,0,0,0,0
+JOR,Jordan,2017,country,0,0,0,0
+JOR,Jordan,2018,country,0,0,0,0
+JOR,Jordan,2019,country,0,0,0,0
+JOR,Jordan,2020,country,0,0,0,0
+JOR,Jordan,2021,country,0,0,0,0
+JOR,Jordan,2022,country,0,0,0,0
+JOR,Jordan,2023,country,0,0,0,0
+JOR,Jordan,2024,country,0,0,0,0
+KEN,Kenya,2000,country,0,0,0,0
+KEN,Kenya,2001,country,0,0,0,0
+KEN,Kenya,2002,country,0,0,0,0
+KEN,Kenya,2003,country,0,0,0,0
+KEN,Kenya,2004,country,0,0,0,0
+KEN,Kenya,2005,country,0,0,0,0
+KEN,Kenya,2006,country,0,0,0,0
+KEN,Kenya,2007,country,0,0,0,0
+KEN,Kenya,2008,country,0,0,0,0
+KEN,Kenya,2009,country,0,0,0,0
+KEN,Kenya,2010,country,0,0,0,0
+KEN,Kenya,2011,country,0,0,0,0
+KEN,Kenya,2012,country,0,0,0,0
+KEN,Kenya,2013,country,0,0,0,0
+KEN,Kenya,2014,country,0,0,0,0
+KEN,Kenya,2015,country,0,0,0,0
+KEN,Kenya,2016,country,0,0,0,0
+KEN,Kenya,2017,country,0,0,0,0
+KEN,Kenya,2018,country,0,0,0,0
+KEN,Kenya,2019,country,0,0,0,0
+KEN,Kenya,2020,country,0,0,0,0
+KEN,Kenya,2021,country,0,0,0,0
+KEN,Kenya,2022,country,0,0,0,0
+KEN,Kenya,2023,country,0,0,0,0
+KEN,Kenya,2024,country,0,0,0,0
+KIR,Kiribati,2000,country,0,0,0,0
+KIR,Kiribati,2001,country,0,0,0,0
+KIR,Kiribati,2002,country,0,0,0,0
+KIR,Kiribati,2003,country,0,0,0,0
+KIR,Kiribati,2004,country,0,0,0,0
+KIR,Kiribati,2005,country,0,0,0,0
+KIR,Kiribati,2006,country,0,0,0,0
+KIR,Kiribati,2007,country,0,0,0,0
+KIR,Kiribati,2008,country,0,0,0,0
+KIR,Kiribati,2009,country,0,0,0,0
+KIR,Kiribati,2010,country,0,0,0,0
+KIR,Kiribati,2011,country,0,0,0,0
+KIR,Kiribati,2012,country,0,0,0,0
+KIR,Kiribati,2013,country,0,0,0,0
+KIR,Kiribati,2014,country,0,0,0,0
+KIR,Kiribati,2015,country,0,0,0,0
+KIR,Kiribati,2016,country,0,0,0,0
+KIR,Kiribati,2017,country,0,0,0,0
+KIR,Kiribati,2018,country,0,0,0,0
+KIR,Kiribati,2019,country,0,0,0,0
+KIR,Kiribati,2020,country,0,0,0,0
+KIR,Kiribati,2021,country,0,0,0,0
+KIR,Kiribati,2022,country,0,0,0,0
+KIR,Kiribati,2023,country,0,0,0,0
+KIR,Kiribati,2024,country,0,0,0,0
+XKX,Kosovo,2000,country,0,0,,0
+XKX,Kosovo,2001,country,0,0,,0
+XKX,Kosovo,2002,country,0,0,,0
+XKX,Kosovo,2003,country,0,0,,0
+XKX,Kosovo,2004,country,0,0,,0
+XKX,Kosovo,2005,country,0,0,,0
+XKX,Kosovo,2006,country,0,0,,0
+XKX,Kosovo,2007,country,0,0,,0
+XKX,Kosovo,2008,country,0,0,,0
+XKX,Kosovo,2009,country,0,0,,0
+XKX,Kosovo,2010,country,0,0,,0
+XKX,Kosovo,2011,country,0,0,,0
+XKX,Kosovo,2012,country,0,0,,0
+XKX,Kosovo,2013,country,0,0,,0
+XKX,Kosovo,2014,country,0,0,,0
+XKX,Kosovo,2015,country,0,0,,0
+XKX,Kosovo,2016,country,0,0,,0
+XKX,Kosovo,2017,country,0,0,,0
+XKX,Kosovo,2018,country,0,0,,0
+XKX,Kosovo,2019,country,0,0,,0
+XKX,Kosovo,2020,country,0,0,,0
+XKX,Kosovo,2021,country,0,0,,0
+XKX,Kosovo,2022,country,0,0,,0
+XKX,Kosovo,2023,country,0,0,,0
+XKX,Kosovo,2024,country,0,0,,0
+KWT,Kuwait,2000,country,0,0,0,0
+KWT,Kuwait,2001,country,0,0,0,0
+KWT,Kuwait,2002,country,0,0,0,0
+KWT,Kuwait,2003,country,0,0,0,0
+KWT,Kuwait,2004,country,0,0,0,0
+KWT,Kuwait,2005,country,0,0,0,0
+KWT,Kuwait,2006,country,0,0,0,0
+KWT,Kuwait,2007,country,0,0,0,0
+KWT,Kuwait,2008,country,0,0,0,0
+KWT,Kuwait,2009,country,0,0,0,0
+KWT,Kuwait,2010,country,0,0,0,0
+KWT,Kuwait,2011,country,0,0,0,0
+KWT,Kuwait,2012,country,0,0,0,0
+KWT,Kuwait,2013,country,0,0,0,0
+KWT,Kuwait,2014,country,0,0,0,0
+KWT,Kuwait,2015,country,0,0,0,0
+KWT,Kuwait,2016,country,0,0,0,0
+KWT,Kuwait,2017,country,0,0,0,0
+KWT,Kuwait,2018,country,0,0,0,0
+KWT,Kuwait,2019,country,0,0,0,0
+KWT,Kuwait,2020,country,0,0,0,0
+KWT,Kuwait,2021,country,0,0,0,0
+KWT,Kuwait,2022,country,0,0,0,0
+KWT,Kuwait,2023,country,0,0,0,0
+KWT,Kuwait,2024,country,0,0,0,0
+KGZ,Kyrgyzstan,2000,country,0,0,0,0
+KGZ,Kyrgyzstan,2001,country,0,0,0,0
+KGZ,Kyrgyzstan,2002,country,0,0,0,0
+KGZ,Kyrgyzstan,2003,country,0,0,0,0
+KGZ,Kyrgyzstan,2004,country,0,0,0,0
+KGZ,Kyrgyzstan,2005,country,0,0,0,0
+KGZ,Kyrgyzstan,2006,country,0,0,0,0
+KGZ,Kyrgyzstan,2007,country,0,0,0,0
+KGZ,Kyrgyzstan,2008,country,0,0,0,0
+KGZ,Kyrgyzstan,2009,country,0,0,0,0
+KGZ,Kyrgyzstan,2010,country,0,0,0,0
+KGZ,Kyrgyzstan,2011,country,0,0,0,0
+KGZ,Kyrgyzstan,2012,country,0,0,0,0
+KGZ,Kyrgyzstan,2013,country,0,0,0,0
+KGZ,Kyrgyzstan,2014,country,0,0,0,0
+KGZ,Kyrgyzstan,2015,country,0,0,0,0
+KGZ,Kyrgyzstan,2016,country,0,0,0,0
+KGZ,Kyrgyzstan,2017,country,0,0,0,0
+KGZ,Kyrgyzstan,2018,country,0,0,0,0
+KGZ,Kyrgyzstan,2019,country,0,0,0,0
+KGZ,Kyrgyzstan,2020,country,0,0,0,0
+KGZ,Kyrgyzstan,2021,country,0,0,0,0
+KGZ,Kyrgyzstan,2022,country,0,0,0,0
+KGZ,Kyrgyzstan,2023,country,0,0,0,0
+KGZ,Kyrgyzstan,2024,country,0,0,0,0
+LAO,Lao PDR,2000,country,0,0,0,0
+LAO,Lao PDR,2001,country,0,0,0,0
+LAO,Lao PDR,2002,country,0,0,0,0
+LAO,Lao PDR,2003,country,0,0,0,0
+LAO,Lao PDR,2004,country,0,0,0,0
+LAO,Lao PDR,2005,country,0,0,0,0
+LAO,Lao PDR,2006,country,0,0,0,0
+LAO,Lao PDR,2007,country,0,0,0,0
+LAO,Lao PDR,2008,country,0,0,0,0
+LAO,Lao PDR,2009,country,0,0,0,0
+LAO,Lao PDR,2010,country,0,0,0,0
+LAO,Lao PDR,2011,country,0,0,0,0
+LAO,Lao PDR,2012,country,0,0,0,0
+LAO,Lao PDR,2013,country,0,0,0,0
+LAO,Lao PDR,2014,country,0,0,0,0
+LAO,Lao PDR,2015,country,0,0,0,0
+LAO,Lao PDR,2016,country,0,0,0,0
+LAO,Lao PDR,2017,country,0,0,0,0
+LAO,Lao PDR,2018,country,0,0,0,0
+LAO,Lao PDR,2019,country,0,0,0,0
+LAO,Lao PDR,2020,country,0,0,0,0
+LAO,Lao PDR,2021,country,0,0,0,0
+LAO,Lao PDR,2022,country,0,0,0,0
+LAO,Lao PDR,2023,country,0,0,0,0
+LAO,Lao PDR,2024,country,0,0,0,0
+LVA,Latvia,2000,country,0,0,0,0
+LVA,Latvia,2001,country,0,0,0,0
+LVA,Latvia,2002,country,0,0,0,0
+LVA,Latvia,2003,country,0,0,0,0
+LVA,Latvia,2004,country,0,0,0,0
+LVA,Latvia,2005,country,0,0,0,0
+LVA,Latvia,2006,country,0,0,0,0
+LVA,Latvia,2007,country,0,0,0,0
+LVA,Latvia,2008,country,0,0,0,0
+LVA,Latvia,2009,country,0,0,0,0
+LVA,Latvia,2010,country,0,0,0,0
+LVA,Latvia,2011,country,0,0,0,0
+LVA,Latvia,2012,country,0,0,0,0
+LVA,Latvia,2013,country,0,0,0,0
+LVA,Latvia,2014,country,0,0,0,0
+LVA,Latvia,2015,country,0,0,0,0
+LVA,Latvia,2016,country,0,0,0,0
+LVA,Latvia,2017,country,0,0,0,0
+LVA,Latvia,2018,country,0,0,0,0
+LVA,Latvia,2019,country,0,0,0,0
+LVA,Latvia,2020,country,0,0,0,0
+LVA,Latvia,2021,country,0,0,0,0
+LVA,Latvia,2022,country,0,0,0,0
+LVA,Latvia,2023,country,0,0,0,0
+LVA,Latvia,2024,country,0,0,0,0
+LBN,Lebanon,2000,country,0,0,0,0
+LBN,Lebanon,2001,country,0,0,0,0
+LBN,Lebanon,2002,country,0,0,0,0
+LBN,Lebanon,2003,country,0,0,0,0
+LBN,Lebanon,2004,country,0,0,0,0
+LBN,Lebanon,2005,country,0,0,0,0
+LBN,Lebanon,2006,country,0,0,0,0
+LBN,Lebanon,2007,country,0,0,0,0
+LBN,Lebanon,2008,country,0,0,0,0
+LBN,Lebanon,2009,country,0,0,0,0
+LBN,Lebanon,2010,country,0,0,0,0
+LBN,Lebanon,2011,country,0,0,0,0
+LBN,Lebanon,2012,country,0,0,0,0
+LBN,Lebanon,2013,country,0,0,0,0
+LBN,Lebanon,2014,country,0,0,0,0
+LBN,Lebanon,2015,country,0,0,0,0
+LBN,Lebanon,2016,country,0,0,0,0
+LBN,Lebanon,2017,country,0,0,0,0
+LBN,Lebanon,2018,country,0,0,0,0
+LBN,Lebanon,2019,country,0,0,0,0
+LBN,Lebanon,2020,country,0,0,0,0
+LBN,Lebanon,2021,country,0,0,0,0
+LBN,Lebanon,2022,country,0,0,0,0
+LBN,Lebanon,2023,country,0,0,0,0
+LBN,Lebanon,2024,country,0,0,0,0
+LSO,Lesotho,2000,country,0,0,0,0
+LSO,Lesotho,2001,country,0,0,0,0
+LSO,Lesotho,2002,country,0,0,0,0
+LSO,Lesotho,2003,country,0,0,0,0
+LSO,Lesotho,2004,country,0,0,0,0
+LSO,Lesotho,2005,country,0,0,0,0
+LSO,Lesotho,2006,country,0,0,0,0
+LSO,Lesotho,2007,country,0,0,0,0
+LSO,Lesotho,2008,country,0,0,0,0
+LSO,Lesotho,2009,country,0,0,0,0
+LSO,Lesotho,2010,country,0,0,0,0
+LSO,Lesotho,2011,country,0,0,0,0
+LSO,Lesotho,2012,country,0,0,0,0
+LSO,Lesotho,2013,country,0,0,0,0
+LSO,Lesotho,2014,country,0,0,0,0
+LSO,Lesotho,2015,country,0,0,0,0
+LSO,Lesotho,2016,country,0,0,0,0
+LSO,Lesotho,2017,country,0,0,0,0
+LSO,Lesotho,2018,country,0,0,0,0
+LSO,Lesotho,2019,country,0,0,0,0
+LSO,Lesotho,2020,country,0,0,0,0
+LSO,Lesotho,2021,country,0,0,0,0
+LSO,Lesotho,2022,country,0,0,0,0
+LSO,Lesotho,2023,country,0,0,0,0
+LSO,Lesotho,2024,country,0,0,0,0
+LBR,Liberia,2000,country,0,0,0,0
+LBR,Liberia,2001,country,0,0,0,0
+LBR,Liberia,2002,country,0,0,0,0
+LBR,Liberia,2003,country,0,0,0,0
+LBR,Liberia,2004,country,0,0,0,0
+LBR,Liberia,2005,country,0,0,0,0
+LBR,Liberia,2006,country,0,0,0,0
+LBR,Liberia,2007,country,0,0,0,0
+LBR,Liberia,2008,country,0,0,0,0
+LBR,Liberia,2009,country,0,0,0,0
+LBR,Liberia,2010,country,0,0,0,0
+LBR,Liberia,2011,country,0,0,0,0
+LBR,Liberia,2012,country,0,0,0,0
+LBR,Liberia,2013,country,0,0,0,0
+LBR,Liberia,2014,country,0,0,0,0
+LBR,Liberia,2015,country,0,0,0,0
+LBR,Liberia,2016,country,0,0,0,0
+LBR,Liberia,2017,country,0,0,0,0
+LBR,Liberia,2018,country,0,0,0,0
+LBR,Liberia,2019,country,0,0,0,0
+LBR,Liberia,2020,country,0,0,0,0
+LBR,Liberia,2021,country,0,0,0,0
+LBR,Liberia,2022,country,0,0,0,0
+LBR,Liberia,2023,country,0,0,0,0
+LBR,Liberia,2024,country,0,0,0,0
+LBY,Libya,2000,country,0,0,0,0
+LBY,Libya,2001,country,0,0,0,0
+LBY,Libya,2002,country,0,0,0,0
+LBY,Libya,2003,country,0,0,0,0
+LBY,Libya,2004,country,0,0,0,0
+LBY,Libya,2005,country,0,0,0,0
+LBY,Libya,2006,country,0,0,0,0
+LBY,Libya,2007,country,0,0,0,0
+LBY,Libya,2008,country,0,0,0,0
+LBY,Libya,2009,country,0,0,0,0
+LBY,Libya,2010,country,0,0,0,0
+LBY,Libya,2011,country,0,0,0,0
+LBY,Libya,2012,country,0,0,0,0
+LBY,Libya,2013,country,0,0,0,0
+LBY,Libya,2014,country,0,0,0,0
+LBY,Libya,2015,country,0,0,0,0
+LBY,Libya,2016,country,0,0,0,0
+LBY,Libya,2017,country,0,0,0,0
+LBY,Libya,2018,country,0,0,0,0
+LBY,Libya,2019,country,0,0,0,0
+LBY,Libya,2020,country,0,0,0,0
+LBY,Libya,2021,country,0,0,0,0
+LBY,Libya,2022,country,0,0,0,0
+LBY,Libya,2023,country,0,0,0,0
+LBY,Libya,2024,country,0,0,0,0
+LTU,Lithuania,2000,country,8.42,75.651,2.37,2406.033
+LTU,Lithuania,2001,country,11.36,79.109,2.37,3273.004
+LTU,Lithuania,2002,country,14.14,81.781,2.37,4106.804
+LTU,Lithuania,2003,country,15.48,82.253,2.37,4532.66
+LTU,Lithuania,2004,country,15.1,80.533,2.37,4471.325
+LTU,Lithuania,2005,country,10.34,71.706,1.18,3112.088
+LTU,Lithuania,2006,country,8.65,71.665,1.18,2645.334
+LTU,Lithuania,2007,country,9.83,73.031,1.18,3042.125
+LTU,Lithuania,2008,country,9.89,74.194,1.18,3092.334
+LTU,Lithuania,2009,country,10.85,74.112,1.18,3430.379
+LTU,Lithuania,2010,country,0,0,0,0
+LTU,Lithuania,2011,country,0,0,0,0
+LTU,Lithuania,2012,country,0,0,0,0
+LTU,Lithuania,2013,country,0,0,0,0
+LTU,Lithuania,2014,country,0,0,0,0
+LTU,Lithuania,2015,country,0,0,0,0
+LTU,Lithuania,2016,country,0,0,0,0
+LTU,Lithuania,2017,country,0,0,0,0
+LTU,Lithuania,2018,country,0,0,0,0
+LTU,Lithuania,2019,country,0,0,0,0
+LTU,Lithuania,2020,country,0,0,0,0
+LTU,Lithuania,2021,country,0,0,0,0
+LTU,Lithuania,2022,country,0,0,0,0
+LTU,Lithuania,2023,country,0,0,0,0
+LTU,Lithuania,2024,country,0,0,0,0
+LUX,Luxembourg,2000,country,0,0,0,0
+LUX,Luxembourg,2001,country,0,0,0,0
+LUX,Luxembourg,2002,country,0,0,0,0
+LUX,Luxembourg,2003,country,0,0,0,0
+LUX,Luxembourg,2004,country,0,0,0,0
+LUX,Luxembourg,2005,country,0,0,0,0
+LUX,Luxembourg,2006,country,0,0,0,0
+LUX,Luxembourg,2007,country,0,0,0,0
+LUX,Luxembourg,2008,country,0,0,0,0
+LUX,Luxembourg,2009,country,0,0,0,0
+LUX,Luxembourg,2010,country,0,0,0,0
+LUX,Luxembourg,2011,country,0,0,0,0
+LUX,Luxembourg,2012,country,0,0,0,0
+LUX,Luxembourg,2013,country,0,0,0,0
+LUX,Luxembourg,2014,country,0,0,0,0
+LUX,Luxembourg,2015,country,0,0,0,0
+LUX,Luxembourg,2016,country,0,0,0,0
+LUX,Luxembourg,2017,country,0,0,0,0
+LUX,Luxembourg,2018,country,0,0,0,0
+LUX,Luxembourg,2019,country,0,0,0,0
+LUX,Luxembourg,2020,country,0,0,0,0
+LUX,Luxembourg,2021,country,0,0,0,0
+LUX,Luxembourg,2022,country,0,0,0,0
+LUX,Luxembourg,2023,country,0,0,0,0
+LUX,Luxembourg,2024,country,0,0,0,0
+MAC,Macao (SAR of China),2000,country,0,0,,0
+MAC,Macao (SAR of China),2001,country,0,0,,0
+MAC,Macao (SAR of China),2002,country,0,0,,0
+MAC,Macao (SAR of China),2003,country,0,0,,0
+MAC,Macao (SAR of China),2004,country,0,0,,0
+MAC,Macao (SAR of China),2005,country,0,0,,0
+MAC,Macao (SAR of China),2006,country,0,0,,0
+MAC,Macao (SAR of China),2007,country,0,0,,0
+MAC,Macao (SAR of China),2008,country,0,0,,0
+MAC,Macao (SAR of China),2009,country,0,0,,0
+MAC,Macao (SAR of China),2010,country,0,0,,0
+MAC,Macao (SAR of China),2011,country,0,0,,0
+MAC,Macao (SAR of China),2012,country,0,0,,0
+MAC,Macao (SAR of China),2013,country,0,0,,0
+MAC,Macao (SAR of China),2014,country,0,0,,0
+MAC,Macao (SAR of China),2015,country,0,0,,0
+MAC,Macao (SAR of China),2016,country,0,0,,0
+MAC,Macao (SAR of China),2017,country,0,0,,0
+MAC,Macao (SAR of China),2018,country,0,0,,0
+MAC,Macao (SAR of China),2019,country,0,0,,0
+MAC,Macao (SAR of China),2020,country,0,0,,0
+MAC,Macao (SAR of China),2021,country,0,0,,0
+MAC,Macao (SAR of China),2022,country,0,0,,0
+MAC,Macao (SAR of China),2023,country,0,0,,0
+MAC,Macao (SAR of China),2024,country,0,0,,0
+MDG,Madagascar,2000,country,0,0,0,0
+MDG,Madagascar,2001,country,0,0,0,0
+MDG,Madagascar,2002,country,0,0,0,0
+MDG,Madagascar,2003,country,0,0,0,0
+MDG,Madagascar,2004,country,0,0,0,0
+MDG,Madagascar,2005,country,0,0,0,0
+MDG,Madagascar,2006,country,0,0,0,0
+MDG,Madagascar,2007,country,0,0,0,0
+MDG,Madagascar,2008,country,0,0,0,0
+MDG,Madagascar,2009,country,0,0,0,0
+MDG,Madagascar,2010,country,0,0,0,0
+MDG,Madagascar,2011,country,0,0,0,0
+MDG,Madagascar,2012,country,0,0,0,0
+MDG,Madagascar,2013,country,0,0,0,0
+MDG,Madagascar,2014,country,0,0,0,0
+MDG,Madagascar,2015,country,0,0,0,0
+MDG,Madagascar,2016,country,0,0,0,0
+MDG,Madagascar,2017,country,0,0,0,0
+MDG,Madagascar,2018,country,0,0,0,0
+MDG,Madagascar,2019,country,0,0,0,0
+MDG,Madagascar,2020,country,0,0,0,0
+MDG,Madagascar,2021,country,0,0,0,0
+MDG,Madagascar,2022,country,0,0,0,0
+MDG,Madagascar,2023,country,0,0,0,0
+MDG,Madagascar,2024,country,0,0,0,0
+MWI,Malawi,2000,country,0,0,0,0
+MWI,Malawi,2001,country,0,0,0,0
+MWI,Malawi,2002,country,0,0,0,0
+MWI,Malawi,2003,country,0,0,0,0
+MWI,Malawi,2004,country,0,0,0,0
+MWI,Malawi,2005,country,0,0,0,0
+MWI,Malawi,2006,country,0,0,0,0
+MWI,Malawi,2007,country,0,0,0,0
+MWI,Malawi,2008,country,0,0,0,0
+MWI,Malawi,2009,country,0,0,0,0
+MWI,Malawi,2010,country,0,0,0,0
+MWI,Malawi,2011,country,0,0,0,0
+MWI,Malawi,2012,country,0,0,0,0
+MWI,Malawi,2013,country,0,0,0,0
+MWI,Malawi,2014,country,0,0,0,0
+MWI,Malawi,2015,country,0,0,0,0
+MWI,Malawi,2016,country,0,0,0,0
+MWI,Malawi,2017,country,0,0,0,0
+MWI,Malawi,2018,country,0,0,0,0
+MWI,Malawi,2019,country,0,0,0,0
+MWI,Malawi,2020,country,0,0,0,0
+MWI,Malawi,2021,country,0,0,0,0
+MWI,Malawi,2022,country,0,0,0,0
+MWI,Malawi,2023,country,0,0,0,0
+MWI,Malawi,2024,country,0,0,0,0
+MDV,Maldives,2000,country,0,0,0,0
+MDV,Maldives,2001,country,0,0,0,0
+MDV,Maldives,2002,country,0,0,0,0
+MDV,Maldives,2003,country,0,0,0,0
+MDV,Maldives,2004,country,0,0,0,0
+MDV,Maldives,2005,country,0,0,0,0
+MDV,Maldives,2006,country,0,0,0,0
+MDV,Maldives,2007,country,0,0,0,0
+MDV,Maldives,2008,country,0,0,0,0
+MDV,Maldives,2009,country,0,0,0,0
+MDV,Maldives,2010,country,0,0,0,0
+MDV,Maldives,2011,country,0,0,0,0
+MDV,Maldives,2012,country,0,0,0,0
+MDV,Maldives,2013,country,0,0,0,0
+MDV,Maldives,2014,country,0,0,0,0
+MDV,Maldives,2015,country,0,0,0,0
+MDV,Maldives,2016,country,0,0,0,0
+MDV,Maldives,2017,country,0,0,0,0
+MDV,Maldives,2018,country,0,0,0,0
+MDV,Maldives,2019,country,0,0,0,0
+MDV,Maldives,2020,country,0,0,0,0
+MDV,Maldives,2021,country,0,0,0,0
+MDV,Maldives,2022,country,0,0,0,0
+MDV,Maldives,2023,country,0,0,0,0
+MDV,Maldives,2024,country,0,0,0,0
+MLI,Mali,2000,country,0,0,0,0
+MLI,Mali,2001,country,0,0,0,0
+MLI,Mali,2002,country,0,0,0,0
+MLI,Mali,2003,country,0,0,0,0
+MLI,Mali,2004,country,0,0,0,0
+MLI,Mali,2005,country,0,0,0,0
+MLI,Mali,2006,country,0,0,0,0
+MLI,Mali,2007,country,0,0,0,0
+MLI,Mali,2008,country,0,0,0,0
+MLI,Mali,2009,country,0,0,0,0
+MLI,Mali,2010,country,0,0,0,0
+MLI,Mali,2011,country,0,0,0,0
+MLI,Mali,2012,country,0,0,0,0
+MLI,Mali,2013,country,0,0,0,0
+MLI,Mali,2014,country,0,0,0,0
+MLI,Mali,2015,country,0,0,0,0
+MLI,Mali,2016,country,0,0,0,0
+MLI,Mali,2017,country,0,0,0,0
+MLI,Mali,2018,country,0,0,0,0
+MLI,Mali,2019,country,0,0,0,0
+MLI,Mali,2020,country,0,0,0,0
+MLI,Mali,2021,country,0,0,0,0
+MLI,Mali,2022,country,0,0,0,0
+MLI,Mali,2023,country,0,0,0,0
+MLI,Mali,2024,country,0,0,0,0
+MLT,Malta,2000,country,0,0,0,0
+MLT,Malta,2001,country,0,0,0,0
+MLT,Malta,2002,country,0,0,0,0
+MLT,Malta,2003,country,0,0,0,0
+MLT,Malta,2004,country,0,0,0,0
+MLT,Malta,2005,country,0,0,0,0
+MLT,Malta,2006,country,0,0,0,0
+MLT,Malta,2007,country,0,0,0,0
+MLT,Malta,2008,country,0,0,0,0
+MLT,Malta,2009,country,0,0,0,0
+MLT,Malta,2010,country,0,0,0,0
+MLT,Malta,2011,country,0,0,0,0
+MLT,Malta,2012,country,0,0,0,0
+MLT,Malta,2013,country,0,0,0,0
+MLT,Malta,2014,country,0,0,0,0
+MLT,Malta,2015,country,0,0,0,0
+MLT,Malta,2016,country,0,0,0,0
+MLT,Malta,2017,country,0,0,0,0
+MLT,Malta,2018,country,0,0,0,0
+MLT,Malta,2019,country,0,0,0,0
+MLT,Malta,2020,country,0,0,0,0
+MLT,Malta,2021,country,0,0,0,0
+MLT,Malta,2022,country,0,0,0,0
+MLT,Malta,2023,country,0,0,0,0
+MLT,Malta,2024,country,0,0,0,0
+MRT,Mauritania,2000,country,0,0,0,0
+MRT,Mauritania,2001,country,0,0,0,0
+MRT,Mauritania,2002,country,0,0,0,0
+MRT,Mauritania,2003,country,0,0,0,0
+MRT,Mauritania,2004,country,0,0,0,0
+MRT,Mauritania,2005,country,0,0,0,0
+MRT,Mauritania,2006,country,0,0,0,0
+MRT,Mauritania,2007,country,0,0,0,0
+MRT,Mauritania,2008,country,0,0,0,0
+MRT,Mauritania,2009,country,0,0,0,0
+MRT,Mauritania,2010,country,0,0,0,0
+MRT,Mauritania,2011,country,0,0,0,0
+MRT,Mauritania,2012,country,0,0,0,0
+MRT,Mauritania,2013,country,0,0,0,0
+MRT,Mauritania,2014,country,0,0,0,0
+MRT,Mauritania,2015,country,0,0,0,0
+MRT,Mauritania,2016,country,0,0,0,0
+MRT,Mauritania,2017,country,0,0,0,0
+MRT,Mauritania,2018,country,0,0,0,0
+MRT,Mauritania,2019,country,0,0,0,0
+MRT,Mauritania,2020,country,0,0,0,0
+MRT,Mauritania,2021,country,0,0,0,0
+MRT,Mauritania,2022,country,0,0,0,0
+MRT,Mauritania,2023,country,0,0,0,0
+MRT,Mauritania,2024,country,0,0,0,0
+MUS,Mauritius,2000,country,0,0,0,0
+MUS,Mauritius,2001,country,0,0,0,0
+MUS,Mauritius,2002,country,0,0,0,0
+MUS,Mauritius,2003,country,0,0,0,0
+MUS,Mauritius,2004,country,0,0,0,0
+MUS,Mauritius,2005,country,0,0,0,0
+MUS,Mauritius,2006,country,0,0,0,0
+MUS,Mauritius,2007,country,0,0,0,0
+MUS,Mauritius,2008,country,0,0,0,0
+MUS,Mauritius,2009,country,0,0,0,0
+MUS,Mauritius,2010,country,0,0,0,0
+MUS,Mauritius,2011,country,0,0,0,0
+MUS,Mauritius,2012,country,0,0,0,0
+MUS,Mauritius,2013,country,0,0,0,0
+MUS,Mauritius,2014,country,0,0,0,0
+MUS,Mauritius,2015,country,0,0,0,0
+MUS,Mauritius,2016,country,0,0,0,0
+MUS,Mauritius,2017,country,0,0,0,0
+MUS,Mauritius,2018,country,0,0,0,0
+MUS,Mauritius,2019,country,0,0,0,0
+MUS,Mauritius,2020,country,0,0,0,0
+MUS,Mauritius,2021,country,0,0,0,0
+MUS,Mauritius,2022,country,0,0,0,0
+MUS,Mauritius,2023,country,0,0,0,0
+MUS,Mauritius,2024,country,0,0,0,0
+MEX,Mexico,2000,country,8.221,4.037,1.31,83.356
+MEX,Mexico,2001,country,8.726,4.151,1.31,87.174
+MEX,Mexico,2002,country,9.747,4.518,1.31,95.984
+MEX,Mexico,2003,country,10.502,4.67,1.31,101.982
+MEX,Mexico,2004,country,9.194,3.906,1.31,88.07
+MEX,Mexico,2005,country,10.805,4.357,1.31,102.116
+MEX,Mexico,2006,country,10.866,4.241,1.31,101.311
+MEX,Mexico,2007,country,10.421,3.959,1.31,95.804
+MEX,Mexico,2008,country,9.804,3.641,1.31,88.825
+MEX,Mexico,2009,country,10.501,3.922,1.31,93.759
+MEX,Mexico,2010,country,6.184,2.117,1.61,54.425
+MEX,Mexico,2011,country,9.902,3.279,1.61,85.922
+MEX,Mexico,2012,country,8.43,2.775,1.61,72.163
+MEX,Mexico,2013,country,11.697,3.758,1.61,98.839
+MEX,Mexico,2014,country,10.087,3.19,1.61,84.21
+MEX,Mexico,2015,country,12.072,3.738,1.61,99.709
+MEX,Mexico,2016,country,10.965,3.354,1.61,89.692
+MEX,Mexico,2017,country,10.879,3.283,1.61,88.16
+MEX,Mexico,2018,country,13.555,3.991,1.61,108.811
+MEX,Mexico,2019,country,11.19,3.206,1.61,88.977
+MEX,Mexico,2020,country,11.178,3.165,1.61,88.155
+MEX,Mexico,2021,country,11.923,3.33,1.61,93.405
+MEX,Mexico,2022,country,10.85,2.949,1.61,84.362
+MEX,Mexico,2023,country,12.386,3.216,1.61,95.468
+MEX,Mexico,2024,country,12.307,3.171,1.61,94.046
+MDA,Moldova,2000,country,0,0,0,0
+MDA,Moldova,2001,country,0,0,0,0
+MDA,Moldova,2002,country,0,0,0,0
+MDA,Moldova,2003,country,0,0,0,0
+MDA,Moldova,2004,country,0,0,0,0
+MDA,Moldova,2005,country,0,0,0,0
+MDA,Moldova,2006,country,0,0,0,0
+MDA,Moldova,2007,country,0,0,0,0
+MDA,Moldova,2008,country,0,0,0,0
+MDA,Moldova,2009,country,0,0,0,0
+MDA,Moldova,2010,country,0,0,0,0
+MDA,Moldova,2011,country,0,0,0,0
+MDA,Moldova,2012,country,0,0,0,0
+MDA,Moldova,2013,country,0,0,0,0
+MDA,Moldova,2014,country,0,0,0,0
+MDA,Moldova,2015,country,0,0,0,0
+MDA,Moldova,2016,country,0,0,0,0
+MDA,Moldova,2017,country,0,0,0,0
+MDA,Moldova,2018,country,0,0,0,0
+MDA,Moldova,2019,country,0,0,0,0
+MDA,Moldova,2020,country,0,0,0,0
+MDA,Moldova,2021,country,0,0,0,0
+MDA,Moldova,2022,country,0,0,0,0
+MDA,Moldova,2023,country,0,0,0,0
+MDA,Moldova,2024,country,0,0,0,0
+MNG,Mongolia,2000,country,0,0,0,0
+MNG,Mongolia,2001,country,0,0,0,0
+MNG,Mongolia,2002,country,0,0,0,0
+MNG,Mongolia,2003,country,0,0,0,0
+MNG,Mongolia,2004,country,0,0,0,0
+MNG,Mongolia,2005,country,0,0,0,0
+MNG,Mongolia,2006,country,0,0,0,0
+MNG,Mongolia,2007,country,0,0,0,0
+MNG,Mongolia,2008,country,0,0,0,0
+MNG,Mongolia,2009,country,0,0,0,0
+MNG,Mongolia,2010,country,0,0,0,0
+MNG,Mongolia,2011,country,0,0,0,0
+MNG,Mongolia,2012,country,0,0,0,0
+MNG,Mongolia,2013,country,0,0,0,0
+MNG,Mongolia,2014,country,0,0,0,0
+MNG,Mongolia,2015,country,0,0,0,0
+MNG,Mongolia,2016,country,0,0,0,0
+MNG,Mongolia,2017,country,0,0,0,0
+MNG,Mongolia,2018,country,0,0,0,0
+MNG,Mongolia,2019,country,0,0,0,0
+MNG,Mongolia,2020,country,0,0,0,0
+MNG,Mongolia,2021,country,0,0,0,0
+MNG,Mongolia,2022,country,0,0,0,0
+MNG,Mongolia,2023,country,0,0,0,0
+MNG,Mongolia,2024,country,0,0,0,0
+MNE,Montenegro,2005,country,0,0,0,0
+MNE,Montenegro,2006,country,0,0,0,0
+MNE,Montenegro,2007,country,0,0,0,0
+MNE,Montenegro,2008,country,0,0,0,0
+MNE,Montenegro,2009,country,0,0,0,0
+MNE,Montenegro,2010,country,0,0,0,0
+MNE,Montenegro,2011,country,0,0,0,0
+MNE,Montenegro,2012,country,0,0,0,0
+MNE,Montenegro,2013,country,0,0,0,0
+MNE,Montenegro,2014,country,0,0,0,0
+MNE,Montenegro,2015,country,0,0,0,0
+MNE,Montenegro,2016,country,0,0,0,0
+MNE,Montenegro,2017,country,0,0,0,0
+MNE,Montenegro,2018,country,0,0,0,0
+MNE,Montenegro,2019,country,0,0,0,0
+MNE,Montenegro,2020,country,0,0,0,0
+MNE,Montenegro,2021,country,0,0,0,0
+MNE,Montenegro,2022,country,0,0,0,0
+MNE,Montenegro,2023,country,0,0,0,0
+MNE,Montenegro,2024,country,0,0,0,0
+MSR,Montserrat,2000,country,0,0,0,
+MSR,Montserrat,2001,country,0,0,0,
+MSR,Montserrat,2002,country,0,0,0,
+MSR,Montserrat,2003,country,0,0,0,
+MSR,Montserrat,2004,country,0,0,0,
+MSR,Montserrat,2005,country,0,0,0,
+MSR,Montserrat,2006,country,0,0,0,
+MSR,Montserrat,2007,country,0,0,0,
+MSR,Montserrat,2008,country,0,0,0,
+MSR,Montserrat,2009,country,0,0,0,
+MSR,Montserrat,2010,country,0,0,0,
+MSR,Montserrat,2011,country,0,0,0,
+MSR,Montserrat,2012,country,0,0,0,
+MSR,Montserrat,2013,country,0,0,0,
+MSR,Montserrat,2014,country,0,0,0,
+MSR,Montserrat,2015,country,0,0,0,
+MSR,Montserrat,2016,country,0,0,0,
+MSR,Montserrat,2017,country,0,0,0,
+MSR,Montserrat,2018,country,0,0,0,
+MSR,Montserrat,2019,country,0,0,0,
+MSR,Montserrat,2020,country,0,0,0,
+MSR,Montserrat,2021,country,0,0,0,
+MSR,Montserrat,2022,country,0,0,0,
+MSR,Montserrat,2023,country,0,0,0,
+MSR,Montserrat,2024,country,0,0,0,
+MAR,Morocco,2000,country,0,0,0,0
+MAR,Morocco,2001,country,0,0,0,0
+MAR,Morocco,2002,country,0,0,0,0
+MAR,Morocco,2003,country,0,0,0,0
+MAR,Morocco,2004,country,0,0,0,0
+MAR,Morocco,2005,country,0,0,0,0
+MAR,Morocco,2006,country,0,0,0,0
+MAR,Morocco,2007,country,0,0,0,0
+MAR,Morocco,2008,country,0,0,0,0
+MAR,Morocco,2009,country,0,0,0,0
+MAR,Morocco,2010,country,0,0,0,0
+MAR,Morocco,2011,country,0,0,0,0
+MAR,Morocco,2012,country,0,0,0,0
+MAR,Morocco,2013,country,0,0,0,0
+MAR,Morocco,2014,country,0,0,0,0
+MAR,Morocco,2015,country,0,0,0,0
+MAR,Morocco,2016,country,0,0,0,0
+MAR,Morocco,2017,country,0,0,0,0
+MAR,Morocco,2018,country,0,0,0,0
+MAR,Morocco,2019,country,0,0,0,0
+MAR,Morocco,2020,country,0,0,0,0
+MAR,Morocco,2021,country,0,0,0,0
+MAR,Morocco,2022,country,0,0,0,0
+MAR,Morocco,2023,country,0,0,0,0
+MAR,Morocco,2024,country,0,0,0,0
+MOZ,Mozambique,2000,country,0,0,0,0
+MOZ,Mozambique,2001,country,0,0,0,0
+MOZ,Mozambique,2002,country,0,0,0,0
+MOZ,Mozambique,2003,country,0,0,0,0
+MOZ,Mozambique,2004,country,0,0,0,0
+MOZ,Mozambique,2005,country,0,0,0,0
+MOZ,Mozambique,2006,country,0,0,0,0
+MOZ,Mozambique,2007,country,0,0,0,0
+MOZ,Mozambique,2008,country,0,0,0,0
+MOZ,Mozambique,2009,country,0,0,0,0
+MOZ,Mozambique,2010,country,0,0,0,0
+MOZ,Mozambique,2011,country,0,0,0,0
+MOZ,Mozambique,2012,country,0,0,0,0
+MOZ,Mozambique,2013,country,0,0,0,0
+MOZ,Mozambique,2014,country,0,0,0,0
+MOZ,Mozambique,2015,country,0,0,0,0
+MOZ,Mozambique,2016,country,0,0,0,0
+MOZ,Mozambique,2017,country,0,0,0,0
+MOZ,Mozambique,2018,country,0,0,0,0
+MOZ,Mozambique,2019,country,0,0,0,0
+MOZ,Mozambique,2020,country,0,0,0,0
+MOZ,Mozambique,2021,country,0,0,0,0
+MOZ,Mozambique,2022,country,0,0,0,0
+MOZ,Mozambique,2023,country,0,0,0,0
+MOZ,Mozambique,2024,country,0,0,0,0
+MMR,Myanmar,2000,country,0,0,0,0
+MMR,Myanmar,2001,country,0,0,0,0
+MMR,Myanmar,2002,country,0,0,0,0
+MMR,Myanmar,2003,country,0,0,0,0
+MMR,Myanmar,2004,country,0,0,0,0
+MMR,Myanmar,2005,country,0,0,0,0
+MMR,Myanmar,2006,country,0,0,0,0
+MMR,Myanmar,2007,country,0,0,0,0
+MMR,Myanmar,2008,country,0,0,0,0
+MMR,Myanmar,2009,country,0,0,0,0
+MMR,Myanmar,2010,country,0,0,0,0
+MMR,Myanmar,2011,country,0,0,0,0
+MMR,Myanmar,2012,country,0,0,0,0
+MMR,Myanmar,2013,country,0,0,0,0
+MMR,Myanmar,2014,country,0,0,0,0
+MMR,Myanmar,2015,country,0,0,0,0
+MMR,Myanmar,2016,country,0,0,0,0
+MMR,Myanmar,2017,country,0,0,0,0
+MMR,Myanmar,2018,country,0,0,0,0
+MMR,Myanmar,2019,country,0,0,0,0
+MMR,Myanmar,2020,country,0,0,0,0
+MMR,Myanmar,2021,country,0,0,0,0
+MMR,Myanmar,2022,country,0,0,0,0
+MMR,Myanmar,2023,country,0,0,0,0
+MMR,Myanmar,2024,country,0,0,0,0
+NAM,Namibia,2000,country,0,0,0,0
+NAM,Namibia,2001,country,0,0,0,0
+NAM,Namibia,2002,country,0,0,0,0
+NAM,Namibia,2003,country,0,0,0,0
+NAM,Namibia,2004,country,0,0,0,0
+NAM,Namibia,2005,country,0,0,0,0
+NAM,Namibia,2006,country,0,0,0,0
+NAM,Namibia,2007,country,0,0,0,0
+NAM,Namibia,2008,country,0,0,0,0
+NAM,Namibia,2009,country,0,0,0,0
+NAM,Namibia,2010,country,0,0,0,0
+NAM,Namibia,2011,country,0,0,0,0
+NAM,Namibia,2012,country,0,0,0,0
+NAM,Namibia,2013,country,0,0,0,0
+NAM,Namibia,2014,country,0,0,0,0
+NAM,Namibia,2015,country,0,0,0,0
+NAM,Namibia,2016,country,0,0,0,0
+NAM,Namibia,2017,country,0,0,0,0
+NAM,Namibia,2018,country,0,0,0,0
+NAM,Namibia,2019,country,0,0,0,0
+NAM,Namibia,2020,country,0,0,0,0
+NAM,Namibia,2021,country,0,0,0,0
+NAM,Namibia,2022,country,0,0,0,0
+NAM,Namibia,2023,country,0,0,0,0
+NAM,Namibia,2024,country,0,0,0,0
+NRU,Nauru,2000,country,0,0,0,0
+NRU,Nauru,2001,country,0,0,0,0
+NRU,Nauru,2002,country,0,0,0,0
+NRU,Nauru,2003,country,0,0,0,0
+NRU,Nauru,2004,country,0,0,0,0
+NRU,Nauru,2005,country,0,0,0,0
+NRU,Nauru,2006,country,0,0,0,0
+NRU,Nauru,2007,country,0,0,0,0
+NRU,Nauru,2008,country,0,0,0,0
+NRU,Nauru,2009,country,0,0,0,0
+NRU,Nauru,2010,country,0,0,0,0
+NRU,Nauru,2011,country,0,0,0,0
+NRU,Nauru,2012,country,0,0,0,0
+NRU,Nauru,2013,country,0,0,0,0
+NRU,Nauru,2014,country,0,0,0,0
+NRU,Nauru,2015,country,0,0,0,0
+NRU,Nauru,2016,country,0,0,0,0
+NRU,Nauru,2017,country,0,0,0,0
+NRU,Nauru,2018,country,0,0,0,0
+NRU,Nauru,2019,country,0,0,0,0
+NRU,Nauru,2020,country,0,0,0,0
+NRU,Nauru,2021,country,0,0,0,0
+NRU,Nauru,2022,country,0,0,0,0
+NRU,Nauru,2023,country,0,0,0,0
+NRU,Nauru,2024,country,0,0,0,0
+NPL,Nepal,2000,country,0,0,0,0
+NPL,Nepal,2001,country,0,0,0,0
+NPL,Nepal,2002,country,0,0,0,0
+NPL,Nepal,2003,country,0,0,0,0
+NPL,Nepal,2004,country,0,0,0,0
+NPL,Nepal,2005,country,0,0,0,0
+NPL,Nepal,2006,country,0,0,0,0
+NPL,Nepal,2007,country,0,0,0,0
+NPL,Nepal,2008,country,0,0,0,0
+NPL,Nepal,2009,country,0,0,0,0
+NPL,Nepal,2010,country,0,0,0,0
+NPL,Nepal,2011,country,0,0,0,0
+NPL,Nepal,2012,country,0,0,0,0
+NPL,Nepal,2013,country,0,0,0,0
+NPL,Nepal,2014,country,0,0,0,0
+NPL,Nepal,2015,country,0,0,0,0
+NPL,Nepal,2016,country,0,0,0,0
+NPL,Nepal,2017,country,0,0,0,0
+NPL,Nepal,2018,country,0,0,0,0
+NPL,Nepal,2019,country,0,0,0,0
+NPL,Nepal,2020,country,0,0,0,0
+NPL,Nepal,2021,country,0,0,0,0
+NPL,Nepal,2022,country,0,0,0,0
+NPL,Nepal,2023,country,0,0,0,0
+NPL,Nepal,2024,country,0,0,0,0
+NLD,Netherlands,2000,country,3.93,4.463,0.45,246.774
+NLD,Netherlands,2001,country,3.98,4.32,0.45,248.034
+NLD,Netherlands,2002,country,3.91,4.131,0.45,242.121
+NLD,Netherlands,2003,country,4.02,4.211,0.45,247.761
+NLD,Netherlands,2004,country,3.82,3.827,0.45,234.618
+NLD,Netherlands,2005,country,4,4.06,0.45,245.1
+NLD,Netherlands,2006,country,3.47,3.558,0.51,212.283
+NLD,Netherlands,2007,country,4.2,4.051,0.51,256.384
+NLD,Netherlands,2008,country,4.17,3.926,0.51,253.563
+NLD,Netherlands,2009,country,4.25,3.783,0.51,257.102
+NLD,Netherlands,2010,country,3.97,3.362,0.51,238.935
+NLD,Netherlands,2011,country,4.14,3.675,0.51,248.007
+NLD,Netherlands,2012,country,3.91,3.823,0.51,233.364
+NLD,Netherlands,2013,country,2.89,2.874,0.49,171.978
+NLD,Netherlands,2014,country,4.09,4.006,0.49,242.514
+NLD,Netherlands,2015,country,4.08,3.743,0.51,240.851
+NLD,Netherlands,2016,country,3.96,3.475,0.51,232.527
+NLD,Netherlands,2017,country,3.4,2.93,0.51,198.467
+NLD,Netherlands,2018,country,3.51,3.103,0.51,203.695
+NLD,Netherlands,2019,country,3.91,3.257,0.51,225.427
+NLD,Netherlands,2020,country,4.09,3.354,0.51,234.498
+NLD,Netherlands,2021,country,3.83,3.168,0.51,218.445
+NLD,Netherlands,2022,country,4.16,3.468,0.51,235.015
+NLD,Netherlands,2023,country,3.99,3.326,0.51,223.19
+NLD,Netherlands,2024,country,3.57,2.918,0.51,198.405
+NCL,New Caledonia,2000,country,0,0,0,0
+NCL,New Caledonia,2001,country,0,0,0,0
+NCL,New Caledonia,2002,country,0,0,0,0
+NCL,New Caledonia,2003,country,0,0,0,0
+NCL,New Caledonia,2004,country,0,0,0,0
+NCL,New Caledonia,2005,country,0,0,0,0
+NCL,New Caledonia,2006,country,0,0,0,0
+NCL,New Caledonia,2007,country,0,0,0,0
+NCL,New Caledonia,2008,country,0,0,0,0
+NCL,New Caledonia,2009,country,0,0,0,0
+NCL,New Caledonia,2010,country,0,0,0,0
+NCL,New Caledonia,2011,country,0,0,0,0
+NCL,New Caledonia,2012,country,0,0,0,0
+NCL,New Caledonia,2013,country,0,0,0,0
+NCL,New Caledonia,2014,country,0,0,0,0
+NCL,New Caledonia,2015,country,0,0,0,0
+NCL,New Caledonia,2016,country,0,0,0,0
+NCL,New Caledonia,2017,country,0,0,0,0
+NCL,New Caledonia,2018,country,0,0,0,0
+NCL,New Caledonia,2019,country,0,0,0,0
+NCL,New Caledonia,2020,country,0,0,0,0
+NCL,New Caledonia,2021,country,0,0,0,0
+NCL,New Caledonia,2022,country,0,0,0,0
+NCL,New Caledonia,2023,country,0,0,0,0
+NCL,New Caledonia,2024,country,0,0,0,0
+NZL,New Zealand,2000,country,0,0,0,0
+NZL,New Zealand,2001,country,0,0,0,0
+NZL,New Zealand,2002,country,0,0,0,0
+NZL,New Zealand,2003,country,0,0,0,0
+NZL,New Zealand,2004,country,0,0,0,0
+NZL,New Zealand,2005,country,0,0,0,0
+NZL,New Zealand,2006,country,0,0,0,0
+NZL,New Zealand,2007,country,0,0,0,0
+NZL,New Zealand,2008,country,0,0,0,0
+NZL,New Zealand,2009,country,0,0,0,0
+NZL,New Zealand,2010,country,0,0,0,0
+NZL,New Zealand,2011,country,0,0,0,0
+NZL,New Zealand,2012,country,0,0,0,0
+NZL,New Zealand,2013,country,0,0,0,0
+NZL,New Zealand,2014,country,0,0,0,0
+NZL,New Zealand,2015,country,0,0,0,0
+NZL,New Zealand,2016,country,0,0,0,0
+NZL,New Zealand,2017,country,0,0,0,0
+NZL,New Zealand,2018,country,0,0,0,0
+NZL,New Zealand,2019,country,0,0,0,0
+NZL,New Zealand,2020,country,0,0,0,0
+NZL,New Zealand,2021,country,0,0,0,0
+NZL,New Zealand,2022,country,0,0,0,0
+NZL,New Zealand,2023,country,0,0,0,0
+NZL,New Zealand,2024,country,0,0,0,0
+NIC,Nicaragua,2000,country,0,0,0,0
+NIC,Nicaragua,2001,country,0,0,0,0
+NIC,Nicaragua,2002,country,0,0,0,0
+NIC,Nicaragua,2003,country,0,0,0,0
+NIC,Nicaragua,2004,country,0,0,0,0
+NIC,Nicaragua,2005,country,0,0,0,0
+NIC,Nicaragua,2006,country,0,0,0,0
+NIC,Nicaragua,2007,country,0,0,0,0
+NIC,Nicaragua,2008,country,0,0,0,0
+NIC,Nicaragua,2009,country,0,0,0,0
+NIC,Nicaragua,2010,country,0,0,0,0
+NIC,Nicaragua,2011,country,0,0,0,0
+NIC,Nicaragua,2012,country,0,0,0,0
+NIC,Nicaragua,2013,country,0,0,0,0
+NIC,Nicaragua,2014,country,0,0,0,0
+NIC,Nicaragua,2015,country,0,0,0,0
+NIC,Nicaragua,2016,country,0,0,0,0
+NIC,Nicaragua,2017,country,0,0,0,0
+NIC,Nicaragua,2018,country,0,0,0,0
+NIC,Nicaragua,2019,country,0,0,0,0
+NIC,Nicaragua,2020,country,0,0,0,0
+NIC,Nicaragua,2021,country,0,0,0,0
+NIC,Nicaragua,2022,country,0,0,0,0
+NIC,Nicaragua,2023,country,0,0,0,0
+NIC,Nicaragua,2024,country,0,0,0,0
+NER,Niger,2000,country,0,0,0,0
+NER,Niger,2001,country,0,0,0,0
+NER,Niger,2002,country,0,0,0,0
+NER,Niger,2003,country,0,0,0,0
+NER,Niger,2004,country,0,0,0,0
+NER,Niger,2005,country,0,0,0,0
+NER,Niger,2006,country,0,0,0,0
+NER,Niger,2007,country,0,0,0,0
+NER,Niger,2008,country,0,0,0,0
+NER,Niger,2009,country,0,0,0,0
+NER,Niger,2010,country,0,0,0,0
+NER,Niger,2011,country,0,0,0,0
+NER,Niger,2012,country,0,0,0,0
+NER,Niger,2013,country,0,0,0,0
+NER,Niger,2014,country,0,0,0,0
+NER,Niger,2015,country,0,0,0,0
+NER,Niger,2016,country,0,0,0,0
+NER,Niger,2017,country,0,0,0,0
+NER,Niger,2018,country,0,0,0,0
+NER,Niger,2019,country,0,0,0,0
+NER,Niger,2020,country,0,0,0,0
+NER,Niger,2021,country,0,0,0,0
+NER,Niger,2022,country,0,0,0,0
+NER,Niger,2023,country,0,0,0,0
+NER,Niger,2024,country,0,0,0,0
+NGA,Nigeria,2000,country,0,0,0,0
+NGA,Nigeria,2001,country,0,0,0,0
+NGA,Nigeria,2002,country,0,0,0,0
+NGA,Nigeria,2003,country,0,0,0,0
+NGA,Nigeria,2004,country,0,0,0,0
+NGA,Nigeria,2005,country,0,0,0,0
+NGA,Nigeria,2006,country,0,0,0,0
+NGA,Nigeria,2007,country,0,0,0,0
+NGA,Nigeria,2008,country,0,0,0,0
+NGA,Nigeria,2009,country,0,0,0,0
+NGA,Nigeria,2010,country,0,0,0,0
+NGA,Nigeria,2011,country,0,0,0,0
+NGA,Nigeria,2012,country,0,0,0,0
+NGA,Nigeria,2013,country,0,0,0,0
+NGA,Nigeria,2014,country,0,0,0,0
+NGA,Nigeria,2015,country,0,0,0,0
+NGA,Nigeria,2016,country,0,0,0,0
+NGA,Nigeria,2017,country,0,0,0,0
+NGA,Nigeria,2018,country,0,0,0,0
+NGA,Nigeria,2019,country,0,0,0,0
+NGA,Nigeria,2020,country,0,0,0,0
+NGA,Nigeria,2021,country,0,0,0,0
+NGA,Nigeria,2022,country,0,0,0,0
+NGA,Nigeria,2023,country,0,0,0,0
+NGA,Nigeria,2024,country,0,0,0,0
+PRK,North Korea,2000,country,0,0,0,0
+PRK,North Korea,2001,country,0,0,0,0
+PRK,North Korea,2002,country,0,0,0,0
+PRK,North Korea,2003,country,0,0,0,0
+PRK,North Korea,2004,country,0,0,0,0
+PRK,North Korea,2005,country,0,0,0,0
+PRK,North Korea,2006,country,0,0,0,0
+PRK,North Korea,2007,country,0,0,0,0
+PRK,North Korea,2008,country,0,0,0,0
+PRK,North Korea,2009,country,0,0,0,0
+PRK,North Korea,2010,country,0,0,0,0
+PRK,North Korea,2011,country,0,0,0,0
+PRK,North Korea,2012,country,0,0,0,0
+PRK,North Korea,2013,country,0,0,0,0
+PRK,North Korea,2014,country,0,0,0,0
+PRK,North Korea,2015,country,0,0,0,0
+PRK,North Korea,2016,country,0,0,0,0
+PRK,North Korea,2017,country,0,0,0,0
+PRK,North Korea,2018,country,0,0,0,0
+PRK,North Korea,2019,country,0,0,0,0
+PRK,North Korea,2020,country,0,0,0,0
+PRK,North Korea,2021,country,0,0,0,0
+PRK,North Korea,2022,country,0,0,0,0
+PRK,North Korea,2023,country,0,0,0.02,0
+PRK,North Korea,2024,country,0,0,0.02,0
+MKD,North Macedonia,2000,country,0,0,0,0
+MKD,North Macedonia,2001,country,0,0,0,0
+MKD,North Macedonia,2002,country,0,0,0,0
+MKD,North Macedonia,2003,country,0,0,0,0
+MKD,North Macedonia,2004,country,0,0,0,0
+MKD,North Macedonia,2005,country,0,0,0,0
+MKD,North Macedonia,2006,country,0,0,0,0
+MKD,North Macedonia,2007,country,0,0,0,0
+MKD,North Macedonia,2008,country,0,0,0,0
+MKD,North Macedonia,2009,country,0,0,0,0
+MKD,North Macedonia,2010,country,0,0,0,0
+MKD,North Macedonia,2011,country,0,0,0,0
+MKD,North Macedonia,2012,country,0,0,0,0
+MKD,North Macedonia,2013,country,0,0,0,0
+MKD,North Macedonia,2014,country,0,0,0,0
+MKD,North Macedonia,2015,country,0,0,0,0
+MKD,North Macedonia,2016,country,0,0,0,0
+MKD,North Macedonia,2017,country,0,0,0,0
+MKD,North Macedonia,2018,country,0,0,0,0
+MKD,North Macedonia,2019,country,0,0,0,0
+MKD,North Macedonia,2020,country,0,0,0,0
+MKD,North Macedonia,2021,country,0,0,0,0
+MKD,North Macedonia,2022,country,0,0,0,0
+MKD,North Macedonia,2023,country,0,0,0,0
+MKD,North Macedonia,2024,country,0,0,0,0
+NOR,Norway,2000,country,0,0,0,0
+NOR,Norway,2001,country,0,0,0,0
+NOR,Norway,2002,country,0,0,0,0
+NOR,Norway,2003,country,0,0,0,0
+NOR,Norway,2004,country,0,0,0,0
+NOR,Norway,2005,country,0,0,0,0
+NOR,Norway,2006,country,0,0,0,0
+NOR,Norway,2007,country,0,0,0,0
+NOR,Norway,2008,country,0,0,0,0
+NOR,Norway,2009,country,0,0,0,0
+NOR,Norway,2010,country,0,0,0,0
+NOR,Norway,2011,country,0,0,0,0
+NOR,Norway,2012,country,0,0,0,0
+NOR,Norway,2013,country,0,0,0,0
+NOR,Norway,2014,country,0,0,0,0
+NOR,Norway,2015,country,0,0,0,0
+NOR,Norway,2016,country,0,0,0,0
+NOR,Norway,2017,country,0,0,0,0
+NOR,Norway,2018,country,0,0,0,0
+NOR,Norway,2019,country,0,0,0,0
+NOR,Norway,2020,country,0,0,0,0
+NOR,Norway,2021,country,0,0,0,0
+NOR,Norway,2022,country,0,0,0,0
+NOR,Norway,2023,country,0,0,0,0
+NOR,Norway,2024,country,0,0,0,0
+OMN,Oman,2000,country,0,0,0,0
+OMN,Oman,2001,country,0,0,0,0
+OMN,Oman,2002,country,0,0,0,0
+OMN,Oman,2003,country,0,0,0,0
+OMN,Oman,2004,country,0,0,0,0
+OMN,Oman,2005,country,0,0,0,0
+OMN,Oman,2006,country,0,0,0,0
+OMN,Oman,2007,country,0,0,0,0
+OMN,Oman,2008,country,0,0,0,0
+OMN,Oman,2009,country,0,0,0,0
+OMN,Oman,2010,country,0,0,0,0
+OMN,Oman,2011,country,0,0,0,0
+OMN,Oman,2012,country,0,0,0,0
+OMN,Oman,2013,country,0,0,0,0
+OMN,Oman,2014,country,0,0,0,0
+OMN,Oman,2015,country,0,0,0,0
+OMN,Oman,2016,country,0,0,0,0
+OMN,Oman,2017,country,0,0,0,0
+OMN,Oman,2018,country,0,0,0,0
+OMN,Oman,2019,country,0,0,0,0
+OMN,Oman,2020,country,0,0,0,0
+OMN,Oman,2021,country,0,0,0,0
+OMN,Oman,2022,country,0,0,0,0
+OMN,Oman,2023,country,0,0,0,0
+OMN,Oman,2024,country,0,0,0,0
+PAK,Pakistan,2000,country,0.38,0.572,0.46,2.454
+PAK,Pakistan,2001,country,1.98,2.746,0.46,12.432
+PAK,Pakistan,2002,country,1.8,2.376,0.46,11.028
+PAK,Pakistan,2003,country,1.81,2.205,0.46,10.831
+PAK,Pakistan,2004,country,1.93,2.245,0.46,11.268
+PAK,Pakistan,2005,country,2.41,2.549,0.46,13.736
+PAK,Pakistan,2006,country,2.55,2.562,0.46,14.192
+PAK,Pakistan,2007,country,2.31,2.402,0.46,12.521
+PAK,Pakistan,2008,country,1.74,1.871,0.46,9.182
+PAK,Pakistan,2009,country,2.64,2.747,0.46,13.582
+PAK,Pakistan,2010,country,2.56,2.708,0.46,12.849
+PAK,Pakistan,2011,country,3.84,4.049,0.79,18.847
+PAK,Pakistan,2012,country,5.27,5.372,0.79,25.377
+PAK,Pakistan,2013,country,4.4,4.195,0.79,20.846
+PAK,Pakistan,2014,country,4.58,4.244,0.79,21.375
+PAK,Pakistan,2015,country,4.33,3.839,0.79,19.927
+PAK,Pakistan,2016,country,5.44,4.426,0.75,24.712
+PAK,Pakistan,2017,country,8.11,6.221,1.14,36.323
+PAK,Pakistan,2018,country,9.29,7.2,1.14,40.938
+PAK,Pakistan,2019,country,9.07,6.722,1.14,39.298
+PAK,Pakistan,2020,country,10.08,7.439,1.14,42.893
+PAK,Pakistan,2021,country,14.26,9.619,2.29,59.546
+PAK,Pakistan,2022,country,22.57,14.846,3.62,92.614
+PAK,Pakistan,2023,country,22.716,15.33,3.62,91.78
+PAK,Pakistan,2024,country,23.148,15.302,3.62,92.124
+PSE,Palestine (State of),2000,country,0,0,0,0
+PSE,Palestine (State of),2001,country,0,0,0,0
+PSE,Palestine (State of),2002,country,0,0,0,0
+PSE,Palestine (State of),2003,country,0,0,0,0
+PSE,Palestine (State of),2004,country,0,0,0,0
+PSE,Palestine (State of),2005,country,0,0,0,0
+PSE,Palestine (State of),2006,country,0,0,0,0
+PSE,Palestine (State of),2007,country,0,0,0,0
+PSE,Palestine (State of),2008,country,0,0,0,0
+PSE,Palestine (State of),2009,country,0,0,0,0
+PSE,Palestine (State of),2010,country,0,0,0,0
+PSE,Palestine (State of),2011,country,0,0,0,0
+PSE,Palestine (State of),2012,country,0,0,0,0
+PSE,Palestine (State of),2013,country,0,0,0,0
+PSE,Palestine (State of),2014,country,0,0,0,0
+PSE,Palestine (State of),2015,country,0,0,0,0
+PSE,Palestine (State of),2016,country,0,0,0,0
+PSE,Palestine (State of),2017,country,0,0,0,0
+PSE,Palestine (State of),2018,country,0,0,0,0
+PSE,Palestine (State of),2019,country,0,0,0,0
+PSE,Palestine (State of),2020,country,0,0,0,0
+PSE,Palestine (State of),2021,country,0,0,0,0
+PSE,Palestine (State of),2022,country,0,0,0,0
+PSE,Palestine (State of),2023,country,0,0,0,0
+PSE,Palestine (State of),2024,country,0,0,0,0
+PAN,Panama,2000,country,0,0,0,0
+PAN,Panama,2001,country,0,0,0,0
+PAN,Panama,2002,country,0,0,0,0
+PAN,Panama,2003,country,0,0,0,0
+PAN,Panama,2004,country,0,0,0,0
+PAN,Panama,2005,country,0,0,0,0
+PAN,Panama,2006,country,0,0,0,0
+PAN,Panama,2007,country,0,0,0,0
+PAN,Panama,2008,country,0,0,0,0
+PAN,Panama,2009,country,0,0,0,0
+PAN,Panama,2010,country,0,0,0,0
+PAN,Panama,2011,country,0,0,0,0
+PAN,Panama,2012,country,0,0,0,0
+PAN,Panama,2013,country,0,0,0,0
+PAN,Panama,2014,country,0,0,0,0
+PAN,Panama,2015,country,0,0,0,0
+PAN,Panama,2016,country,0,0,0,0
+PAN,Panama,2017,country,0,0,0,0
+PAN,Panama,2018,country,0,0,0,0
+PAN,Panama,2019,country,0,0,0,0
+PAN,Panama,2020,country,0,0,0,0
+PAN,Panama,2021,country,0,0,0,0
+PAN,Panama,2022,country,0,0,0,0
+PAN,Panama,2023,country,0,0,0,0
+PAN,Panama,2024,country,0,0,0,0
+PNG,Papua New Guinea,2000,country,0,0,0,0
+PNG,Papua New Guinea,2001,country,0,0,0,0
+PNG,Papua New Guinea,2002,country,0,0,0,0
+PNG,Papua New Guinea,2003,country,0,0,0,0
+PNG,Papua New Guinea,2004,country,0,0,0,0
+PNG,Papua New Guinea,2005,country,0,0,0,0
+PNG,Papua New Guinea,2006,country,0,0,0,0
+PNG,Papua New Guinea,2007,country,0,0,0,0
+PNG,Papua New Guinea,2008,country,0,0,0,0
+PNG,Papua New Guinea,2009,country,0,0,0,0
+PNG,Papua New Guinea,2010,country,0,0,0,0
+PNG,Papua New Guinea,2011,country,0,0,0,0
+PNG,Papua New Guinea,2012,country,0,0,0,0
+PNG,Papua New Guinea,2013,country,0,0,0,0
+PNG,Papua New Guinea,2014,country,0,0,0,0
+PNG,Papua New Guinea,2015,country,0,0,0,0
+PNG,Papua New Guinea,2016,country,0,0,0,0
+PNG,Papua New Guinea,2017,country,0,0,0,0
+PNG,Papua New Guinea,2018,country,0,0,0,0
+PNG,Papua New Guinea,2019,country,0,0,0,0
+PNG,Papua New Guinea,2020,country,0,0,0,0
+PNG,Papua New Guinea,2021,country,0,0,0,0
+PNG,Papua New Guinea,2022,country,0,0,0,0
+PNG,Papua New Guinea,2023,country,0,0,0,0
+PNG,Papua New Guinea,2024,country,0,0,0,0
+PRY,Paraguay,2000,country,0,0,0,0
+PRY,Paraguay,2001,country,0,0,0,0
+PRY,Paraguay,2002,country,0,0,0,0
+PRY,Paraguay,2003,country,0,0,0,0
+PRY,Paraguay,2004,country,0,0,0,0
+PRY,Paraguay,2005,country,0,0,0,0
+PRY,Paraguay,2006,country,0,0,0,0
+PRY,Paraguay,2007,country,0,0,0,0
+PRY,Paraguay,2008,country,0,0,0,0
+PRY,Paraguay,2009,country,0,0,0,0
+PRY,Paraguay,2010,country,0,0,0,0
+PRY,Paraguay,2011,country,0,0,0,0
+PRY,Paraguay,2012,country,0,0,0,0
+PRY,Paraguay,2013,country,0,0,0,0
+PRY,Paraguay,2014,country,0,0,0,0
+PRY,Paraguay,2015,country,0,0,0,0
+PRY,Paraguay,2016,country,0,0,0,0
+PRY,Paraguay,2017,country,0,0,0,0
+PRY,Paraguay,2018,country,0,0,0,0
+PRY,Paraguay,2019,country,0,0,0,0
+PRY,Paraguay,2020,country,0,0,0,0
+PRY,Paraguay,2021,country,0,0,0,0
+PRY,Paraguay,2022,country,0,0,0,0
+PRY,Paraguay,2023,country,0,0,0,0
+PRY,Paraguay,2024,country,0,0,0,0
+PER,Peru,2000,country,0,0,0,0
+PER,Peru,2001,country,0,0,0,0
+PER,Peru,2002,country,0,0,0,0
+PER,Peru,2003,country,0,0,0,0
+PER,Peru,2004,country,0,0,0,0
+PER,Peru,2005,country,0,0,0,0
+PER,Peru,2006,country,0,0,0,0
+PER,Peru,2007,country,0,0,0,0
+PER,Peru,2008,country,0,0,0,0
+PER,Peru,2009,country,0,0,0,0
+PER,Peru,2010,country,0,0,0,0
+PER,Peru,2011,country,0,0,0,0
+PER,Peru,2012,country,0,0,0,0
+PER,Peru,2013,country,0,0,0,0
+PER,Peru,2014,country,0,0,0,0
+PER,Peru,2015,country,0,0,0,0
+PER,Peru,2016,country,0,0,0,0
+PER,Peru,2017,country,0,0,0,0
+PER,Peru,2018,country,0,0,0,0
+PER,Peru,2019,country,0,0,0,0
+PER,Peru,2020,country,0,0,0,0
+PER,Peru,2021,country,0,0,0,0
+PER,Peru,2022,country,0,0,0,0
+PER,Peru,2023,country,0,0,0,0
+PER,Peru,2024,country,0,0,0,0
+POL,Poland,2000,country,0,0,0,0
+POL,Poland,2001,country,0,0,0,0
+POL,Poland,2002,country,0,0,0,0
+POL,Poland,2003,country,0,0,0,0
+POL,Poland,2004,country,0,0,0,0
+POL,Poland,2005,country,0,0,0,0
+POL,Poland,2006,country,0,0,0,0
+POL,Poland,2007,country,0,0,0,0
+POL,Poland,2008,country,0,0,0,0
+POL,Poland,2009,country,0,0,0,0
+POL,Poland,2010,country,0,0,0,0
+POL,Poland,2011,country,0,0,0,0
+POL,Poland,2012,country,0,0,0,0
+POL,Poland,2013,country,0,0,0,0
+POL,Poland,2014,country,0,0,0,0
+POL,Poland,2015,country,0,0,0,0
+POL,Poland,2016,country,0,0,0,0
+POL,Poland,2017,country,0,0,0,0
+POL,Poland,2018,country,0,0,0,0
+POL,Poland,2019,country,0,0,0,0
+POL,Poland,2020,country,0,0,0,0
+POL,Poland,2021,country,0,0,0,0
+POL,Poland,2022,country,0,0,0,0
+POL,Poland,2023,country,0,0,0,0
+POL,Poland,2024,country,0,0,0,0
+PRT,Portugal,2000,country,0,0,0,0
+PRT,Portugal,2001,country,0,0,0,0
+PRT,Portugal,2002,country,0,0,0,0
+PRT,Portugal,2003,country,0,0,0,0
+PRT,Portugal,2004,country,0,0,0,0
+PRT,Portugal,2005,country,0,0,0,0
+PRT,Portugal,2006,country,0,0,0,0
+PRT,Portugal,2007,country,0,0,0,0
+PRT,Portugal,2008,country,0,0,0,0
+PRT,Portugal,2009,country,0,0,0,0
+PRT,Portugal,2010,country,0,0,0,0
+PRT,Portugal,2011,country,0,0,0,0
+PRT,Portugal,2012,country,0,0,0,0
+PRT,Portugal,2013,country,0,0,0,0
+PRT,Portugal,2014,country,0,0,0,0
+PRT,Portugal,2015,country,0,0,0,0
+PRT,Portugal,2016,country,0,0,0,0
+PRT,Portugal,2017,country,0,0,0,0
+PRT,Portugal,2018,country,0,0,0,0
+PRT,Portugal,2019,country,0,0,0,0
+PRT,Portugal,2020,country,0,0,0,0
+PRT,Portugal,2021,country,0,0,0,0
+PRT,Portugal,2022,country,0,0,0,0
+PRT,Portugal,2023,country,0,0,0,0
+PRT,Portugal,2024,country,0,0,0,0
+PRI,Puerto Rico,2000,country,0,0,0,0
+PRI,Puerto Rico,2001,country,0,0,0,0
+PRI,Puerto Rico,2002,country,0,0,0,0
+PRI,Puerto Rico,2003,country,0,0,0,0
+PRI,Puerto Rico,2004,country,0,0,0,0
+PRI,Puerto Rico,2005,country,0,0,0,0
+PRI,Puerto Rico,2006,country,0,0,0,0
+PRI,Puerto Rico,2007,country,0,0,0,0
+PRI,Puerto Rico,2008,country,0,0,0,0
+PRI,Puerto Rico,2009,country,0,0,0,0
+PRI,Puerto Rico,2010,country,0,0,0,0
+PRI,Puerto Rico,2011,country,0,0,0,0
+PRI,Puerto Rico,2012,country,0,0,0,0
+PRI,Puerto Rico,2013,country,0,0,0,0
+PRI,Puerto Rico,2014,country,0,0,0,0
+PRI,Puerto Rico,2015,country,0,0,0,0
+PRI,Puerto Rico,2016,country,0,0,0,0
+PRI,Puerto Rico,2017,country,0,0,0,0
+PRI,Puerto Rico,2018,country,0,0,0,0
+PRI,Puerto Rico,2019,country,0,0,0,0
+PRI,Puerto Rico,2020,country,0,0,0,0
+PRI,Puerto Rico,2021,country,0,0,0,0
+PRI,Puerto Rico,2022,country,0,0,0,0
+PRI,Puerto Rico,2023,country,0,0,0,0
+PRI,Puerto Rico,2024,country,0,0,0,0
+QAT,Qatar,2000,country,0,0,0,0
+QAT,Qatar,2001,country,0,0,0,0
+QAT,Qatar,2002,country,0,0,0,0
+QAT,Qatar,2003,country,0,0,0,0
+QAT,Qatar,2004,country,0,0,0,0
+QAT,Qatar,2005,country,0,0,0,0
+QAT,Qatar,2006,country,0,0,0,0
+QAT,Qatar,2007,country,0,0,0,0
+QAT,Qatar,2008,country,0,0,0,0
+QAT,Qatar,2009,country,0,0,0,0
+QAT,Qatar,2010,country,0,0,0,0
+QAT,Qatar,2011,country,0,0,0,0
+QAT,Qatar,2012,country,0,0,0,0
+QAT,Qatar,2013,country,0,0,0,0
+QAT,Qatar,2014,country,0,0,0,0
+QAT,Qatar,2015,country,0,0,0,0
+QAT,Qatar,2016,country,0,0,0,0
+QAT,Qatar,2017,country,0,0,0,0
+QAT,Qatar,2018,country,0,0,0,0
+QAT,Qatar,2019,country,0,0,0,0
+QAT,Qatar,2020,country,0,0,0,0
+QAT,Qatar,2021,country,0,0,0,0
+QAT,Qatar,2022,country,0,0,0,0
+QAT,Qatar,2023,country,0,0,0,0
+QAT,Qatar,2024,country,0,0,0,0
+ROU,Romania,2000,country,5.46,10.59,0.7,243.283
+ROU,Romania,2001,country,5.45,10.177,0.7,246.25
+ROU,Romania,2002,country,5.51,10.125,0.7,253.561
+ROU,Romania,2003,country,4.91,8.953,0.7,227.585
+ROU,Romania,2004,country,5.55,9.828,0.7,258.72
+ROU,Romania,2005,country,5.55,9.354,0.71,260.323
+ROU,Romania,2006,country,5.63,8.999,0.71,265.644
+ROU,Romania,2007,country,7.71,12.524,1.3,369.2
+ROU,Romania,2008,country,11.23,17.314,1.3,546.795
+ROU,Romania,2009,country,11.75,20.403,1.3,576.9
+ROU,Romania,2010,country,11.62,19.232,1.3,573.916
+ROU,Romania,2011,country,11.75,19.013,1.3,583.198
+ROU,Romania,2012,country,11.47,19.593,1.3,571.841
+ROU,Romania,2013,country,11.62,19.969,1.3,581.474
+ROU,Romania,2014,country,11.68,17.991,1.3,586.67
+ROU,Romania,2015,country,11.64,17.728,1.3,587.416
+ROU,Romania,2016,country,11.29,17.58,1.3,573.031
+ROU,Romania,2017,country,11.51,18.115,1.3,587.583
+ROU,Romania,2018,country,11.38,17.762,1.3,584.37
+ROU,Romania,2019,country,11.28,19.197,1.3,582.294
+ROU,Romania,2020,country,11.47,20.775,1.3,595.372
+ROU,Romania,2021,country,11.28,19.262,1.3,589.895
+ROU,Romania,2022,country,11.09,20.259,1.3,582.198
+ROU,Romania,2023,country,11.19,19.649,1.3,587.061
+ROU,Romania,2024,country,10.91,20.693,1.3,572.649
+RUS,Russia,2000,country,130.715,14.892,21.73,891.663
+RUS,Russia,2001,country,136.935,15.364,22.74,938.062
+RUS,Russia,2002,country,141.629,15.89,22.74,974.691
+RUS,Russia,2003,country,150.342,16.408,22.74,1039.36
+RUS,Russia,2004,country,144.707,15.528,22.74,1004.44
+RUS,Russia,2005,country,149.446,15.664,23.24,1041.299
+RUS,Russia,2006,country,156.436,15.768,23.74,1093.578
+RUS,Russia,2007,country,160.058,15.712,23.74,1120.814
+RUS,Russia,2008,country,163.084,15.681,23.3,1142.506
+RUS,Russia,2009,country,163.582,16.472,24.3,1145.65
+RUS,Russia,2010,country,170.415,16.417,24.3,1192.969
+RUS,Russia,2011,country,172.941,16.395,24.3,1209.224
+RUS,Russia,2012,country,177.534,16.603,25.3,1238.22
+RUS,Russia,2013,country,172.508,16.288,25.3,1199.591
+RUS,Russia,2014,country,180.757,16.985,26.38,1253.192
+RUS,Russia,2015,country,195.47,18.31,27.19,1351.418
+RUS,Russia,2016,country,196.614,18.022,27.98,1355.814
+RUS,Russia,2017,country,203.141,18.617,27.96,1398.145
+RUS,Russia,2018,country,204.581,18.444,29.18,1407.04
+RUS,Russia,2019,country,208.986,18.678,30.35,1436.791
+RUS,Russia,2020,country,215.914,19.879,29.46,1486.549
+RUS,Russia,2021,country,222.392,19.211,29.65,1536.421
+RUS,Russia,2022,country,223.699,19.157,29.65,1550.913
+RUS,Russia,2023,country,217.382,18.448,29.65,1511.422
+RUS,Russia,2024,country,215.715,17.836,28.65,1501.465
+RWA,Rwanda,2000,country,0,0,0,0
+RWA,Rwanda,2001,country,0,0,0,0
+RWA,Rwanda,2002,country,0,0,0,0
+RWA,Rwanda,2003,country,0,0,0,0
+RWA,Rwanda,2004,country,0,0,0,0
+RWA,Rwanda,2005,country,0,0,0,0
+RWA,Rwanda,2006,country,0,0,0,0
+RWA,Rwanda,2007,country,0,0,0,0
+RWA,Rwanda,2008,country,0,0,0,0
+RWA,Rwanda,2009,country,0,0,0,0
+RWA,Rwanda,2010,country,0,0,0,0
+RWA,Rwanda,2011,country,0,0,0,0
+RWA,Rwanda,2012,country,0,0,0,0
+RWA,Rwanda,2013,country,0,0,0,0
+RWA,Rwanda,2014,country,0,0,0,0
+RWA,Rwanda,2015,country,0,0,0,0
+RWA,Rwanda,2016,country,0,0,0,0
+RWA,Rwanda,2017,country,0,0,0,0
+RWA,Rwanda,2018,country,0,0,0,0
+RWA,Rwanda,2019,country,0,0,0,0
+RWA,Rwanda,2020,country,0,0,0,0
+RWA,Rwanda,2021,country,0,0,0,0
+RWA,Rwanda,2022,country,0,0,0,0
+RWA,Rwanda,2023,country,0,0,0,0
+RWA,Rwanda,2024,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2000,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2001,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2002,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2003,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2004,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2005,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2006,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2007,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2008,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2009,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2010,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2011,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2012,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2013,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2014,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2015,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2016,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2017,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2018,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2019,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2020,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2021,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2022,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2023,country,0,0,0,0
+KNA,Saint Kitts and Nevis,2024,country,0,0,0,0
+LCA,Saint Lucia,2000,country,0,0,0,0
+LCA,Saint Lucia,2001,country,0,0,0,0
+LCA,Saint Lucia,2002,country,0,0,0,0
+LCA,Saint Lucia,2003,country,0,0,0,0
+LCA,Saint Lucia,2004,country,0,0,0,0
+LCA,Saint Lucia,2005,country,0,0,0,0
+LCA,Saint Lucia,2006,country,0,0,0,0
+LCA,Saint Lucia,2007,country,0,0,0,0
+LCA,Saint Lucia,2008,country,0,0,0,0
+LCA,Saint Lucia,2009,country,0,0,0,0
+LCA,Saint Lucia,2010,country,0,0,0,0
+LCA,Saint Lucia,2011,country,0,0,0,0
+LCA,Saint Lucia,2012,country,0,0,0,0
+LCA,Saint Lucia,2013,country,0,0,0,0
+LCA,Saint Lucia,2014,country,0,0,0,0
+LCA,Saint Lucia,2015,country,0,0,0,0
+LCA,Saint Lucia,2016,country,0,0,0,0
+LCA,Saint Lucia,2017,country,0,0,0,0
+LCA,Saint Lucia,2018,country,0,0,0,0
+LCA,Saint Lucia,2019,country,0,0,0,0
+LCA,Saint Lucia,2020,country,0,0,0,0
+LCA,Saint Lucia,2021,country,0,0,0,0
+LCA,Saint Lucia,2022,country,0,0,0,0
+LCA,Saint Lucia,2023,country,0,0,0,0
+LCA,Saint Lucia,2024,country,0,0,0,0
+SPM,Saint Pierre and Miquelon,2000,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2001,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2002,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2003,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2004,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2005,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2006,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2007,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2008,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2009,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2010,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2011,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2012,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2013,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2014,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2015,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2016,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2017,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2018,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2019,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2020,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2021,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2022,country,0,0,0,
+SPM,Saint Pierre and Miquelon,2023,country,0,0,0,
+VCT,Saint Vincent and the Grenadines,2000,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2001,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2002,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2003,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2004,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2005,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2006,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2007,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2008,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2009,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2010,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2011,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2012,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2013,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2014,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2015,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2016,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2017,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2018,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2019,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2020,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2021,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2022,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2023,country,0,0,0,0
+VCT,Saint Vincent and the Grenadines,2024,country,0,0,0,0
+WSM,Samoa,2000,country,0,0,0,0
+WSM,Samoa,2001,country,0,0,0,0
+WSM,Samoa,2002,country,0,0,0,0
+WSM,Samoa,2003,country,0,0,0,0
+WSM,Samoa,2004,country,0,0,0,0
+WSM,Samoa,2005,country,0,0,0,0
+WSM,Samoa,2006,country,0,0,0,0
+WSM,Samoa,2007,country,0,0,0,0
+WSM,Samoa,2008,country,0,0,0,0
+WSM,Samoa,2009,country,0,0,0,0
+WSM,Samoa,2010,country,0,0,0,0
+WSM,Samoa,2011,country,0,0,0,0
+WSM,Samoa,2012,country,0,0,0,0
+WSM,Samoa,2013,country,0,0,0,0
+WSM,Samoa,2014,country,0,0,0,0
+WSM,Samoa,2015,country,0,0,0,0
+WSM,Samoa,2016,country,0,0,0,0
+WSM,Samoa,2017,country,0,0,0,0
+WSM,Samoa,2018,country,0,0,0,0
+WSM,Samoa,2019,country,0,0,0,0
+WSM,Samoa,2020,country,0,0,0,0
+WSM,Samoa,2021,country,0,0,0,0
+WSM,Samoa,2022,country,0,0,0,0
+WSM,Samoa,2023,country,0,0,0,0
+WSM,Samoa,2024,country,0,0,0,0
+STP,Sao Tome and Principe,2000,country,0,0,0,0
+STP,Sao Tome and Principe,2001,country,0,0,0,0
+STP,Sao Tome and Principe,2002,country,0,0,0,0
+STP,Sao Tome and Principe,2003,country,0,0,0,0
+STP,Sao Tome and Principe,2004,country,0,0,0,0
+STP,Sao Tome and Principe,2005,country,0,0,0,0
+STP,Sao Tome and Principe,2006,country,0,0,0,0
+STP,Sao Tome and Principe,2007,country,0,0,0,0
+STP,Sao Tome and Principe,2008,country,0,0,0,0
+STP,Sao Tome and Principe,2009,country,0,0,0,0
+STP,Sao Tome and Principe,2010,country,0,0,0,0
+STP,Sao Tome and Principe,2011,country,0,0,0,0
+STP,Sao Tome and Principe,2012,country,0,0,0,0
+STP,Sao Tome and Principe,2013,country,0,0,0,0
+STP,Sao Tome and Principe,2014,country,0,0,0,0
+STP,Sao Tome and Principe,2015,country,0,0,0,0
+STP,Sao Tome and Principe,2016,country,0,0,0,0
+STP,Sao Tome and Principe,2017,country,0,0,0,0
+STP,Sao Tome and Principe,2018,country,0,0,0,0
+STP,Sao Tome and Principe,2019,country,0,0,0,0
+STP,Sao Tome and Principe,2020,country,0,0,0,0
+STP,Sao Tome and Principe,2021,country,0,0,0,0
+STP,Sao Tome and Principe,2022,country,0,0,0,0
+STP,Sao Tome and Principe,2023,country,0,0,0,0
+SEN,Senegal,2000,country,0,0,0,0
+SEN,Senegal,2001,country,0,0,0,0
+SEN,Senegal,2002,country,0,0,0,0
+SEN,Senegal,2003,country,0,0,0,0
+SEN,Senegal,2004,country,0,0,0,0
+SEN,Senegal,2005,country,0,0,0,0
+SEN,Senegal,2006,country,0,0,0,0
+SEN,Senegal,2007,country,0,0,0,0
+SEN,Senegal,2008,country,0,0,0,0
+SEN,Senegal,2009,country,0,0,0,0
+SEN,Senegal,2010,country,0,0,0,0
+SEN,Senegal,2011,country,0,0,0,0
+SEN,Senegal,2012,country,0,0,0,0
+SEN,Senegal,2013,country,0,0,0,0
+SEN,Senegal,2014,country,0,0,0,0
+SEN,Senegal,2015,country,0,0,0,0
+SEN,Senegal,2016,country,0,0,0,0
+SEN,Senegal,2017,country,0,0,0,0
+SEN,Senegal,2018,country,0,0,0,0
+SEN,Senegal,2019,country,0,0,0,0
+SEN,Senegal,2020,country,0,0,0,0
+SEN,Senegal,2021,country,0,0,0,0
+SEN,Senegal,2022,country,0,0,0,0
+SEN,Senegal,2023,country,0,0,0,0
+SEN,Senegal,2024,country,0,0,0,0
+SRB,Serbia,2000,country,0,0,0,0
+SRB,Serbia,2001,country,0,0,0,0
+SRB,Serbia,2002,country,0,0,0,0
+SRB,Serbia,2003,country,0,0,0,0
+SRB,Serbia,2004,country,0,0,0,0
+SRB,Serbia,2005,country,0,0,0,0
+SRB,Serbia,2006,country,0,0,0,0
+SRB,Serbia,2007,country,0,0,0,0
+SRB,Serbia,2008,country,0,0,0,0
+SRB,Serbia,2009,country,0,0,0,0
+SRB,Serbia,2010,country,0,0,0,0
+SRB,Serbia,2011,country,0,0,0,0
+SRB,Serbia,2012,country,0,0,0,0
+SRB,Serbia,2013,country,0,0,0,0
+SRB,Serbia,2014,country,0,0,0,0
+SRB,Serbia,2015,country,0,0,0,0
+SRB,Serbia,2016,country,0,0,0,0
+SRB,Serbia,2017,country,0,0,0,0
+SRB,Serbia,2018,country,0,0,0,0
+SRB,Serbia,2019,country,0,0,0,0
+SRB,Serbia,2020,country,0,0,0,0
+SRB,Serbia,2021,country,0,0,0,0
+SRB,Serbia,2022,country,0,0,0,0
+SRB,Serbia,2023,country,0,0,0,0
+SRB,Serbia,2024,country,0,0,0,0
+SYC,Seychelles,2000,country,0,0,0,0
+SYC,Seychelles,2001,country,0,0,0,0
+SYC,Seychelles,2002,country,0,0,0,0
+SYC,Seychelles,2003,country,0,0,0,0
+SYC,Seychelles,2004,country,0,0,0,0
+SYC,Seychelles,2005,country,0,0,0,0
+SYC,Seychelles,2006,country,0,0,0,0
+SYC,Seychelles,2007,country,0,0,0,0
+SYC,Seychelles,2008,country,0,0,0,0
+SYC,Seychelles,2009,country,0,0,0,0
+SYC,Seychelles,2010,country,0,0,0,0
+SYC,Seychelles,2011,country,0,0,0,0
+SYC,Seychelles,2012,country,0,0,0,0
+SYC,Seychelles,2013,country,0,0,0,0
+SYC,Seychelles,2014,country,0,0,0,0
+SYC,Seychelles,2015,country,0,0,0,0
+SYC,Seychelles,2016,country,0,0,0,0
+SYC,Seychelles,2017,country,0,0,0,0
+SYC,Seychelles,2018,country,0,0,0,0
+SYC,Seychelles,2019,country,0,0,0,0
+SYC,Seychelles,2020,country,0,0,0,0
+SYC,Seychelles,2021,country,0,0,0,0
+SYC,Seychelles,2022,country,0,0,0,0
+SYC,Seychelles,2023,country,0,0,0,0
+SYC,Seychelles,2024,country,0,0,0,0
+SLE,Sierra Leone,2000,country,0,0,0,0
+SLE,Sierra Leone,2001,country,0,0,0,0
+SLE,Sierra Leone,2002,country,0,0,0,0
+SLE,Sierra Leone,2003,country,0,0,0,0
+SLE,Sierra Leone,2004,country,0,0,0,0
+SLE,Sierra Leone,2005,country,0,0,0,0
+SLE,Sierra Leone,2006,country,0,0,0,0
+SLE,Sierra Leone,2007,country,0,0,0,0
+SLE,Sierra Leone,2008,country,0,0,0,0
+SLE,Sierra Leone,2009,country,0,0,0,0
+SLE,Sierra Leone,2010,country,0,0,0,0
+SLE,Sierra Leone,2011,country,0,0,0,0
+SLE,Sierra Leone,2012,country,0,0,0,0
+SLE,Sierra Leone,2013,country,0,0,0,0
+SLE,Sierra Leone,2014,country,0,0,0,0
+SLE,Sierra Leone,2015,country,0,0,0,0
+SLE,Sierra Leone,2016,country,0,0,0,0
+SLE,Sierra Leone,2017,country,0,0,0,0
+SLE,Sierra Leone,2018,country,0,0,0,0
+SLE,Sierra Leone,2019,country,0,0,0,0
+SLE,Sierra Leone,2020,country,0,0,0,0
+SLE,Sierra Leone,2021,country,0,0,0,0
+SLE,Sierra Leone,2022,country,0,0,0,0
+SLE,Sierra Leone,2023,country,0,0,0,0
+SLE,Sierra Leone,2024,country,0,0,0,0
+SVK,Slovakia,2000,country,16.49,53.574,2.64,3060.096
+SVK,Slovakia,2001,country,17.1,53.74,2.64,3179.108
+SVK,Slovakia,2002,country,17.95,55.78,2.64,3338.347
+SVK,Slovakia,2003,country,17.86,57.65,2.64,3323.796
+SVK,Slovakia,2004,country,17.03,55.909,2.64,3169.976
+SVK,Slovakia,2005,country,17.73,56.573,2.64,3299.951
+SVK,Slovakia,2006,country,18.01,57.632,2.64,3351.911
+SVK,Slovakia,2007,country,15.33,55.045,2.2,2852.294
+SVK,Slovakia,2008,country,16.7,58.188,2.2,3104.532
+SVK,Slovakia,2009,country,14.08,54.3,1.82,2613.988
+SVK,Slovakia,2010,country,14.57,53.059,1.82,2702.438
+SVK,Slovakia,2011,country,15.41,54.491,1.94,2854.558
+SVK,Slovakia,2012,country,15.49,54.735,1.94,2864.498
+SVK,Slovakia,2013,country,15.72,55.158,1.94,2903.909
+SVK,Slovakia,2014,country,15.5,57.132,1.94,2860.492
+SVK,Slovakia,2015,country,15.15,56.912,1.94,2793.244
+SVK,Slovakia,2016,country,14.77,55.112,1.94,2719.674
+SVK,Slovakia,2017,country,15.08,54.996,1.94,2772.45
+SVK,Slovakia,2018,country,14.84,55.664,1.94,2724.55
+SVK,Slovakia,2019,country,15.28,54.165,1.94,2801.538
+SVK,Slovakia,2020,country,15.44,54.156,1.97,2828.446
+SVK,Slovakia,2021,country,15.73,52.963,2,2887.697
+SVK,Slovakia,2022,country,15.92,59.985,2,2930.914
+SVK,Slovakia,2023,country,18.33,62.072,2,3377.718
+SVK,Slovakia,2024,country,18.23,61.753,2.47,3362.185
+SVN,Slovenia,2000,country,4.76,34.974,0.66,2393.253
+SVN,Slovenia,2001,country,5.26,36.326,0.66,2640.483
+SVN,Slovenia,2002,country,5.53,37.877,0.66,2772.583
+SVN,Slovenia,2003,country,5.21,37.672,0.66,2610.57
+SVN,Slovenia,2004,country,5.46,35.756,0.66,2734.085
+SVN,Slovenia,2005,country,5.88,38.915,0.66,2939.303
+SVN,Slovenia,2006,country,5.55,36.731,0.67,2765.503
+SVN,Slovenia,2007,country,5.7,37.899,0.67,2824.408
+SVN,Slovenia,2008,country,6.27,38.208,0.67,3101.94
+SVN,Slovenia,2009,country,5.74,35.021,0.67,2814.182
+SVN,Slovenia,2010,country,5.66,34.809,0.67,2762.885
+SVN,Slovenia,2011,country,6.22,39.07,0.69,3029.944
+SVN,Slovenia,2012,country,5.53,35.563,0.69,2688.173
+SVN,Slovenia,2013,country,5.3,33.544,0.69,2572.874
+SVN,Slovenia,2014,country,6.37,37.143,0.69,3089.264
+SVN,Slovenia,2015,country,5.65,38.176,0.69,2738.025
+SVN,Slovenia,2016,country,5.72,35.243,0.69,2769.919
+SVN,Slovenia,2017,country,6.29,39.19,0.69,3043.959
+SVN,Slovenia,2018,country,5.78,35.856,0.69,2787.028
+SVN,Slovenia,2019,country,5.82,36.627,0.69,2786.842
+SVN,Slovenia,2020,country,6.35,37.596,0.69,3020.33
+SVN,Slovenia,2021,country,5.71,36.626,0.69,2708.627
+SVN,Slovenia,2022,country,5.61,41.991,0.69,2656.154
+SVN,Slovenia,2023,country,5.6,36.013,0.69,2640.935
+SVN,Slovenia,2024,country,5.84,34.946,0.7,2745.135
+SLB,Solomon Islands,2000,country,0,0,0,0
+SLB,Solomon Islands,2001,country,0,0,0,0
+SLB,Solomon Islands,2002,country,0,0,0,0
+SLB,Solomon Islands,2003,country,0,0,0,0
+SLB,Solomon Islands,2004,country,0,0,0,0
+SLB,Solomon Islands,2005,country,0,0,0,0
+SLB,Solomon Islands,2006,country,0,0,0,0
+SLB,Solomon Islands,2007,country,0,0,0,0
+SLB,Solomon Islands,2008,country,0,0,0,0
+SLB,Solomon Islands,2009,country,0,0,0,0
+SLB,Solomon Islands,2010,country,0,0,0,0
+SLB,Solomon Islands,2011,country,0,0,0,0
+SLB,Solomon Islands,2012,country,0,0,0,0
+SLB,Solomon Islands,2013,country,0,0,0,0
+SLB,Solomon Islands,2014,country,0,0,0,0
+SLB,Solomon Islands,2015,country,0,0,0,0
+SLB,Solomon Islands,2016,country,0,0,0,0
+SLB,Solomon Islands,2017,country,0,0,0,0
+SLB,Solomon Islands,2018,country,0,0,0,0
+SLB,Solomon Islands,2019,country,0,0,0,0
+SLB,Solomon Islands,2020,country,0,0,0,0
+SLB,Solomon Islands,2021,country,0,0,0,0
+SLB,Solomon Islands,2022,country,0,0,0,0
+SLB,Solomon Islands,2023,country,0,0,0,0
+SLB,Solomon Islands,2024,country,0,0,0,0
+SOM,Somalia,2000,country,0,0,0,0
+SOM,Somalia,2001,country,0,0,0,0
+SOM,Somalia,2002,country,0,0,0,0
+SOM,Somalia,2003,country,0,0,0,0
+SOM,Somalia,2004,country,0,0,0,0
+SOM,Somalia,2005,country,0,0,0,0
+SOM,Somalia,2006,country,0,0,0,0
+SOM,Somalia,2007,country,0,0,0,0
+SOM,Somalia,2008,country,0,0,0,0
+SOM,Somalia,2009,country,0,0,0,0
+SOM,Somalia,2010,country,0,0,0,0
+SOM,Somalia,2011,country,0,0,0,0
+SOM,Somalia,2012,country,0,0,0,0
+SOM,Somalia,2013,country,0,0,0,0
+SOM,Somalia,2014,country,0,0,0,0
+SOM,Somalia,2015,country,0,0,0,0
+SOM,Somalia,2016,country,0,0,0,0
+SOM,Somalia,2017,country,0,0,0,0
+SOM,Somalia,2018,country,0,0,0,0
+SOM,Somalia,2019,country,0,0,0,0
+SOM,Somalia,2020,country,0,0,0,0
+SOM,Somalia,2021,country,0,0,0,0
+SOM,Somalia,2022,country,0,0,0,0
+SOM,Somalia,2023,country,0,0,0,0
+SOM,Somalia,2024,country,0,0,0,0
+ZAF,South Africa,2000,country,13.01,6.176,1.94,275.871
+ZAF,South Africa,2001,country,10.72,5.103,1.94,225.367
+ZAF,South Africa,2002,country,11.99,5.436,1.94,249.691
+ZAF,South Africa,2003,country,12.66,5.405,1.94,261.029
+ZAF,South Africa,2004,country,13.37,5.466,1.94,272.905
+ZAF,South Africa,2005,country,11.29,4.609,1.94,228.127
+ZAF,South Africa,2006,country,10.03,3.952,1.94,200.607
+ZAF,South Africa,2007,country,11.32,4.296,1.94,224.032
+ZAF,South Africa,2008,country,13,5.033,1.94,254.33
+ZAF,South Africa,2009,country,12.81,5.133,1.94,247.639
+ZAF,South Africa,2010,country,13.53,5.212,1.94,258.482
+ZAF,South Africa,2011,country,12.9,4.915,1.94,243.418
+ZAF,South Africa,2012,country,12.97,5.03,1.94,241.156
+ZAF,South Africa,2013,country,14.11,5.513,1.94,258.053
+ZAF,South Africa,2014,country,13.79,5.413,1.94,248.045
+ZAF,South Africa,2015,country,12.24,4.895,1.94,215.783
+ZAF,South Africa,2016,country,15.03,5.945,1.94,262.489
+ZAF,South Africa,2017,country,14.19,5.562,1.94,246.204
+ZAF,South Africa,2018,country,11.58,4.518,1.94,197.567
+ZAF,South Africa,2019,country,13.25,5.236,1.94,222.361
+ZAF,South Africa,2020,country,9.9,4.112,1.94,163.468
+ZAF,South Africa,2021,country,12.35,5.031,1.93,200.805
+ZAF,South Africa,2022,country,10.1,4.224,1.94,161.915
+ZAF,South Africa,2023,country,8.1,3.478,1.93,128.139
+ZAF,South Africa,2024,country,7.8,3.15,1.93,121.861
+KOR,South Korea,2000,country,108.964,37.516,13.72,2317.983
+KOR,South Korea,2001,country,112.133,36.185,13.72,2367.165
+KOR,South Korea,2002,country,119.103,35.872,15.72,2499.814
+KOR,South Korea,2003,country,129.672,37.288,15.72,2707.573
+KOR,South Korea,2004,country,130.715,35.517,16.72,2718.556
+KOR,South Korea,2005,country,146.779,37.686,17.18,3046.183
+KOR,South Korea,2006,country,148.749,36.911,17.72,3070.897
+KOR,South Korea,2007,country,142.937,33.6,17.72,2936.038
+KOR,South Korea,2008,country,150.958,34.106,17.72,3077.34
+KOR,South Korea,2009,country,147.771,32.66,17.72,2996.907
+KOR,South Korea,2010,country,148.596,30.018,17.72,2998.661
+KOR,South Korea,2011,country,154.723,29.86,18.72,3098.386
+KOR,South Korea,2012,country,150.327,28.299,20.72,2994.571
+KOR,South Korea,2013,country,138.784,25.836,20.72,2752.073
+KOR,South Korea,2014,country,156.407,28.944,20.72,3082.114
+KOR,South Korea,2015,country,164.762,30.077,21.72,3229.681
+KOR,South Korea,2016,country,161.995,28.877,23.12,3162.865
+KOR,South Korea,2017,country,148.427,25.75,22.53,2889.826
+KOR,South Korea,2018,country,133.505,22.517,21.85,2588.056
+KOR,South Korea,2019,country,145.91,24.865,23.25,2818.71
+KOR,South Korea,2020,country,160.184,27.756,23.25,3090.193
+KOR,South Korea,2021,country,158.015,25.999,23.25,3052.278
+KOR,South Korea,2022,country,176.054,28.278,24.65,3407.108
+KOR,South Korea,2023,country,180.494,29.067,24.65,3490.328
+KOR,South Korea,2024,country,188.754,30.067,26.05,3647.345
+SSD,South Sudan,2012,country,0,0,0,0
+SSD,South Sudan,2013,country,0,0,0,0
+SSD,South Sudan,2014,country,0,0,0,0
+SSD,South Sudan,2015,country,0,0,0,0
+SSD,South Sudan,2016,country,0,0,0,0
+SSD,South Sudan,2017,country,0,0,0,0
+SSD,South Sudan,2018,country,0,0,0,0
+SSD,South Sudan,2019,country,0,0,0,0
+SSD,South Sudan,2020,country,0,0,0,0
+SSD,South Sudan,2021,country,0,0,0,0
+SSD,South Sudan,2022,country,0,0,0,0
+SSD,South Sudan,2023,country,0,0,0,0
+SSD,South Sudan,2024,country,0,0,0,0
+ESP,Spain,2000,country,62.21,28.16,7.5,1533.48
+ESP,Spain,2001,country,63.71,27.335,7.52,1559.593
+ESP,Spain,2002,country,63.02,26.268,7.58,1521.063
+ESP,Spain,2003,country,61.88,24.05,7.58,1466.78
+ESP,Spain,2004,country,63.61,22.996,7.58,1481.994
+ESP,Spain,2005,country,57.54,19.878,7.58,1318.118
+ESP,Spain,2006,country,60.13,20.342,7.36,1354.361
+ESP,Spain,2007,country,55.1,18.253,7.36,1218.304
+ESP,Spain,2008,country,58.97,19.035,7.36,1283.237
+ESP,Spain,2009,country,52.76,18.148,7.36,1137.978
+ESP,Spain,2010,country,61.99,20.816,7.45,1330.917
+ESP,Spain,2011,country,57.72,19.798,7.45,1234.845
+ESP,Spain,2012,country,61.47,20.912,7.45,1314.218
+ESP,Spain,2013,country,56.73,20.156,6.98,1217.272
+ESP,Spain,2014,country,57.31,20.883,7.4,1233.515
+ESP,Spain,2015,country,57.2,20.637,7.4,1232.166
+ESP,Spain,2016,country,58.63,21.659,7.4,1261.996
+ESP,Spain,2017,country,58.04,21.308,7.12,1246.263
+ESP,Spain,2018,country,55.77,20.549,7.12,1192.125
+ESP,Spain,2019,country,58.35,21.57,7.12,1238.367
+ESP,Spain,2020,country,58.3,22.469,7.12,1231.012
+ESP,Spain,2021,country,56.56,20.89,7.12,1192.147
+ESP,Spain,2022,country,58.59,20.404,7.12,1226.089
+ESP,Spain,2023,country,56.87,20.375,7.12,1176.154
+ESP,Spain,2024,country,54.53,19.411,7.12,1116.301
+SDN,Sudan,2000,country,0,0,0,0
+SDN,Sudan,2001,country,0,0,0,0
+SDN,Sudan,2002,country,0,0,0,0
+SDN,Sudan,2003,country,0,0,0,0
+SDN,Sudan,2004,country,0,0,0,0
+SDN,Sudan,2005,country,0,0,0,0
+SDN,Sudan,2006,country,0,0,0,0
+SDN,Sudan,2007,country,0,0,0,0
+SDN,Sudan,2008,country,0,0,0,0
+SDN,Sudan,2009,country,0,0,0,0
+SDN,Sudan,2010,country,0,0,0,0
+SDN,Sudan,2011,country,0,0,0,0
+SDN,Sudan,2012,country,0,0,0,0
+SDN,Sudan,2013,country,0,0,0,0
+SDN,Sudan,2014,country,0,0,0,0
+SDN,Sudan,2015,country,0,0,0,0
+SDN,Sudan,2016,country,0,0,0,0
+SDN,Sudan,2017,country,0,0,0,0
+SDN,Sudan,2018,country,0,0,0,0
+SDN,Sudan,2019,country,0,0,0,0
+SDN,Sudan,2020,country,0,0,0,0
+SDN,Sudan,2021,country,0,0,0,0
+SDN,Sudan,2022,country,0,0,0,0
+SDN,Sudan,2023,country,0,0,0,0
+SDN,Sudan,2024,country,0,0,0,0
+SUR,Suriname,2000,country,0,0,0,0
+SUR,Suriname,2001,country,0,0,0,0
+SUR,Suriname,2002,country,0,0,0,0
+SUR,Suriname,2003,country,0,0,0,0
+SUR,Suriname,2004,country,0,0,0,0
+SUR,Suriname,2005,country,0,0,0,0
+SUR,Suriname,2006,country,0,0,0,0
+SUR,Suriname,2007,country,0,0,0,0
+SUR,Suriname,2008,country,0,0,0,0
+SUR,Suriname,2009,country,0,0,0,0
+SUR,Suriname,2010,country,0,0,0,0
+SUR,Suriname,2011,country,0,0,0,0
+SUR,Suriname,2012,country,0,0,0,0
+SUR,Suriname,2013,country,0,0,0,0
+SUR,Suriname,2014,country,0,0,0,0
+SUR,Suriname,2015,country,0,0,0,0
+SUR,Suriname,2016,country,0,0,0,0
+SUR,Suriname,2017,country,0,0,0,0
+SUR,Suriname,2018,country,0,0,0,0
+SUR,Suriname,2019,country,0,0,0,0
+SUR,Suriname,2020,country,0,0,0,0
+SUR,Suriname,2021,country,0,0,0,0
+SUR,Suriname,2022,country,0,0,0,0
+SUR,Suriname,2023,country,0,0,0,0
+SUR,Suriname,2024,country,0,0,0,0
+SWE,Sweden,2000,country,57.32,39.468,9.46,6460.696
+SWE,Sweden,2001,country,72.11,44.623,9.44,8105.927
+SWE,Sweden,2002,country,68.11,46.428,9.45,7631.408
+SWE,Sweden,2003,country,67.42,49.797,9.44,7526.041
+SWE,Sweden,2004,country,77.49,51.128,9.47,8616.193
+SWE,Sweden,2005,country,72.38,45.706,9.47,8015.884
+SWE,Sweden,2006,country,66.98,46.748,9.45,7376.242
+SWE,Sweden,2007,country,66.97,45.001,9.07,7320.652
+SWE,Sweden,2008,country,63.89,42.622,8.94,6929.774
+SWE,Sweden,2009,country,52.17,38.192,8.84,5610.573
+SWE,Sweden,2010,country,57.83,38.956,8.98,6166.477
+SWE,Sweden,2011,country,60.47,40.238,9.32,6399.475
+SWE,Sweden,2012,country,64.04,38.476,9.44,6727.333
+SWE,Sweden,2013,country,66.46,43.429,9.41,6922.643
+SWE,Sweden,2014,country,64.88,42.251,9.51,6691.343
+SWE,Sweden,2015,country,56.35,34.784,9.69,5750.478
+SWE,Sweden,2016,country,63.1,40.477,9.77,6358.91
+SWE,Sweden,2017,country,65.7,40.005,9,6532.31
+SWE,Sweden,2018,country,68.55,41.963,8.66,6736.959
+SWE,Sweden,2019,country,66.13,39.265,8.62,6433.576
+SWE,Sweden,2020,country,49.2,30.04,7.78,4752.043
+SWE,Sweden,2021,country,52.97,30.836,6.9,5085.538
+SWE,Sweden,2022,country,51.94,30.014,6.9,4952.827
+SWE,Sweden,2023,country,48.47,29.19,7,4600.142
+SWE,Sweden,2024,country,50.67,29.438,7,4793.888
+CHE,Switzerland,2000,country,26.45,40.003,3.2,3681.665
+CHE,Switzerland,2001,country,26.81,37.734,3.2,3708.235
+CHE,Switzerland,2002,country,27.23,41.63,3.22,3737.944
+CHE,Switzerland,2003,country,27.49,42.072,3.22,3745.741
+CHE,Switzerland,2004,country,26.96,42.211,3.22,3648.358
+CHE,Switzerland,2005,country,23.34,40.381,3.22,3138.314
+CHE,Switzerland,2006,country,27.82,44.777,3.22,3717.296
+CHE,Switzerland,2007,country,27.92,42.029,3.22,3697.466
+CHE,Switzerland,2008,country,27.7,41.319,3.22,3622.016
+CHE,Switzerland,2009,country,27.69,41.533,3.24,3575.75
+CHE,Switzerland,2010,country,26.34,39.879,3.25,3366.173
+CHE,Switzerland,2011,country,26.71,42.478,3.28,3375.715
+CHE,Switzerland,2012,country,25.44,37.34,3.28,3181.248
+CHE,Switzerland,2013,country,25.99,37.837,3.28,3212.868
+CHE,Switzerland,2014,country,27.56,39.326,3.31,3365.635
+CHE,Switzerland,2015,country,23.09,34.948,3.33,2787.841
+CHE,Switzerland,2016,country,21.15,34.615,3.33,2525.874
+CHE,Switzerland,2017,country,20.38,33.882,3.33,2411.309
+CHE,Switzerland,2018,country,25.51,38.482,3.33,2996.126
+CHE,Switzerland,2019,country,26.42,37.438,3.33,3080.949
+CHE,Switzerland,2020,country,24.02,35.066,3.33,2780.683
+CHE,Switzerland,2021,country,19.36,30.686,2.96,2224.125
+CHE,Switzerland,2022,country,24.15,39.128,2.96,2751.482
+CHE,Switzerland,2023,country,24.38,34.794,2.97,2742.771
+CHE,Switzerland,2024,country,24.03,30.659,2.97,2668.345
+SYR,Syria,2000,country,0,0,0,0
+SYR,Syria,2001,country,0,0,0,0
+SYR,Syria,2002,country,0,0,0,0
+SYR,Syria,2003,country,0,0,0,0
+SYR,Syria,2004,country,0,0,0,0
+SYR,Syria,2005,country,0,0,0,0
+SYR,Syria,2006,country,0,0,0,0
+SYR,Syria,2007,country,0,0,0,0
+SYR,Syria,2008,country,0,0,0,0
+SYR,Syria,2009,country,0,0,0,0
+SYR,Syria,2010,country,0,0,0,0
+SYR,Syria,2011,country,0,0,0,0
+SYR,Syria,2012,country,0,0,0,0
+SYR,Syria,2013,country,0,0,0,0
+SYR,Syria,2014,country,0,0,0,0
+SYR,Syria,2015,country,0,0,0,0
+SYR,Syria,2016,country,0,0,0,0
+SYR,Syria,2017,country,0,0,0,0
+SYR,Syria,2018,country,0,0,0,0
+SYR,Syria,2019,country,0,0,0,0
+SYR,Syria,2020,country,0,0,0,0
+SYR,Syria,2021,country,0,0,0,0
+SYR,Syria,2022,country,0,0,0,0
+SYR,Syria,2023,country,0,0,0,0
+SYR,Syria,2024,country,0,0,0,0
+TWN,Taiwan,2000,country,38.503,20.83,5.14,
+TWN,Taiwan,2001,country,35.486,18.822,5.14,
+TWN,Taiwan,2002,country,39.553,19.893,5.14,
+TWN,Taiwan,2003,country,38.892,18.602,5.14,
+TWN,Taiwan,2004,country,39.49,18.082,5.14,
+TWN,Taiwan,2005,country,39.972,17.569,5.14,
+TWN,Taiwan,2006,country,39.87,16.928,5.14,
+TWN,Taiwan,2007,country,40.539,16.675,5.14,
+TWN,Taiwan,2008,country,40.827,17.132,5.14,
+TWN,Taiwan,2009,country,41.571,18.071,5.14,
+TWN,Taiwan,2010,country,41.629,16.85,5.14,
+TWN,Taiwan,2011,country,42.116,16.702,5.14,
+TWN,Taiwan,2012,country,40.422,16.145,5.14,
+TWN,Taiwan,2013,country,41.639,16.501,5.14,
+TWN,Taiwan,2014,country,42.389,16.306,5.14,
+TWN,Taiwan,2015,country,36.471,14.128,5.14,
+TWN,Taiwan,2016,country,31.661,11.988,5.14,
+TWN,Taiwan,2017,country,22.446,8.305,5.14,
+TWN,Taiwan,2018,country,27.678,10.047,4.51,
+TWN,Taiwan,2019,country,32.323,11.791,3.87,
+TWN,Taiwan,2020,country,31.44,11.222,3.87,
+TWN,Taiwan,2021,country,27.788,9.536,2.89,
+TWN,Taiwan,2022,country,23.755,8.237,2.89,
+TWN,Taiwan,2023,country,17.802,6.294,1.9,
+TWN,Taiwan,2024,country,12.18,4.213,0.95,
+TJK,Tajikistan,2000,country,0,0,0,0
+TJK,Tajikistan,2001,country,0,0,0,0
+TJK,Tajikistan,2002,country,0,0,0,0
+TJK,Tajikistan,2003,country,0,0,0,0
+TJK,Tajikistan,2004,country,0,0,0,0
+TJK,Tajikistan,2005,country,0,0,0,0
+TJK,Tajikistan,2006,country,0,0,0,0
+TJK,Tajikistan,2007,country,0,0,0,0
+TJK,Tajikistan,2008,country,0,0,0,0
+TJK,Tajikistan,2009,country,0,0,0,0
+TJK,Tajikistan,2010,country,0,0,0,0
+TJK,Tajikistan,2011,country,0,0,0,0
+TJK,Tajikistan,2012,country,0,0,0,0
+TJK,Tajikistan,2013,country,0,0,0,0
+TJK,Tajikistan,2014,country,0,0,0,0
+TJK,Tajikistan,2015,country,0,0,0,0
+TJK,Tajikistan,2016,country,0,0,0,0
+TJK,Tajikistan,2017,country,0,0,0,0
+TJK,Tajikistan,2018,country,0,0,0,0
+TJK,Tajikistan,2019,country,0,0,0,0
+TJK,Tajikistan,2020,country,0,0,0,0
+TJK,Tajikistan,2021,country,0,0,0,0
+TJK,Tajikistan,2022,country,0,0,0,0
+TJK,Tajikistan,2023,country,0,0,0,0
+TJK,Tajikistan,2024,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2000,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2001,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2002,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2003,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2004,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2005,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2006,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2007,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2008,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2009,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2010,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2011,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2012,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2013,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2014,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2015,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2016,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2017,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2018,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2019,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2020,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2021,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2022,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2023,country,0,0,0,0
+TZA,Tanzania (the United Republic of),2024,country,0,0,0,0
+PHL,The Philippines,2000,country,0,0,0,0
+PHL,The Philippines,2001,country,0,0,0,0
+PHL,The Philippines,2002,country,0,0,0,0
+PHL,The Philippines,2003,country,0,0,0,0
+PHL,The Philippines,2004,country,0,0,0,0
+PHL,The Philippines,2005,country,0,0,0,0
+PHL,The Philippines,2006,country,0,0,0,0
+PHL,The Philippines,2007,country,0,0,0,0
+PHL,The Philippines,2008,country,0,0,0,0
+PHL,The Philippines,2009,country,0,0,0,0
+PHL,The Philippines,2010,country,0,0,0,0
+PHL,The Philippines,2011,country,0,0,0,0
+PHL,The Philippines,2012,country,0,0,0,0
+PHL,The Philippines,2013,country,0,0,0,0
+PHL,The Philippines,2014,country,0,0,0,0
+PHL,The Philippines,2015,country,0,0,0,0
+PHL,The Philippines,2016,country,0,0,0,0
+PHL,The Philippines,2017,country,0,0,0,0
+PHL,The Philippines,2018,country,0,0,0,0
+PHL,The Philippines,2019,country,0,0,0,0
+PHL,The Philippines,2020,country,0,0,0,0
+PHL,The Philippines,2021,country,0,0,0,0
+PHL,The Philippines,2022,country,0,0,0,0
+PHL,The Philippines,2023,country,0,0,0,0
+PHL,The Philippines,2024,country,0,0,0,0
+TGO,Togo,2000,country,0,0,0,0
+TGO,Togo,2001,country,0,0,0,0
+TGO,Togo,2002,country,0,0,0,0
+TGO,Togo,2003,country,0,0,0,0
+TGO,Togo,2004,country,0,0,0,0
+TGO,Togo,2005,country,0,0,0,0
+TGO,Togo,2006,country,0,0,0,0
+TGO,Togo,2007,country,0,0,0,0
+TGO,Togo,2008,country,0,0,0,0
+TGO,Togo,2009,country,0,0,0,0
+TGO,Togo,2010,country,0,0,0,0
+TGO,Togo,2011,country,0,0,0,0
+TGO,Togo,2012,country,0,0,0,0
+TGO,Togo,2013,country,0,0,0,0
+TGO,Togo,2014,country,0,0,0,0
+TGO,Togo,2015,country,0,0,0,0
+TGO,Togo,2016,country,0,0,0,0
+TGO,Togo,2017,country,0,0,0,0
+TGO,Togo,2018,country,0,0,0,0
+TGO,Togo,2019,country,0,0,0,0
+TGO,Togo,2020,country,0,0,0,0
+TGO,Togo,2021,country,0,0,0,0
+TGO,Togo,2022,country,0,0,0,0
+TGO,Togo,2023,country,0,0,0,0
+TGO,Togo,2024,country,0,0,0,0
+TON,Tonga,2000,country,0,0,0,0
+TON,Tonga,2001,country,0,0,0,0
+TON,Tonga,2002,country,0,0,0,0
+TON,Tonga,2003,country,0,0,0,0
+TON,Tonga,2004,country,0,0,0,0
+TON,Tonga,2005,country,0,0,0,0
+TON,Tonga,2006,country,0,0,0,0
+TON,Tonga,2007,country,0,0,0,0
+TON,Tonga,2008,country,0,0,0,0
+TON,Tonga,2009,country,0,0,0,0
+TON,Tonga,2010,country,0,0,0,0
+TON,Tonga,2011,country,0,0,0,0
+TON,Tonga,2012,country,0,0,0,0
+TON,Tonga,2013,country,0,0,0,0
+TON,Tonga,2014,country,0,0,0,0
+TON,Tonga,2015,country,0,0,0,0
+TON,Tonga,2016,country,0,0,0,0
+TON,Tonga,2017,country,0,0,0,0
+TON,Tonga,2018,country,0,0,0,0
+TON,Tonga,2019,country,0,0,0,0
+TON,Tonga,2020,country,0,0,0,0
+TON,Tonga,2021,country,0,0,0,0
+TON,Tonga,2022,country,0,0,0,0
+TON,Tonga,2023,country,0,0,0,0
+TON,Tonga,2024,country,0,0,0,0
+TTO,Trinidad and Tobago,2000,country,0,0,,0
+TTO,Trinidad and Tobago,2001,country,0,0,,0
+TTO,Trinidad and Tobago,2002,country,0,0,,0
+TTO,Trinidad and Tobago,2003,country,0,0,,0
+TTO,Trinidad and Tobago,2004,country,0,0,,0
+TTO,Trinidad and Tobago,2005,country,0,0,,0
+TTO,Trinidad and Tobago,2006,country,0,0,,0
+TTO,Trinidad and Tobago,2007,country,0,0,,0
+TTO,Trinidad and Tobago,2008,country,0,0,,0
+TTO,Trinidad and Tobago,2009,country,0,0,,0
+TTO,Trinidad and Tobago,2010,country,0,0,,0
+TTO,Trinidad and Tobago,2011,country,0,0,,0
+TTO,Trinidad and Tobago,2012,country,0,0,,0
+TTO,Trinidad and Tobago,2013,country,0,0,,0
+TTO,Trinidad and Tobago,2014,country,0,0,,0
+TTO,Trinidad and Tobago,2015,country,0,0,,0
+TTO,Trinidad and Tobago,2016,country,0,0,,0
+TTO,Trinidad and Tobago,2017,country,0,0,,0
+TTO,Trinidad and Tobago,2018,country,0,0,,0
+TTO,Trinidad and Tobago,2019,country,0,0,,0
+TTO,Trinidad and Tobago,2020,country,0,0,,0
+TTO,Trinidad and Tobago,2021,country,0,0,,0
+TTO,Trinidad and Tobago,2022,country,0,0,,0
+TTO,Trinidad and Tobago,2023,country,0,0,,0
+TTO,Trinidad and Tobago,2024,country,0,0,,0
+TUN,Tunisia,2000,country,0,0,0,0
+TUN,Tunisia,2001,country,0,0,0,0
+TUN,Tunisia,2002,country,0,0,0,0
+TUN,Tunisia,2003,country,0,0,0,0
+TUN,Tunisia,2004,country,0,0,0,0
+TUN,Tunisia,2005,country,0,0,0,0
+TUN,Tunisia,2006,country,0,0,0,0
+TUN,Tunisia,2007,country,0,0,0,0
+TUN,Tunisia,2008,country,0,0,0,0
+TUN,Tunisia,2009,country,0,0,0,0
+TUN,Tunisia,2010,country,0,0,0,0
+TUN,Tunisia,2011,country,0,0,0,0
+TUN,Tunisia,2012,country,0,0,0,0
+TUN,Tunisia,2013,country,0,0,0,0
+TUN,Tunisia,2014,country,0,0,0,0
+TUN,Tunisia,2015,country,0,0,0,0
+TUN,Tunisia,2016,country,0,0,0,0
+TUN,Tunisia,2017,country,0,0,0,0
+TUN,Tunisia,2018,country,0,0,0,0
+TUN,Tunisia,2019,country,0,0,0,0
+TUN,Tunisia,2020,country,0,0,0,0
+TUN,Tunisia,2021,country,0,0,0,0
+TUN,Tunisia,2022,country,0,0,0,0
+TUN,Tunisia,2023,country,0,0,0,0
+TUN,Tunisia,2024,country,0,0,0,0
+TUR,Türkiye,2000,country,0,0,0,0
+TUR,Türkiye,2001,country,0,0,0,0
+TUR,Türkiye,2002,country,0,0,0,0
+TUR,Türkiye,2003,country,0,0,0,0
+TUR,Türkiye,2004,country,0,0,0,0
+TUR,Türkiye,2005,country,0,0,0,0
+TUR,Türkiye,2006,country,0,0,0,0
+TUR,Türkiye,2007,country,0,0,0,0
+TUR,Türkiye,2008,country,0,0,0,0
+TUR,Türkiye,2009,country,0,0,0,0
+TUR,Türkiye,2010,country,0,0,0,0
+TUR,Türkiye,2011,country,0,0,0,0
+TUR,Türkiye,2012,country,0,0,0,0
+TUR,Türkiye,2013,country,0,0,0,0
+TUR,Türkiye,2014,country,0,0,0,0
+TUR,Türkiye,2015,country,0,0,0,0
+TUR,Türkiye,2016,country,0,0,0,0
+TUR,Türkiye,2017,country,0,0,0,0
+TUR,Türkiye,2018,country,0,0,0,0
+TUR,Türkiye,2019,country,0,0,0,0
+TUR,Türkiye,2020,country,0,0,0,0
+TUR,Türkiye,2021,country,0,0,0,0
+TUR,Türkiye,2022,country,0,0,0,0
+TUR,Türkiye,2023,country,0,0,0,0
+TUR,Türkiye,2024,country,0,0,,0
+TKM,Turkmenistan,2000,country,0,0,0,0
+TKM,Turkmenistan,2001,country,0,0,0,0
+TKM,Turkmenistan,2002,country,0,0,0,0
+TKM,Turkmenistan,2003,country,0,0,0,0
+TKM,Turkmenistan,2004,country,0,0,0,0
+TKM,Turkmenistan,2005,country,0,0,0,0
+TKM,Turkmenistan,2006,country,0,0,0,0
+TKM,Turkmenistan,2007,country,0,0,0,0
+TKM,Turkmenistan,2008,country,0,0,0,0
+TKM,Turkmenistan,2009,country,0,0,0,0
+TKM,Turkmenistan,2010,country,0,0,0,0
+TKM,Turkmenistan,2011,country,0,0,0,0
+TKM,Turkmenistan,2012,country,0,0,0,0
+TKM,Turkmenistan,2013,country,0,0,0,0
+TKM,Turkmenistan,2014,country,0,0,0,0
+TKM,Turkmenistan,2015,country,0,0,0,0
+TKM,Turkmenistan,2016,country,0,0,0,0
+TKM,Turkmenistan,2017,country,0,0,0,0
+TKM,Turkmenistan,2018,country,0,0,0,0
+TKM,Turkmenistan,2019,country,0,0,0,0
+TKM,Turkmenistan,2020,country,0,0,0,0
+TKM,Turkmenistan,2021,country,0,0,0,0
+TKM,Turkmenistan,2022,country,0,0,0,0
+TKM,Turkmenistan,2023,country,0,0,0,0
+TKM,Turkmenistan,2024,country,0,0,0,0
+TCA,Turks and Caicos Islands,2000,country,0,0,0,0
+TCA,Turks and Caicos Islands,2001,country,0,0,0,0
+TCA,Turks and Caicos Islands,2002,country,0,0,0,0
+TCA,Turks and Caicos Islands,2003,country,0,0,0,0
+TCA,Turks and Caicos Islands,2004,country,0,0,0,0
+TCA,Turks and Caicos Islands,2005,country,0,0,0,0
+TCA,Turks and Caicos Islands,2006,country,0,0,0,0
+TCA,Turks and Caicos Islands,2007,country,0,0,0,0
+TCA,Turks and Caicos Islands,2008,country,0,0,0,0
+TCA,Turks and Caicos Islands,2009,country,0,0,0,0
+TCA,Turks and Caicos Islands,2010,country,0,0,0,0
+TCA,Turks and Caicos Islands,2011,country,0,0,0,0
+TCA,Turks and Caicos Islands,2012,country,0,0,0,0
+TCA,Turks and Caicos Islands,2013,country,0,0,0,0
+TCA,Turks and Caicos Islands,2014,country,0,0,0,0
+TCA,Turks and Caicos Islands,2015,country,0,0,0,0
+TCA,Turks and Caicos Islands,2016,country,0,0,0,0
+TCA,Turks and Caicos Islands,2017,country,0,0,0,0
+TCA,Turks and Caicos Islands,2018,country,0,0,0,0
+TCA,Turks and Caicos Islands,2019,country,0,0,0,0
+TCA,Turks and Caicos Islands,2020,country,0,0,0,0
+TCA,Turks and Caicos Islands,2021,country,0,0,0,0
+TCA,Turks and Caicos Islands,2022,country,0,0,0,0
+TCA,Turks and Caicos Islands,2023,country,0,0,0,0
+TCA,Turks and Caicos Islands,2024,country,0,0,0,0
+UGA,Uganda,2000,country,0,0,0,0
+UGA,Uganda,2001,country,0,0,0,0
+UGA,Uganda,2002,country,0,0,0,0
+UGA,Uganda,2003,country,0,0,0,0
+UGA,Uganda,2004,country,0,0,0,0
+UGA,Uganda,2005,country,0,0,0,0
+UGA,Uganda,2006,country,0,0,0,0
+UGA,Uganda,2007,country,0,0,0,0
+UGA,Uganda,2008,country,0,0,0,0
+UGA,Uganda,2009,country,0,0,0,0
+UGA,Uganda,2010,country,0,0,0,0
+UGA,Uganda,2011,country,0,0,0,0
+UGA,Uganda,2012,country,0,0,0,0
+UGA,Uganda,2013,country,0,0,0,0
+UGA,Uganda,2014,country,0,0,0,0
+UGA,Uganda,2015,country,0,0,0,0
+UGA,Uganda,2016,country,0,0,0,0
+UGA,Uganda,2017,country,0,0,0,0
+UGA,Uganda,2018,country,0,0,0,0
+UGA,Uganda,2019,country,0,0,0,0
+UGA,Uganda,2020,country,0,0,0,0
+UGA,Uganda,2021,country,0,0,0,0
+UGA,Uganda,2022,country,0,0,0,0
+UGA,Uganda,2023,country,0,0,0,0
+UGA,Uganda,2024,country,0,0,0,0
+UKR,Ukraine,2000,country,77.34,45.007,11.39,1560.638
+UKR,Ukraine,2001,country,76.17,43.953,11.39,1551.107
+UKR,Ukraine,2002,country,77.99,44.814,11.39,1602.185
+UKR,Ukraine,2003,country,81.41,45.083,11.39,1684.979
+UKR,Ukraine,2004,country,87.02,47.698,13.84,1813.691
+UKR,Ukraine,2005,country,88.76,47.621,13.84,1865.272
+UKR,Ukraine,2006,country,90.22,46.599,13.84,1908.259
+UKR,Ukraine,2007,country,92.54,47.154,13.84,1966.309
+UKR,Ukraine,2008,country,89.84,46.651,13.84,1918.872
+UKR,Ukraine,2009,country,82.92,47.762,13.84,1778.493
+UKR,Ukraine,2010,country,89.15,47.214,13.84,1919.02
+UKR,Ukraine,2011,country,90.25,46.294,13.84,1948.914
+UKR,Ukraine,2012,country,90.14,45.324,13.84,1950.658
+UKR,Ukraine,2013,country,83.21,42.81,13.84,1803.942
+UKR,Ukraine,2014,country,88.39,48.348,13.84,1922.676
+UKR,Ukraine,2015,country,87.63,53.537,13.84,1913.95
+UKR,Ukraine,2016,country,80.95,49.186,13.84,1774.564
+UKR,Ukraine,2017,country,85.58,54.845,13.84,1883.527
+UKR,Ukraine,2018,country,84.4,52.796,13.84,1866.889
+UKR,Ukraine,2019,country,83,53.847,13.84,1846.19
+UKR,Ukraine,2020,country,76.2,51.56,13.84,1705.461
+UKR,Ukraine,2021,country,86.21,55.107,13.84,1946.109
+UKR,Ukraine,2022,country,62.18,55.762,13.84,1514.784
+ARE,United Arab Emirates,2000,country,0,0,0,0
+ARE,United Arab Emirates,2014,country,0,0,0,0
+ARE,United Arab Emirates,2015,country,0,0,0,0
+ARE,United Arab Emirates,2016,country,0,0,0,0
+ARE,United Arab Emirates,2017,country,0,0,0,0
+ARE,United Arab Emirates,2018,country,0,0,0,0
+ARE,United Arab Emirates,2019,country,0,0,0,0
+ARE,United Arab Emirates,2020,country,1.627,1.185,1.39,173.066
+ARE,United Arab Emirates,2021,country,10.067,6.754,1.39,1051.367
+ARE,United Arab Emirates,2022,country,20.596,13.25,2.78,2044.273
+ARE,United Arab Emirates,2023,country,33.063,19.735,4.17,3153.738
+ARE,United Arab Emirates,2024,country,39,21.756,5.56,3549.843
+GBR,United Kingdom,2000,country,85.06,22.559,12.49,1444.326
+GBR,United Kingdom,2001,country,90.09,23.414,12.49,1523.858
+GBR,United Kingdom,2002,country,87.85,22.686,12.24,1479.692
+GBR,United Kingdom,2003,country,88.69,22.272,11.85,1486.9
+GBR,United Kingdom,2004,country,80,20.309,11.85,1333.602
+GBR,United Kingdom,2005,country,81.62,20.49,11.85,1351.298
+GBR,United Kingdom,2006,country,75.45,18.992,10.97,1239.999
+GBR,United Kingdom,2007,country,63.03,15.884,10.98,1027.845
+GBR,United Kingdom,2008,country,52.49,13.495,10.98,849.257
+GBR,United Kingdom,2009,country,69.1,18.341,10.86,1109.572
+GBR,United Kingdom,2010,country,62.14,16.264,10.86,990.021
+GBR,United Kingdom,2011,country,68.98,18.746,10.66,1090.441
+GBR,United Kingdom,2012,country,70.41,19.35,9.95,1105.147
+GBR,United Kingdom,2013,country,70.61,19.708,9.91,1100.907
+GBR,United Kingdom,2014,country,63.75,18.856,9.94,986.552
+GBR,United Kingdom,2015,country,70.34,20.757,9.49,1080.707
+GBR,United Kingdom,2016,country,71.73,21.148,9.26,1093.345
+GBR,United Kingdom,2017,country,70.34,20.797,9.26,1066.339
+GBR,United Kingdom,2018,country,65.06,19.493,9.26,981.49
+GBR,United Kingdom,2019,country,56.18,17.17,9.26,843.189
+GBR,United Kingdom,2020,country,50.24,16.191,7.83,752.772
+GBR,United Kingdom,2021,country,46.1,14.972,7.83,688.286
+GBR,United Kingdom,2022,country,47.4,14.603,5.88,700.81
+GBR,United Kingdom,2023,country,40.6,13.85,5.88,592.476
+GBR,United Kingdom,2024,country,40.59,14.268,5.88,585.875
+USA,United States,2000,country,753.89,19.828,97.86,2671.83
+USA,United States,2001,country,768.83,20.626,98.16,2697.943
+USA,United States,2002,country,780.06,20.292,98.66,2712.071
+USA,United States,2003,country,763.73,19.74,99.21,2632.572
+USA,United States,2004,country,788.53,19.953,99.63,2693.018
+USA,United States,2005,country,781.99,19.38,99.99,2646.18
+USA,United States,2006,country,787.22,19.452,100.33,2638.314
+USA,United States,2007,country,806.42,19.467,100.27,2677.08
+USA,United States,2008,country,806.21,19.628,100.75,2651.187
+USA,United States,2009,country,798.85,20.276,101,2604.055
+USA,United States,2010,country,806.97,19.616,101.17,2608.361
+USA,United States,2011,country,790.2,19.326,101.42,2533.996
+USA,United States,2012,country,769.33,19.04,101.89,2447.452
+USA,United States,2013,country,789.02,19.455,99.24,2491.173
+USA,United States,2014,country,797.17,19.462,98.57,2496.949
+USA,United States,2015,country,797.18,19.52,98.67,2477.137
+USA,United States,2016,country,805.69,19.711,99.57,2483.989
+USA,United States,2017,country,804.95,19.864,99.63,2464.571
+USA,United States,2018,country,807.08,19.209,99.43,2456.643
+USA,United States,2019,country,809.41,19.465,98.12,2451.077
+USA,United States,2020,country,789.88,19.536,96.5,2382.184
+USA,United States,2021,country,779.65,18.77,95.55,2347.635
+USA,United States,2022,country,771.54,17.998,94.66,2310.026
+USA,United States,2023,country,774.87,18.215,95.71,2300.99
+USA,United States,2024,country,781.86,17.806,96.83,2299.563
+URY,Uruguay,2000,country,0,0,0,0
+URY,Uruguay,2001,country,0,0,0,0
+URY,Uruguay,2002,country,0,0,0,0
+URY,Uruguay,2003,country,0,0,0,0
+URY,Uruguay,2004,country,0,0,0,0
+URY,Uruguay,2005,country,0,0,0,0
+URY,Uruguay,2006,country,0,0,0,0
+URY,Uruguay,2007,country,0,0,0,0
+URY,Uruguay,2008,country,0,0,0,0
+URY,Uruguay,2009,country,0,0,0,0
+URY,Uruguay,2010,country,0,0,0,0
+URY,Uruguay,2011,country,0,0,0,0
+URY,Uruguay,2012,country,0,0,0,0
+URY,Uruguay,2013,country,0,0,0,0
+URY,Uruguay,2014,country,0,0,0,0
+URY,Uruguay,2015,country,0,0,0,0
+URY,Uruguay,2016,country,0,0,0,0
+URY,Uruguay,2017,country,0,0,0,0
+URY,Uruguay,2018,country,0,0,0,0
+URY,Uruguay,2019,country,0,0,0,0
+URY,Uruguay,2020,country,0,0,0,0
+URY,Uruguay,2021,country,0,0,0,0
+URY,Uruguay,2022,country,0,0,0,0
+URY,Uruguay,2023,country,0,0,0,0
+URY,Uruguay,2024,country,0,0,0,0
+UZB,Uzbekistan,2000,country,0,0,0,0
+UZB,Uzbekistan,2001,country,0,0,0,0
+UZB,Uzbekistan,2002,country,0,0,0,0
+UZB,Uzbekistan,2003,country,0,0,0,0
+UZB,Uzbekistan,2004,country,0,0,0,0
+UZB,Uzbekistan,2005,country,0,0,0,0
+UZB,Uzbekistan,2006,country,0,0,0,0
+UZB,Uzbekistan,2007,country,0,0,0,0
+UZB,Uzbekistan,2008,country,0,0,0,0
+UZB,Uzbekistan,2009,country,0,0,0,0
+UZB,Uzbekistan,2010,country,0,0,0,0
+UZB,Uzbekistan,2011,country,0,0,0,0
+UZB,Uzbekistan,2012,country,0,0,0,0
+UZB,Uzbekistan,2013,country,0,0,0,0
+UZB,Uzbekistan,2014,country,0,0,0,0
+UZB,Uzbekistan,2015,country,0,0,0,0
+UZB,Uzbekistan,2016,country,0,0,0,0
+UZB,Uzbekistan,2017,country,0,0,0,0
+UZB,Uzbekistan,2018,country,0,0,0,0
+UZB,Uzbekistan,2019,country,0,0,0,0
+UZB,Uzbekistan,2020,country,0,0,0,0
+UZB,Uzbekistan,2021,country,0,0,0,0
+UZB,Uzbekistan,2022,country,0,0,0,0
+UZB,Uzbekistan,2023,country,0,0,0,0
+UZB,Uzbekistan,2024,country,0,0,0,0
+VUT,Vanuatu,2000,country,0,0,0,0
+VUT,Vanuatu,2001,country,0,0,0,0
+VUT,Vanuatu,2002,country,0,0,0,0
+VUT,Vanuatu,2003,country,0,0,0,0
+VUT,Vanuatu,2004,country,0,0,0,0
+VUT,Vanuatu,2005,country,0,0,0,0
+VUT,Vanuatu,2006,country,0,0,0,0
+VUT,Vanuatu,2007,country,0,0,0,0
+VUT,Vanuatu,2008,country,0,0,0,0
+VUT,Vanuatu,2009,country,0,0,0,0
+VUT,Vanuatu,2010,country,0,0,0,0
+VUT,Vanuatu,2011,country,0,0,0,0
+VUT,Vanuatu,2012,country,0,0,0,0
+VUT,Vanuatu,2013,country,0,0,0,0
+VUT,Vanuatu,2014,country,0,0,0,0
+VUT,Vanuatu,2015,country,0,0,0,0
+VUT,Vanuatu,2016,country,0,0,0,0
+VUT,Vanuatu,2017,country,0,0,0,0
+VUT,Vanuatu,2018,country,0,0,0,0
+VUT,Vanuatu,2019,country,0,0,0,0
+VUT,Vanuatu,2020,country,0,0,0,0
+VUT,Vanuatu,2021,country,0,0,0,0
+VUT,Vanuatu,2022,country,0,0,0,0
+VUT,Vanuatu,2023,country,0,0,0,0
+VEN,Venezuela,2000,country,0,0,0,0
+VEN,Venezuela,2001,country,0,0,0,0
+VEN,Venezuela,2002,country,0,0,0,0
+VEN,Venezuela,2003,country,0,0,0,0
+VEN,Venezuela,2004,country,0,0,0,0
+VEN,Venezuela,2005,country,0,0,0,0
+VEN,Venezuela,2006,country,0,0,0,0
+VEN,Venezuela,2007,country,0,0,0,0
+VEN,Venezuela,2008,country,0,0,0,0
+VEN,Venezuela,2009,country,0,0,0,0
+VEN,Venezuela,2010,country,0,0,0,0
+VEN,Venezuela,2011,country,0,0,0,0
+VEN,Venezuela,2012,country,0,0,0,0
+VEN,Venezuela,2013,country,0,0,0,0
+VEN,Venezuela,2014,country,0,0,0,0
+VEN,Venezuela,2015,country,0,0,0,0
+VEN,Venezuela,2016,country,0,0,0,0
+VEN,Venezuela,2017,country,0,0,0,0
+VEN,Venezuela,2018,country,0,0,0,0
+VEN,Venezuela,2019,country,0,0,0,0
+VEN,Venezuela,2020,country,0,0,0,0
+VEN,Venezuela,2021,country,0,0,0,0
+VEN,Venezuela,2022,country,0,0,0,0
+VEN,Venezuela,2023,country,0,0,0,0
+VEN,Venezuela,2024,country,0,0,0,0
+VNM,Viet Nam,2010,country,0,0,0,0
+VNM,Viet Nam,2011,country,0,0,0,0
+VNM,Viet Nam,2012,country,0,0,0,0
+VNM,Viet Nam,2013,country,0,0,0,0
+VNM,Viet Nam,2014,country,0,0,0,0
+VNM,Viet Nam,2015,country,0,0,0,0
+VNM,Viet Nam,2016,country,0,0,0,0
+VNM,Viet Nam,2017,country,0,0,0,0
+VNM,Viet Nam,2018,country,0,0,0,0
+VNM,Viet Nam,2019,country,0,0,0,0
+VNM,Viet Nam,2020,country,0,0,0,0
+VNM,Viet Nam,2021,country,0,0,0,0
+VNM,Viet Nam,2022,country,0,0,0,0
+VNM,Viet Nam,2023,country,0,0,0,0
+VNM,Viet Nam,2024,country,0,0,0,0
+VGB,Virgin Islands (British),2000,country,0,0,0,0
+VGB,Virgin Islands (British),2001,country,0,0,0,0
+VGB,Virgin Islands (British),2002,country,0,0,0,0
+VGB,Virgin Islands (British),2003,country,0,0,0,0
+VGB,Virgin Islands (British),2004,country,0,0,0,0
+VGB,Virgin Islands (British),2005,country,0,0,0,0
+VGB,Virgin Islands (British),2006,country,0,0,0,0
+VGB,Virgin Islands (British),2007,country,0,0,0,0
+VGB,Virgin Islands (British),2008,country,0,0,0,0
+VGB,Virgin Islands (British),2009,country,0,0,0,0
+VGB,Virgin Islands (British),2010,country,0,0,0,0
+VGB,Virgin Islands (British),2011,country,0,0,0,0
+VGB,Virgin Islands (British),2012,country,0,0,0,0
+VGB,Virgin Islands (British),2013,country,0,0,0,0
+VGB,Virgin Islands (British),2014,country,0,0,0,0
+VGB,Virgin Islands (British),2015,country,0,0,0,0
+VGB,Virgin Islands (British),2016,country,0,0,0,0
+VGB,Virgin Islands (British),2017,country,0,0,0,0
+VGB,Virgin Islands (British),2018,country,0,0,0,0
+VGB,Virgin Islands (British),2019,country,0,0,0,0
+VGB,Virgin Islands (British),2020,country,0,0,0,0
+VGB,Virgin Islands (British),2021,country,0,0,0,0
+VGB,Virgin Islands (British),2022,country,0,0,0,0
+VGB,Virgin Islands (British),2023,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2000,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2001,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2002,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2003,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2004,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2005,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2006,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2007,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2008,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2009,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2010,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2011,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2012,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2013,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2014,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2015,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2016,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2017,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2018,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2019,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2020,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2021,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2022,country,0,0,0,0
+VIR,Virgin Islands (U.S.),2023,country,0,0,0,0
+YEM,Yemen,2000,country,0,0,0,0
+YEM,Yemen,2001,country,0,0,0,0
+YEM,Yemen,2002,country,0,0,0,0
+YEM,Yemen,2003,country,0,0,0,0
+YEM,Yemen,2004,country,0,0,0,0
+YEM,Yemen,2005,country,0,0,0,0
+YEM,Yemen,2006,country,0,0,0,0
+YEM,Yemen,2007,country,0,0,0,0
+YEM,Yemen,2008,country,0,0,0,0
+YEM,Yemen,2009,country,0,0,0,0
+YEM,Yemen,2010,country,0,0,0,0
+YEM,Yemen,2011,country,0,0,0,0
+YEM,Yemen,2012,country,0,0,0,0
+YEM,Yemen,2013,country,0,0,0,0
+YEM,Yemen,2014,country,0,0,0,0
+YEM,Yemen,2015,country,0,0,0,0
+YEM,Yemen,2016,country,0,0,0,0
+YEM,Yemen,2017,country,0,0,0,0
+YEM,Yemen,2018,country,0,0,0,0
+YEM,Yemen,2019,country,0,0,0,0
+YEM,Yemen,2020,country,0,0,0,0
+YEM,Yemen,2021,country,0,0,0,0
+YEM,Yemen,2022,country,0,0,0,0
+YEM,Yemen,2023,country,0,0,0,0
+YEM,Yemen,2024,country,0,0,0,0
+ZMB,Zambia,2000,country,0,0,0,0
+ZMB,Zambia,2001,country,0,0,0,0
+ZMB,Zambia,2002,country,0,0,0,0
+ZMB,Zambia,2003,country,0,0,0,0
+ZMB,Zambia,2004,country,0,0,0,0
+ZMB,Zambia,2005,country,0,0,0,0
+ZMB,Zambia,2006,country,0,0,0,0
+ZMB,Zambia,2007,country,0,0,0,0
+ZMB,Zambia,2008,country,0,0,0,0
+ZMB,Zambia,2009,country,0,0,0,0
+ZMB,Zambia,2010,country,0,0,0,0
+ZMB,Zambia,2011,country,0,0,0,0
+ZMB,Zambia,2012,country,0,0,0,0
+ZMB,Zambia,2013,country,0,0,0,0
+ZMB,Zambia,2014,country,0,0,0,0
+ZMB,Zambia,2015,country,0,0,0,0
+ZMB,Zambia,2016,country,0,0,0,0
+ZMB,Zambia,2017,country,0,0,0,0
+ZMB,Zambia,2018,country,0,0,0,0
+ZMB,Zambia,2019,country,0,0,0,0
+ZMB,Zambia,2020,country,0,0,0,0
+ZMB,Zambia,2021,country,0,0,0,0
+ZMB,Zambia,2022,country,0,0,0,0
+ZMB,Zambia,2023,country,0,0,0,0
+ZMB,Zambia,2024,country,0,0,0,0
+ZWE,Zimbabwe,2000,country,0,0,0,0
+ZWE,Zimbabwe,2001,country,0,0,0,0
+ZWE,Zimbabwe,2002,country,0,0,0,0
+ZWE,Zimbabwe,2003,country,0,0,0,0
+ZWE,Zimbabwe,2004,country,0,0,0,0
+ZWE,Zimbabwe,2005,country,0,0,0,0
+ZWE,Zimbabwe,2006,country,0,0,0,0
+ZWE,Zimbabwe,2007,country,0,0,0,0
+ZWE,Zimbabwe,2008,country,0,0,0,0
+ZWE,Zimbabwe,2009,country,0,0,0,0
+ZWE,Zimbabwe,2010,country,0,0,0,0
+ZWE,Zimbabwe,2011,country,0,0,0,0
+ZWE,Zimbabwe,2012,country,0,0,0,0
+ZWE,Zimbabwe,2013,country,0,0,0,0
+ZWE,Zimbabwe,2014,country,0,0,0,0
+ZWE,Zimbabwe,2015,country,0,0,0,0
+ZWE,Zimbabwe,2016,country,0,0,0,0
+ZWE,Zimbabwe,2017,country,0,0,0,0
+ZWE,Zimbabwe,2018,country,0,0,0,0
+ZWE,Zimbabwe,2019,country,0,0,0,0
+ZWE,Zimbabwe,2020,country,0,0,0,0
+ZWE,Zimbabwe,2021,country,0,0,0,0
+ZWE,Zimbabwe,2022,country,0,0,0,0
+ZWE,Zimbabwe,2023,country,0,0,0,0
+ZWE,Zimbabwe,2024,country,0,0,0,0
